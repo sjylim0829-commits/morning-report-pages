@@ -1,0 +1,400 @@
+{
+  "briefing_date": "2026-12-01",
+  "effective_dates": [
+    "2026-12-01",
+    "2026-11-30"
+  ],
+  "generated_at": "2026-12-01 20:15 KST",
+  "total_scanned": 152,
+  "selected_count": 21,
+  "model_used": "gemini-3.5-flash",
+  "headline": "외국인 수급 유입 및 증안펀드 가동 속 반도체·K-뷰티 강세",
+  "market_mood": "강세",
+  "kakao_summary": "[12/01 증권 리포트]\n시황: 증안펀드 가동 및 외국인 매수세로 코스피 급등, 반도체·AI 인프라 강세\n상향: 펌텍코리아(+212.5%), 코스메카코리아(+50.0%), 코스맥스(+39.3%)\n이슈: 화장품 ODM·K-뷰티 신규 커버리지 집중, 엔비디아 의회 청문회 등 변동성 유의",
+  "market_overview": [
+    "외국인 3일 연속 매수세 및 증안펀드 가동에 힘입어 코스피 5,200선 돌파, AI 및 반도체 소부장 전반 매수세 유입",
+    "11월 한국 수출 1,216.4억 달러(+100.2% YoY)로 역대 월간 최대 기록, 반도체 수출이 절반 이상을 차지",
+    "엔비디아 CEO의 미 의회 청문회(12/1, 12/3)를 앞두고 대중국 반도체 수출 통제 강화 경계감으로 단기 차익실현 매물 출회 가능성 유의"
+  ],
+  "market_sources": [
+    {
+      "report_id": "M1",
+      "title": "12/1 KB 리서치 모닝코멘트",
+      "broker": "KB증권",
+      "category": "market",
+      "write_date": "2026-12-01",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/58/20261201_market_960363000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38352"
+    },
+    {
+      "report_id": "M2",
+      "title": "[IBKS Daily] Morning Brief(261201)",
+      "broker": "IBK투자증권",
+      "category": "market",
+      "write_date": "2026-12-01",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/40/20261201_market_754576000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38351"
+    },
+    {
+      "report_id": "M3",
+      "title": "[Market Time] 젠슨 황 청문회 앞둔 차익실현 경계",
+      "broker": "iM증권",
+      "category": "market",
+      "write_date": "2026-12-01",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/61/20261201_market_443891000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38355"
+    },
+    {
+      "report_id": "M4",
+      "title": "마켓레이더 - 3일째 외국인 유입, 단기 급등 따른 매물 출회는 유의 (12월 1일)",
+      "broker": "신한투자증권",
+      "category": "market",
+      "write_date": "2026-12-01",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/21/20261201_market_469671000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38362"
+    },
+    {
+      "report_id": "M5",
+      "title": "Eugene Daily Snapshot - 8월 이후 가장 뜨거웠던 외국인 수급",
+      "broker": "유진투자증권",
+      "category": "market",
+      "write_date": "2026-12-01",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/63/20261201_market_369846000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38356"
+    }
+  ],
+  "sector_highlights": [
+    {
+      "report_id": "I1",
+      "sector": "게임/인터넷",
+      "title": "[IBKS Daily] 인터넷/게임",
+      "broker": "IBK투자증권",
+      "write_date": "2026-12-01",
+      "summary": "카카오그룹 계열사는 3년 새 143개에서 98개로 감소했으나, 생산유발효과는 17.7조 원에서 19.9조 원으로 12.4% 증가함. 부가가치유발효과와 고용유발효과도 각각 10.7%, 14% 늘어나 체질 개선 확인.",
+      "impact": "계열사 효율화 속에서도 경제적 유발 효과 확대로 중장기 기업가치 긍정적",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/40/20261201_industry_38744000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47320"
+    },
+    {
+      "report_id": "I2",
+      "sector": "건설",
+      "title": "시작된 동해 AI데이터센터",
+      "broker": "하나증권",
+      "write_date": "2026-12-01",
+      "summary": "동해 GS AI데이터센터(1.2GW, 사업비 15조원 추정) 중 100MW 규모 착공. LH는 2026~2030년 5년간 총 49.7만호, 182조원 규모의 건설형 공공주택 발주 계획 제시.",
+      "impact": "AI 데이터센터 추가 발주 및 공공주택 발주 확대에 따라 GS건설 등 건설사 수주 모멘텀 기대",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/57/20261201_industry_441858000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47323"
+    },
+    {
+      "report_id": "I3",
+      "sector": "로봇/방산/조선",
+      "title": "안녕하세요 데일리에요 (로봇/방산/조선)",
+      "broker": "유진투자증권",
+      "write_date": "2026-12-01",
+      "summary": "글로벌 휴머노이드 스타트업 투자액이 올해 120억 달러를 기록한 가운데 중국의 보행 로봇 수출 통제 및 미국 USTR의 한국 산업용 로봇 관세 면제 제외 등 이슈 발생. 방산은 방사청-한화에어로 탄도수정신관 계약, 조선은 삼성중공업의 9,703억 원 자사주 소각 소식 발표.",
+      "impact": "로봇 관련 통상 규제 리스크와 방산·조선 업종의 개별 호재 교차",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/63/20261201_industry_149159000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47329"
+    },
+    {
+      "report_id": "I4",
+      "sector": "반도체",
+      "title": "2026년 12월 Preview: 시금석(試金石)",
+      "broker": "유안타증권",
+      "write_date": "2026-12-01",
+      "summary": "11월 반도체 시장은 엔비디아 리스크로 삼성전자, SK하이닉스 등 주요 기업 주가가 20% 이상 하락했으나 실적 가이던스 및 AI 수요는 견조함 증명. 12월 첫 주 젠슨 황 청문회 및 보고서 제출로 당분간 변동성 지속 예상.",
+      "impact": "AI 수요 실체 확인에 따른 실적 신뢰도 상승에도 불구하고 단기 이벤트에 따른 주가 변동성 경계",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/18/20261201_industry_678478000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47336"
+    }
+  ],
+  "target_up_picks": [
+    {
+      "report_id": "U1",
+      "stock_name": "펌텍코리아",
+      "stock_code": "251970",
+      "broker": "대신증권",
+      "write_date": "2026-12-01",
+      "title": "K-뷰티, 글로벌 MNC 다 트렌디한 프리몰드를 좋아해",
+      "tag": "목표가 상향",
+      "opinion": "Buy",
+      "goal_price": 100000,
+      "prev_goal_price": 32000,
+      "price_at_write": 78400,
+      "goal_change_pct": 212.5,
+      "upside_pct": 27.6,
+      "read_count": 1459,
+      "key_points": [
+        "목표주가 100,000원으로 상향 및 신규 커버리지 개시 (2027F EPS 6,224원에 Target PER 16.1배 적용)",
+        "K-뷰티 및 글로벌 MNC의 프리몰드 용기 수요 증가로 실적 성장 가시성 확보"
+      ],
+      "risk_point": "K-뷰티 산업 성장 속도 둔화 시 밸류에이션 하향 가능성",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20261201_company_705424000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98605"
+    },
+    {
+      "report_id": "U2",
+      "stock_name": "코스메카코리아",
+      "stock_code": "241710",
+      "broker": "대신증권",
+      "write_date": "2026-12-01",
+      "title": "이제는 메카도 올영 간다, 2027년 고객사 저변 확대",
+      "tag": "목표가 상향",
+      "opinion": "Buy",
+      "goal_price": 150000,
+      "prev_goal_price": 100000,
+      "price_at_write": 120800,
+      "goal_change_pct": 50.0,
+      "upside_pct": 24.2,
+      "read_count": 1281,
+      "key_points": [
+        "목표주가 150,000원으로 상향 및 신규 커버리지 개시",
+        "국내 K-뷰티 인디 브랜드 글로벌 성장 수혜로 국내 생산법인 외형 성장 가속화",
+        "올리브영 기본 고객사 확대 및 기초 제품 중심 수주 증가"
+      ],
+      "risk_point": "글로벌 K-뷰티 수요 변동 및 고객사 이탈 리스크",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20261201_company_508854000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98601"
+    },
+    {
+      "report_id": "U3",
+      "stock_name": "코스맥스",
+      "stock_code": "192820",
+      "broker": "대신증권",
+      "write_date": "2026-12-01",
+      "title": "로레알이 맥스야, 하고 불렀다",
+      "tag": "목표가 상향",
+      "opinion": "Buy",
+      "goal_price": 390000,
+      "prev_goal_price": 280000,
+      "price_at_write": 315000,
+      "goal_change_pct": 39.3,
+      "upside_pct": 23.8,
+      "read_count": 1496,
+      "key_points": [
+        "목표주가 390,000원으로 상향 및 신규 커버리지 개시 (Target PER 18.4배 적용)",
+        "해외법인 실적 개선 및 글로벌 고객 기반 다변화 진행 중"
+      ],
+      "risk_point": "해외 법인 수익성 회복 지연 리스크",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20261201_company_16721000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98599"
+    },
+    {
+      "report_id": "U4",
+      "stock_name": "LG생활건강",
+      "stock_code": "051900",
+      "broker": "대신증권",
+      "write_date": "2026-12-01",
+      "title": "다시 성장할 준비",
+      "tag": "목표가 상향",
+      "opinion": "Buy",
+      "goal_price": 320000,
+      "prev_goal_price": 250000,
+      "price_at_write": 250000,
+      "goal_change_pct": 28.0,
+      "upside_pct": 28.0,
+      "read_count": 1535,
+      "key_points": [
+        "목표주가 320,000원으로 상향 (+28.0%)",
+        "더후, 오휘, CNP 등 브랜드 포트폴리오 및 유통채널 재정비로 성장 회복 기반 마련"
+      ],
+      "risk_point": "중국 및 면세 채널 회복 지연에 따른 수익성 불확실성",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20261201_company_689388000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98604"
+    },
+    {
+      "report_id": "U5",
+      "stock_name": "에이피알",
+      "stock_code": "278470",
+      "broker": "대신증권",
+      "write_date": "2026-12-01",
+      "title": "K-티의 트렌드는 내가 만든다",
+      "tag": "목표가 상향",
+      "opinion": "Buy",
+      "goal_price": 420000,
+      "prev_goal_price": 350000,
+      "price_at_write": 299500,
+      "goal_change_pct": 20.0,
+      "upside_pct": 40.2,
+      "read_count": 2046,
+      "key_points": [
+        "목표주가 420,000원으로 상향 및 신규 커버리지 개시 (Target PER 20.2배 적용)",
+        "메디큐브 등 브랜드의 글로벌 리더십 확립 및 해외 시장 침투 확대"
+      ],
+      "risk_point": "브랜드 간 경쟁 심화 및 높은 환율 민감도",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20261201_company_718434000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98600"
+    },
+    {
+      "report_id": "U6",
+      "stock_name": "한국콜마",
+      "stock_code": "161890",
+      "broker": "대신증권",
+      "write_date": "2026-12-01",
+      "title": "증설의 시간차, 이익 성장은 계속된다",
+      "tag": "목표가 상향",
+      "opinion": "Buy",
+      "goal_price": 155000,
+      "prev_goal_price": 130000,
+      "price_at_write": 129100,
+      "goal_change_pct": 19.2,
+      "upside_pct": 20.1,
+      "read_count": 1536,
+      "key_points": [
+        "목표주가 155,000원으로 상향 및 신규 커버리지 개시 (SOTP 방식 적용)",
+        "2027년 하반기 신규 생산시설 가동에 따른 이익 성장 지속"
+      ],
+      "risk_point": "북미법인 적자 지속 및 신규 증설 실적 반영 시차 존재",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20261201_company_237546000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98602"
+    }
+  ],
+  "issue_stock_picks": [
+    {
+      "report_id": "S1",
+      "stock_name": "아모레퍼시픽",
+      "stock_code": "090430",
+      "broker": "대신증권",
+      "write_date": "2026-12-01",
+      "title": "COSRX에서 더마&헤어로, 역시 감다살 멀티브랜드사",
+      "tag": "목표가 상향",
+      "opinion": "Buy",
+      "goal_price": 180000,
+      "prev_goal_price": 160000,
+      "price_at_write": 142500,
+      "goal_change_pct": 12.5,
+      "upside_pct": 26.3,
+      "read_count": 1454,
+      "key_points": [
+        "목표주가 180,000원으로 상향 (+12.5%) 및 신규 커버리지 개시",
+        "라네즈, 코스알엑스, 에스트라 등 다양한 멀티브랜드 포트폴리오로 글로벌 K-뷰티 수요 대응"
+      ],
+      "risk_point": "글로벌 유통망 내 마케팅 경쟁 심화 리스크",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20261201_company_801913000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98603"
+    },
+    {
+      "report_id": "S2",
+      "stock_name": "코람코라이프인프라리츠",
+      "stock_code": "357120",
+      "broker": "신한투자증권",
+      "write_date": "2026-12-01",
+      "title": "어려운 시기, 차분하게 대응 중",
+      "tag": "목표가 하향",
+      "opinion": "매수",
+      "goal_price": 4500,
+      "prev_goal_price": 6700,
+      "price_at_write": 2865,
+      "goal_change_pct": -32.8,
+      "upside_pct": 57.1,
+      "read_count": 2035,
+      "key_points": [
+        "목표주가 4,500원으로 하향 (-32.8%)",
+        "2027년 7,760억 원 규모 차입금 만기 도래에 따른 조달금리 상승 부담",
+        "자산 리사이클링 및 자본전입을 통해 누적 발행가액 기준 6%대 배당 지속"
+      ],
+      "risk_point": "고금리 국면 리파이낸싱 부담 및 상대적 투자 우위 약화",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/21/20261201_company_495087000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98589"
+    },
+    {
+      "report_id": "S3",
+      "stock_name": "CJ",
+      "stock_code": "001040",
+      "broker": "키움증권",
+      "write_date": "2026-12-01",
+      "title": "인바운드 성장 스토리는 여전히 유효",
+      "tag": "목표가 하향",
+      "opinion": "Buy",
+      "goal_price": 190000,
+      "prev_goal_price": 220000,
+      "price_at_write": 132900,
+      "goal_change_pct": -13.6,
+      "upside_pct": 43.0,
+      "read_count": 2174,
+      "key_points": [
+        "목표주가 190,000원으로 하향 (-13.6%)",
+        "자회사 올리브영의 3분기 매출 성장률 둔화(+11%) 및 순이익 역신장으로 주가 조정",
+        "내수 소비경기 둔화 및 마케팅 비용 확대에 따른 수익성 악화"
+      ],
+      "risk_point": "내수 경기 둔화 장기화 및 마케팅 비용 부담 지속",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20261201_company_430998000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98594"
+    },
+    {
+      "report_id": "S4",
+      "stock_name": "하이브",
+      "stock_code": "352820",
+      "broker": "메리츠증권",
+      "write_date": "2026-12-01",
+      "title": "커지는 체급, 높아지는 이익 체력",
+      "tag": "목표가 하향",
+      "opinion": "Buy",
+      "goal_price": 280000,
+      "prev_goal_price": 340000,
+      "price_at_write": 155900,
+      "goal_change_pct": -17.6,
+      "upside_pct": 79.6,
+      "read_count": 2030,
+      "key_points": [
+        "목표주가 280,000원으로 하향 (-17.6%)",
+        "3Q26 매출 1.5조 원(+109.8% YoY), 영업이익 1,885억 원(흑자전환)으로 컨센서스 상회",
+        "BTS 월드투어 등 공연 매출(7,268억 원)과 MD/라이선싱 역대 최대 매출(3,346억 원) 달성"
+      ],
+      "risk_point": "공연 자체의 원가율 상승 부담 지속",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/17/20261201_company_77791000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98587"
+    },
+    {
+      "report_id": "S5",
+      "stock_name": "아로마티카",
+      "stock_code": "0015N0",
+      "broker": "신한투자증권",
+      "write_date": "2026-12-01",
+      "title": "글로벌 리테일러가 주목하는 브랜드",
+      "tag": "실적 호조",
+      "opinion": "없음",
+      "goal_price": null,
+      "prev_goal_price": null,
+      "price_at_write": 8420,
+      "goal_change_pct": null,
+      "upside_pct": null,
+      "read_count": 2148,
+      "key_points": [
+        "투자의견 없음(Not Rated), 현 주가는 공모가(8,000원) 수준으로 저평가 상태",
+        "인플루언서 중심 마케팅 전환 성공으로 2026, 2027년 영업이익 각각 +54.8%, +50.5% YoY 증가 추정"
+      ],
+      "risk_point": "공모가 부근 주가 흐름에 따른 시장 관심도 부족 리스크",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/21/20261201_company_601149000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98596"
+    },
+    {
+      "report_id": "S6",
+      "stock_name": "명신산업",
+      "stock_code": "009900",
+      "broker": "하나증권",
+      "write_date": "2026-12-01",
+      "title": "숫자로는 싸고, 구조로는 아리송하다",
+      "tag": "실적/리스크 주의",
+      "opinion": "없음",
+      "goal_price": null,
+      "prev_goal_price": null,
+      "price_at_write": 6360,
+      "goal_change_pct": null,
+      "upside_pct": null,
+      "read_count": 2182,
+      "key_points": [
+        "투자의견 없음, 3Q26 매출 4,033억 원(-9% YoY), 영업이익 348억 원(-4% YoY) 기록",
+        "미국 관세율 인하로 매출총이익률은 13.6%(+0.7%p YoY) 개선되었으나 외환손실로 지배주주순이익 적자전환(-11억 원)"
+      ],
+      "risk_point": "고객사 차종 노후화 및 환율 변동성에 따른 외환손손실 악화",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20261201_company_730171000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98598"
+    }
+  ],
+  "watch_points": [
+    "12/1~12/3 젠슨 황 엔비디아 CEO의 미 의회 출석 및 청문회 결과에 따른 반도체주 변동성",
+    "외국인의 코스피 매수세 지속 여부 및 3일간 약 13% 급등에 따른 단기 차익실현 매물 출회 여부"
+  ]
+}
