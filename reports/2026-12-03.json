@@ -1,0 +1,288 @@
+{
+  "briefing_date": "2026-12-03",
+  "effective_dates": [
+    "2026-12-02"
+  ],
+  "generated_at": "2026-12-03 02:54 KST",
+  "total_scanned": 90,
+  "selected_count": 16,
+  "model_used": "gemini-3.8-flash",
+  "headline": "AI·반도체 훈풍 속 실적과 신사업 중심 옥석 가리기",
+  "market_mood": "혼조",
+  "kakao_summary": "[12/03 증권 리포트]\n시황: 미 AI 반도체 훈풍 및 11월 역대급 수출 vs 금리·청문회 경계\n상향: GS건설(+10.5%, AI 데이터센터 및 재무 개선)\n이슈: 통신주(KT·SKT) 반등·배당 매력, 이녹스첨단소재 목표가 하향 주의",
+  "market_overview": [
+    "미국 증시는 국채 10년물 금리가 5%를 상회했음에도 트럼프 행정부의 엔비디아 지분 인수 검토 보도와 빅테크 AI 투자 지속에 힘입어 나스닥(+1.31%) 중심으로 상승했습니다.",
+    "국내 11월 반도체 수출액이 629.8억 달러(+264.9% YoY)로 월간 사상 최대치를 기록하며 수출 호조세와 외국인 순매수가 지수 반등을 견인하고 있습니다.",
+    "코스피 상승 종목 비율이 40%대에 머무는 등 차별화 장세가 이어지는 가운데 미국 고용·ISM 제조업 PMI 발표와 젠슨 황 청문회 일정으로 단기 경계심리 및 차익실현 매물 가능성이 상존합니다."
+  ],
+  "market_sources": [
+    {
+      "report_id": "M1",
+      "title": "12/1 KB 리서치 장마감코멘트",
+      "broker": "KB증권",
+      "category": "market",
+      "write_date": "2026-12-02",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/58/20261202_market_254908000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38363"
+    },
+    {
+      "report_id": "M2",
+      "title": "Daily 신한생각 (12월 2일)",
+      "broker": "신한투자증권",
+      "category": "market",
+      "write_date": "2026-12-02",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/21/20261202_market_363344000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38373"
+    },
+    {
+      "report_id": "M3",
+      "title": "Daily Morning Brief(2026.12.02)",
+      "broker": "다올투자증권",
+      "category": "market",
+      "write_date": "2026-12-02",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/76/20261202_market_661817000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38372"
+    },
+    {
+      "report_id": "M4",
+      "title": "[IBKS Daily] Morning Brief(261202)",
+      "broker": "IBK투자증권",
+      "category": "market",
+      "write_date": "2026-12-02",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/40/20261202_market_810001000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38368"
+    },
+    {
+      "report_id": "M5",
+      "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.02)",
+      "broker": "유안타증권",
+      "category": "market",
+      "write_date": "2026-12-02",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/18/20261202_market_588909000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38375"
+    }
+  ],
+  "sector_highlights": [
+    {
+      "report_id": "I1",
+      "sector": "디지털 자산",
+      "title": "디지털 자산 Daily",
+      "broker": "유안타증권",
+      "write_date": "2026-12-02",
+      "summary": "비트코인은 11월 급락(-24%) 후 12월 5.9만 달러대로 기술적 반등했으나 6만 달러 재진입에는 실패했습니다. 시장 초점은 매파적인 연준(12월 금리 인상 가능성 반영)과 TGA 증가에 따른 유동성 흡수로 이동하며 단기 약세 흐름이 지속되고 있습니다.",
+      "impact": "연준 긴축 경계와 유동성 축소로 디지털 자산 관련 종목 전반의 단기 상승 탄력 둔화 전망",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/18/20261202_industry_868931000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47369"
+    },
+    {
+      "report_id": "I2",
+      "sector": "인터넷포탈",
+      "title": "[IBKS Daily] 인터넷/게임",
+      "broker": "IBK투자증권",
+      "write_date": "2026-12-02",
+      "summary": "김범수 카카오 미래이니셔티브센터장의 시세조종 혐의 무죄가 상고 포기로 확정되며 경영 복귀 관측이 대두되고 있습니다. 카카오는 AI 에이전트 출시와 인적분할을 추진 중이나 노조 반대 및 소액주주 진정서 대응이 과제로 남아 있습니다.",
+      "impact": "사법 리스크 해소로 경영 정상화 기대가 커지나 구조 개편 과정의 잡음 여부 점검 필요",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/40/20261202_industry_865958000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47347"
+    },
+    {
+      "report_id": "I3",
+      "sector": "IT",
+      "title": "2027년 연간전망: IT인플레이션 다음은?",
+      "broker": "SK증권",
+      "write_date": "2026-12-02",
+      "summary": "세트 기기 부진(3분기 스마트폰 출하량 -20%)과 부품 가격 상승 둔화로 IT 인플레이션 국면이 종료되고 디바이스 관점의 '스태그플레이션'이 부각되고 있습니다. 기판(노출도 50%)과 MLCC(65%) 등 세트 노출도가 높은 전자부품군에 대한 보수적 접근이 권고됩니다.",
+      "impact": "스마트폰 등 완제품 수요 둔화에 따른 전자부품 및 기판 업종의 실적 눈높이 하향 가능성",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/64/20261202_industry_612776000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47360"
+    },
+    {
+      "report_id": "I4",
+      "sector": "자동차",
+      "title": "2026년 11월 현대차·기아 자동차 판매 실적",
+      "broker": "신한투자증권",
+      "write_date": "2026-12-02",
+      "summary": "11월 현대차·기아 합산 내수 판매가 2.3% 감소했으나 HEV 판매는 4.2만대(+24.2% YoY)로 급증하며 비중이 39.5%까지 확대되었습니다. 기아는 미국 믹스 개선과 물량 성장이 돋보이며 현대차는 고정비 완화 및 2027년 신차 효과 중심의 정상화가 기대됩니다.",
+      "impact": "하이브리드(HEV) 판매 비중 확대에 힘입은 대당 수익성(ASP) 방어 및 실적 하방 경직성 확보",
+      "pdf_url": "https://www.shinhansec.com/siw/insights/research/list/view-popup.do",
+      "detail_url": "https://stock.naver.com/research/industry/47346"
+    }
+  ],
+  "target_up_picks": [
+    {
+      "report_id": "U1",
+      "stock_name": "GS건설",
+      "stock_code": "006360",
+      "broker": "iM증권",
+      "write_date": "2026-12-02",
+      "title": "본업은 정상화 구간, AI DC로 커지는 성장 기대감",
+      "tag": "목표가 상향",
+      "opinion": "Buy",
+      "goal_price": 42000,
+      "prev_goal_price": 38000,
+      "price_at_write": 29250,
+      "goal_change_pct": 10.5,
+      "upside_pct": 43.6,
+      "read_count": 3275,
+      "key_points": [
+        "목표주가 38,000원에서 42,000원으로 10.5% 상향(Target P/B 0.70배→0.72배)",
+        "동해 AI 데이터센터 착공식 및 앤트로픽과의 임차 협상 진행으로 신성장 동력 가시화",
+        "GS이니마 매각 시 순차입금 감소 및 약 3,500억원의 매각 처분이익 발생 추정"
+      ],
+      "risk_point": "에너지머티리얼즈 채무 대위변제(1,126억원) 및 파산 신청에 따른 추가 손실 가능성(장부가 700억원)",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20261202_company_50956000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98612"
+    }
+  ],
+  "issue_stock_picks": [
+    {
+      "report_id": "S1",
+      "stock_name": "이녹스첨단소재",
+      "stock_code": "272290",
+      "broker": "IBK투자증권",
+      "write_date": "2026-12-02",
+      "title": "제자리 찾는 중",
+      "tag": "목표가 하향",
+      "opinion": "매수",
+      "goal_price": 20000,
+      "prev_goal_price": 34000,
+      "price_at_write": 15720,
+      "goal_change_pct": -41.2,
+      "upside_pct": 27.2,
+      "read_count": 1774,
+      "key_points": [
+        "목표주가 34,000원에서 20,000원으로 41.2% 하향 조정(27년 예상 BPS에 PBR 0.9배 적용)",
+        "26년 영업이익은 가동률 하락, 제품믹스 부진 등으로 전년 대비 절반 수준으로 급감 전망",
+        "27년 매출액은 5,355억원(+29.4% YoY)으로 반등 예상되나 리튬 사업 적자(160억원) 추정 부담 지속"
+      ],
+      "risk_point": "원가 및 환율 영향과 리튬 사업 반영에 따른 단기 수익성 악화",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20261202_company_581421000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98616"
+    },
+    {
+      "report_id": "S2",
+      "stock_name": "SK",
+      "stock_code": "034730",
+      "broker": "대신증권",
+      "write_date": "2026-12-02",
+      "title": "주주환원, 하방 보장에서 상방 공유로",
+      "tag": "수주/주주환원",
+      "opinion": "Buy",
+      "goal_price": 580000,
+      "prev_goal_price": 880000,
+      "price_at_write": 527000,
+      "goal_change_pct": -34.1,
+      "upside_pct": 10.1,
+      "read_count": 4084,
+      "key_points": [
+        "목표주가 580,000원 및 지주업종 최선호주 유지(SOTP 방식 NAV 67.6조원에 할인율 51% 적용)",
+        "자회사 배당 확대로 경상 현금 유입 증가 및 매각 이익 중심 주주환원 정책 검토",
+        "SK에코플랜트 완전자회사화 추진 및 AI 데이터센터 EPC 수주를 통한 인프라 역량 확보"
+      ],
+      "risk_point": "SK스퀘어 배당 확정 지연 시 주주환원 발표 및 실트론 매각 자본 배치가 내년 초로 순연 가능",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20261202_company_55205000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98618"
+    },
+    {
+      "report_id": "S3",
+      "stock_name": "KT",
+      "stock_code": "030200",
+      "broker": "IBK투자증권",
+      "write_date": "2026-12-02",
+      "title": "저점을 지나 반등을 준비할 때",
+      "tag": "실적 호조",
+      "opinion": "매수",
+      "goal_price": 75000,
+      "prev_goal_price": 75000,
+      "price_at_write": 43600,
+      "goal_change_pct": 0.0,
+      "upside_pct": 72.0,
+      "read_count": 2087,
+      "key_points": [
+        "4분기 연결 영업이익 4,030억원(+77.3% YoY)으로 가파른 턴어라운드 전망",
+        "생성형 AI 및 OTT 결합 고가 요금제 판매 확대로 4분기 무선 ARPU 개선 기대",
+        "3분기 누적 B2B 수주액 2.9조원 달성 및 부천 데이터센터 구축 매출 4분기부터 본격 반영"
+      ],
+      "risk_point": "지난해 자양동 분양수익 기저효과 및 일회성 비용 반영 여부에 따른 단기 변동성",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20261202_company_653686000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98613"
+    },
+    {
+      "report_id": "S4",
+      "stock_name": "매드업",
+      "stock_code": "0039P0",
+      "broker": "SK증권",
+      "write_date": "2026-12-02",
+      "title": "돈 잘 버는 AI",
+      "tag": "실적 호조",
+      "opinion": "매수",
+      "goal_price": 14500,
+      "prev_goal_price": 14500,
+      "price_at_write": 8950,
+      "goal_change_pct": 0.0,
+      "upside_pct": 62.0,
+      "read_count": 2032,
+      "key_points": [
+        "3Q26 영업이익 24억원(+31.5% YoY), AI 솔루션 'LEVER Xpert' 기반 대형·글로벌 광고주 취급고 확대",
+        "4Q26 연말 성수기 및 인센티브 반영으로 매출 216억원, 분기 최대 영업이익 73억원(+37.1%) 전망",
+        "신규 상장사임에도 분기배당(주당 54원) 및 자사주 취득(20억원) 등 적극적 주주환원 병행"
+      ],
+      "risk_point": "광고대행업 특성상 연말 성수기 이후 상반기 고정비 부담에 따른 실적 계절성 존재",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20261202_company_413627000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98614"
+    },
+    {
+      "report_id": "S5",
+      "stock_name": "SK텔레콤",
+      "stock_code": "017670",
+      "broker": "하나증권",
+      "write_date": "2026-12-02",
+      "title": "8년 만의 요금 인상 가능할까",
+      "tag": "배당/이슈",
+      "opinion": "Buy",
+      "goal_price": 140000,
+      "prev_goal_price": 140000,
+      "price_at_write": 67100,
+      "goal_change_pct": 0.0,
+      "upside_pct": 108.6,
+      "read_count": 3399,
+      "key_points": [
+        "통신서비스 업종 최선호주 및 목표주가 14만원 유지",
+        "2027년 비과세 배당 도입 감안 시 기대배당수익률 5% 상회 전망으로 매력적",
+        "해외 요금 인상 추세에 따른 5G 신규 요금제 출시 가능성 및 피지컬 AI 관련주 부각"
+      ],
+      "risk_point": "신규 요금제 및 주파수 할당 정책의 가시화 시점까지 장기 호흡 필요",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20261202_company_539092000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98620"
+    },
+    {
+      "report_id": "S6",
+      "stock_name": "미코",
+      "stock_code": "059090",
+      "broker": "IBK투자증권",
+      "write_date": "2026-12-02",
+      "title": "칩도 전기도 필요하니까",
+      "tag": "핵심 테마",
+      "opinion": "매수",
+      "goal_price": 24000,
+      "prev_goal_price": null,
+      "price_at_write": 19420,
+      "goal_change_pct": null,
+      "upside_pct": 23.6,
+      "read_count": 1947,
+      "key_points": [
+        "목표주가 24,000원 제시, 반도체·에너지 종합 기업으로의 사업 구조 전환 가속화",
+        "발전설비 자회사 HPS가 글로벌 HRSG 전문 기업 'NEM 에너지' 인수 완료",
+        "2025년 반도체 중심(67%)에서 2027년 에너지 부문 매출 비중이 50%까지 확대 전망"
+      ],
+      "risk_point": "글로벌 인수 기업 통합 과정 및 발전 인프라 발주 사이클 변동성",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20261202_company_532318000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98607"
+    }
+  ],
+  "watch_points": [
+    "엔비디아 CEO 청문회 발언 영향과 미국 11월 ISM 제조업 PMI, 고용지표 발표에 따른 증시 변동성 점검",
+    "사상 최대치를 기록한 11월 반도체 수출 호조세가 삼성전자, SK하이닉스 등 대형 반도체주 수급으로 지속 연결되는지 확인",
+    "동해 AI 데이터센터 및 AIDC 전력 공급 등 AI 밸류체인(건설·전력기기·연료전지) 관련 수혜주의 차별화 흐름 주목"
+  ]
+}
