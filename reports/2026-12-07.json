@@ -1,0 +1,358 @@
+{
+  "briefing_date": "2026-12-07",
+  "effective_dates": [
+    "2026-12-07",
+    "2026-12-04"
+  ],
+  "generated_at": "2026-12-07 12:50 KST",
+  "total_scanned": 142,
+  "selected_count": 19,
+  "model_used": "gemini-3.8-flash",
+  "headline": "AI 수익성 우려와 차익 매물에 증시 급락, 데이터센터·실적 개선주 주목",
+  "market_mood": "경계",
+  "kakao_summary": "[12/07 증권 리포트]\n시황: 오픈AI 매출 부진·반도체 급락에 코스피 5%대 하락, 변동성 경계\n상향: 자이에스앤디(+40%), 코나아이(+15.8%), GS건설(+6.7%), 티엘비(+5%)\n이슈: 미 BAAJA법 통과로 LS·건설 수혜 vs 크립토 급락 및 백화점 부진",
+  "market_overview": [
+    "오픈AI 4분기 내부 매출 목표치 약 20% 미달 보도 및 엔비디아 분기보고서 제출 지연 우려로 미 기술주 급락, 필라델피아 반도체 지수 하락 등 AI 수익성 의구심 부각",
+    "국내 증시는 단기 급등에 따른 차익실현 매물과 위험자산 선호 심리 위축으로 코스피 5.0%, 코스닥 5.9% 급락하며 양 시장 매도 사이드카 발동",
+    "미국 11월 비농업 고용 부진(-6천명)으로 10년물 국채수익률 하락 및 긴축 경계는 완화되었으나, 12월 FOMC 및 BoJ 금리 인상 가능성 등 통화정책 이벤트 주시 필요"
+  ],
+  "market_sources": [
+    {
+      "report_id": "M1",
+      "title": "12/7 KB 리서치 모닝코멘트",
+      "broker": "KB증권",
+      "category": "market",
+      "write_date": "2026-12-07",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/58/20261207_market_594151000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38417"
+    },
+    {
+      "report_id": "M2",
+      "title": "주간 증시 브리핑",
+      "broker": "유진투자증권",
+      "category": "market",
+      "write_date": "2026-12-07",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/63/20261207_market_941569000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38415"
+    },
+    {
+      "report_id": "M3",
+      "title": "[IBKS Daily] Morning Brief(261207)",
+      "broker": "IBK투자증권",
+      "category": "market",
+      "write_date": "2026-12-07",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/40/20261207_market_270267000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38416"
+    },
+    {
+      "report_id": "M4",
+      "title": "Daily 신한생각 (12월 7일)",
+      "broker": "신한투자증권",
+      "category": "market",
+      "write_date": "2026-12-07",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/21/20261207_market_54185000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38421"
+    },
+    {
+      "report_id": "M5",
+      "title": "Daily Morning Brief(2026.12.07)",
+      "broker": "다올투자증권",
+      "category": "market",
+      "write_date": "2026-12-07",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/76/20261207_market_588951000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38422"
+    }
+  ],
+  "sector_highlights": [
+    {
+      "report_id": "I1",
+      "sector": "화장품",
+      "title": "Weekly Retail-Cos.Letter: 2026년 화장품 수출 증가율은 4분기가 가장 높을 듯",
+      "broker": "하나증권",
+      "write_date": "2026-12-07",
+      "summary": "11월 화장품 수출액은 11.69억 달러(YoY +53%)로 2개월 연속 50%대 고신장을 기록했습니다. 미국·유럽 등 오프라인 채널 신규 진출 확대와 인디 브랜드 입점 효과로 ODM 업체들이 연말 휴가 없이 풀가동 중입니다.",
+      "impact": "해외 유통 채널 확대와 견조한 물량 성장을 바탕으로 4분기 및 연말 화장품·ODM 업종 실적 호조 기대",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/57/20261207_industry_205505000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47433"
+    },
+    {
+      "report_id": "I2",
+      "sector": "미디어/엔터/레저",
+      "title": "신한 플랫폼팀 Weekly: 돈이 되는 오지랖(12월 1주차)",
+      "broker": "신한투자증권",
+      "write_date": "2026-12-07",
+      "summary": "중국의 원정도박 방지 조례 공포로 11월 카지노 3사 매출이 YoY 감소(파라다이스 -6%, GKL -2%, 롯데관광개발 -26%)하며 단기 수급이 악화되었습니다. 반면 엔터는 BTS 월드투어 누적 매출 7.6억 달러 기록, 미디어는 티빙 글로벌 진출 등으로 모멘텀을 모색 중입니다.",
+      "impact": "카지노 업종은 중국 규제 여파로 단기 센티먼트 둔화 불가피, 엔터·콘텐츠주는 대형 IP 기반 차별화 진행",
+      "pdf_url": "https://www.shinhansec.com/siw/insights/research/list/view-popup.do",
+      "detail_url": "https://stock.naver.com/research/industry/47430"
+    },
+    {
+      "report_id": "I3",
+      "sector": "건설",
+      "title": "신한 건설 Weekly(12월 1주차)",
+      "broker": "신한투자증권",
+      "write_date": "2026-12-07",
+      "summary": "데이터센터 앵커테넌트 유치와 미 신규 원전 발주 기대감으로 주간 건설업종 주가가 7.8% 상승했습니다. 자이S&D, GS건설 등 데이터센터 관련주와 삼성E&A, 현대건설 등 원전·CapEx 수혜주의 강세가 두드러졌습니다.",
+      "impact": "데이터센터 유치 및 미국 원전 프로젝트 구체화 일정에 따라 데이터센터·원전 중심 건설사 비중 확대 유효",
+      "pdf_url": "https://www.shinhansec.com/siw/insights/research/list/view-popup.do",
+      "detail_url": "https://stock.naver.com/research/industry/47442"
+    },
+    {
+      "report_id": "I4",
+      "sector": "디지털자산",
+      "title": "디지털 자산 Daily",
+      "broker": "유안타증권",
+      "write_date": "2026-12-07",
+      "summary": "NSA 및 클라우드플레어의 암호 보안 경고, ETF 자금 유출 등으로 비트코인이 급락했으나 단기 투매 바닥 확인 후 4만 5천 달러 선으로 반등했습니다. 온체인 지표상 손실 구간 바닥권에 진입했으나 거시경제 불안과 12월 금리인상 경계감은 잔존합니다.",
+      "impact": "암호화폐 관련 단기 위험회피 심리가 주식시장 및 관련 성장주 변동성을 확대할 요인으로 작용",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/18/20261207_industry_695865000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47441"
+    }
+  ],
+  "target_up_picks": [
+    {
+      "report_id": "U1",
+      "stock_name": "자이에스앤디",
+      "stock_code": "317400",
+      "broker": "한화투자증권",
+      "write_date": "2026-12-04",
+      "title": "4분기부터 확인될 실적 성장",
+      "tag": "목표가 상향",
+      "opinion": "Buy",
+      "goal_price": 14000,
+      "prev_goal_price": 10000,
+      "price_at_write": 7140,
+      "goal_change_pct": 40.0,
+      "upside_pct": 96.1,
+      "read_count": 8260,
+      "key_points": [
+        "건축 부문 실행원가율 확정 및 주택 부문 3분기 흑자전환에 이어 4분기부터 가파른 실적 개선 본격화",
+        "올해 주택 착공 9개 현장(약 9,400억원) 확보 및 내년 착공 확대로 주택 매출 고성장 지속 전망",
+        "동해 AIDC 시공 참여 가시화 시 추가적인 실적 추정치 상향 기대"
+      ],
+      "risk_point": "주택 착공 지연 및 신규 데이터센터 프로젝트 수주 가시화 여부 모니터링 필요",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20261204_company_400105000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98654"
+    },
+    {
+      "report_id": "U2",
+      "stock_name": "코나아이",
+      "stock_code": "052400",
+      "broker": "신한투자증권",
+      "write_date": "2026-12-04",
+      "title": "정책은 확정, 선명해진 성장의 방향",
+      "tag": "목표가 상향",
+      "opinion": "매수",
+      "goal_price": 44000,
+      "prev_goal_price": 38000,
+      "price_at_write": 19360,
+      "goal_change_pct": 15.8,
+      "upside_pct": 127.3,
+      "read_count": 7911,
+      "key_points": [
+        "2027년 지역화폐 국비 예산 2.56조원 확정으로 플랫폼 사업의 실적 성장 가시성 확보",
+        "미국 PSC 인수를 통한 현지 생산·영업 기반 구축으로 북미 스마트카드 고객 다변화",
+        "2027년 예상 영업이익 1,364억원(추정치 +10% 상향) 및 현 주가 2027F PER 3.5배 수준의 밸류에이션 매력"
+      ],
+      "risk_point": "정부 예산 집행 일정 변경 및 북미 시장 안착 속도에 따른 변동성",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/21/20261204_company_102542000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98632"
+    },
+    {
+      "report_id": "U3",
+      "stock_name": "GS건설",
+      "stock_code": "006360",
+      "broker": "한화투자증권",
+      "write_date": "2026-12-07",
+      "title": "GS건설을 사는 첫 번째 이유",
+      "tag": "턴어라운드/재평가",
+      "opinion": "Buy",
+      "goal_price": 48000,
+      "prev_goal_price": 45000,
+      "price_at_write": 31100,
+      "goal_change_pct": 6.7,
+      "upside_pct": 54.3,
+      "read_count": 1312,
+      "key_points": [
+        "대형 건설사 중 2027년 이익 증가율 최상위권 전망, 2026년 일회성 비용 반영 기저효과 종료",
+        "주택 착공 증가와 추가 비용 축소로 내년부터 영업이익 턴어라운드 본격화",
+        "동해 AIDC 사업 참여가 실적 개선 기울기를 가파르게 할 핵심 알파 요인"
+      ],
+      "risk_point": "국내 주택 경기 회복 둔화 및 분양·착공 일정 차질 리스크",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20261207_company_980147000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98667"
+    },
+    {
+      "report_id": "U4",
+      "stock_name": "티엘비",
+      "stock_code": "356860",
+      "broker": "대신증권",
+      "write_date": "2026-12-07",
+      "title": "깜짝실적의 연속! 4Q 확대, 2027년 점프!",
+      "tag": "실적 서프라이즈",
+      "opinion": "Buy",
+      "goal_price": 63000,
+      "prev_goal_price": 60000,
+      "price_at_write": 48700,
+      "goal_change_pct": 5.0,
+      "upside_pct": 29.4,
+      "read_count": 1118,
+      "key_points": [
+        "4Q26 예상 매출 1,212억원(YoY +67.1%), 영업이익 245억원(YoY +185.4%)으로 10분기 연속 QoQ 성장 예상",
+        "2027년 매출 5,817억원(YoY +53.4%), 영업이익 1,223억원(YoY +89.4%)으로 사상 최대 실적 경신 전망",
+        "실적 호조를 반영해 2026년, 2027년 EPS를 각각 5.0%, 22.4% 상향 조정"
+      ],
+      "risk_point": "전방 메모리 및 IT 수요 둔화 시 고성장세 지속 여부 불확실성",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20261207_company_874049000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98665"
+    }
+  ],
+  "issue_stock_picks": [
+    {
+      "report_id": "S1",
+      "stock_name": "LS",
+      "stock_code": "006260",
+      "broker": "iM증권",
+      "write_date": "2026-12-07",
+      "title": "BAAJA 수혜 집합체",
+      "tag": "목표가 하향",
+      "opinion": "Buy",
+      "goal_price": 300000,
+      "prev_goal_price": 570000,
+      "price_at_write": 213500,
+      "goal_change_pct": -47.4,
+      "upside_pct": 40.5,
+      "read_count": 1361,
+      "key_points": [
+        "트럼프 대통령의 BAAJA 서명으로 에너지 인프라 및 AI 데이터센터 인허가 절차 간소화 수혜",
+        "대형 AI 데이터센터의 전력망 개선 비용 분담 규정으로 송전망 확충 및 프로젝트 가속화"
+      ],
+      "risk_point": "목표주가 300,000원으로 47.4% 대폭 하향 조정된 만큼 밸류에이션 및 단기 센티먼트 재평가 부담",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20261207_company_330146000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98664"
+    },
+    {
+      "report_id": "S2",
+      "stock_name": "롯데쇼핑",
+      "stock_code": "023530",
+      "broker": "키움증권",
+      "write_date": "2026-12-07",
+      "title": "할인점에 대한 기대와 백화점에 대한 우려",
+      "tag": "목표가 하향",
+      "opinion": "Buy",
+      "goal_price": 110000,
+      "prev_goal_price": 130000,
+      "price_at_write": 77800,
+      "goal_change_pct": -15.4,
+      "upside_pct": 41.4,
+      "read_count": 1069,
+      "key_points": [
+        "4분기 연결 영업이익 1,892억원으로 하향 조정, 목표가 110,000원으로 15.4% 하향",
+        "주식시장 급락 자산효과 악화와 원화 강세로 백화점 기존점 성장률 둔화 및 희망퇴직 인건비 반영"
+      ],
+      "risk_point": "소비 심리 위축에 따른 고마진 명품·외국인 매출 둔화 및 일회성 비용 증가",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20261207_company_8322000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98663"
+    },
+    {
+      "report_id": "S3",
+      "stock_name": "에프에스티",
+      "stock_code": "036810",
+      "broker": "유안타증권",
+      "write_date": "2026-12-07",
+      "title": "EUV 장비로 문 열고, 펠리클로 레벨업",
+      "tag": "실적 호조",
+      "opinion": "Buy",
+      "goal_price": 48000,
+      "prev_goal_price": 48000,
+      "price_at_write": 26500,
+      "goal_change_pct": 0.0,
+      "upside_pct": 81.1,
+      "read_count": 1246,
+      "key_points": [
+        "4Q26 영업이익 20억원으로 흑자전환 예상, 일회성 비용 제외 시 하반기 영업이익 약 80억원 추산",
+        "2027년 연간 매출 4,630억원(YoY +37.4%), 영업이익 501억원(YoY +437.9%) 사상 최대 실적 전망",
+        "칠러 P5·용인·테일러 투자 수혜 및 SiC 포커스링 점유율 확대로 자회사 고성장"
+      ],
+      "risk_point": "반도체 고객사 설비투자(CapEx) 집행 속도 지연 가능성",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/18/20261207_company_75041000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98666"
+    },
+    {
+      "report_id": "S4",
+      "stock_name": "아이엘",
+      "stock_code": "307180",
+      "broker": "키움증권",
+      "write_date": "2026-12-07",
+      "title": "중국 휴머노이드와 파트너십 다지기",
+      "tag": "실적/리스크 주의",
+      "opinion": "없음",
+      "goal_price": null,
+      "prev_goal_price": null,
+      "price_at_write": 3990,
+      "goal_change_pct": null,
+      "upside_pct": null,
+      "read_count": 1148,
+      "key_points": [
+        "자동차 램프 실리콘 렌즈 수직계열화 구축 및 2026년 3분기까지 영업흑자 기조 유지",
+        "보스턴 다이내믹스향 실리콘 렌즈 공급 추진으로 로봇 부품 영역 확장"
+      ],
+      "risk_point": "외부 자금 조달 필요성에 따른 전환사채(CB) 오버행 및 유상증자 등 주가 희석 리스크 염두",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20261207_company_171125000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98662"
+    },
+    {
+      "report_id": "S5",
+      "stock_name": "나인테크",
+      "stock_code": "267320",
+      "broker": "한국IR협의회",
+      "write_date": "2026-12-07",
+      "title": "27년 신규 ESS장비 수주 기대. 신사업으로 성장축 다변화",
+      "tag": "신규 커버리지",
+      "opinion": "없음",
+      "goal_price": null,
+      "prev_goal_price": null,
+      "price_at_write": null,
+      "goal_change_pct": null,
+      "upside_pct": null,
+      "read_count": 1156,
+      "key_points": [
+        "LG엔솔 공급 레퍼런스 바탕 고용량 ESS 셀 조립장비 개발, 2027년 2차전지 장비 매출 580억원(YoY +64.3%) 추정",
+        "전고체 배터리 부품, 나트륨이온 배터리, 열전소자 AI 서버 냉각 등 신사업 다각화 추진",
+        "2027년 연결 매출 1,220억원(YoY +36.5%), 영업이익 44억원(YoY +54.5%) 전망"
+      ],
+      "risk_point": "2027F PER 45.8배로 밸류에이션 부담 상존 및 고객사 ESS 투자 집행 지연 리스크",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20261207_company_601216000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98661"
+    },
+    {
+      "report_id": "S6",
+      "stock_name": "에이피알",
+      "stock_code": "278470",
+      "broker": "IBK투자증권",
+      "write_date": "2026-12-07",
+      "title": "외형 성장에 더해지는 사업 포트폴리오 확장",
+      "tag": "실적 호조",
+      "opinion": "매수",
+      "goal_price": 500000,
+      "prev_goal_price": 500000,
+      "price_at_write": 307500,
+      "goal_change_pct": 0.0,
+      "upside_pct": 62.6,
+      "read_count": 1164,
+      "key_points": [
+        "블랙프라이데이 기간 아마존 미국 16개 등 유럽 주요국 18~26개 상위 랭크 및 얼타뷰티 프레스티지 1위 달성",
+        "2026년 북미 매출 1조 4,148억원, 유럽 매출 5,401억원 등 글로벌 고성장 지속 전망",
+        "유럽 해상운송 전환으로 2027년 1분기부터 점진적 물류비 절감 및 수익성 개선 기대"
+      ],
+      "risk_point": "글로벌 마케팅 경쟁 심화 및 오프라인 채널 안착 과정에서의 판촉 비용 확대 가능성",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20261207_company_626097000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98659"
+    }
+  ],
+  "watch_points": [
+    "오픈AI 매출 둔화 및 미 반도체 급락 충격에 따른 국내 IT/반도체 대형주 추가 차익 매물 소화 여부 점검",
+    "미국 BAAJA 법안 통과로 인허가 간소화 수혜가 기대되는 전력망·송전 인프라 및 데이터센터 관련 건설주 흐름 주시",
+    "이번 주 예정된 선물옵션 동시만기일(10일), 미국 12월 FOMC 결과 및 글로벌 금리 경로 체크"
+  ]
+}

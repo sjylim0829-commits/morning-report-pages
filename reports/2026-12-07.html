@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026-12-07 아침 증권사 리포트 브리핑</title>
+  <meta name="description" content="AI 수익성 우려와 차익 매물에 증시 급락, 데이터센터·실적 개선주 주목" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="☀️ 2026-12-07 아침 증권사 리포트 브리핑" />
+  <meta property="og:description" content="AI 수익성 우려와 차익 매물에 증시 급락, 데이터센터·실적 개선주 주목" />
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --surface: #ffffff;
+      --surface-soft: #f8fafc;
+      --text: #111827;
+      --muted: #5b6577;
+      --border: #e5e9f0;
+      --accent: #2563eb;
+      --up: #dc2626;
+      --up-bg: #fef2f2;
+      --down: #2563eb;
+      --down-bg: #eff6ff;
+      --warn-bg: #fffbeb;
+      --warn-text: #92400e;
+      --radius: 14px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --surface: #1e293b;
+        --surface-soft: #0f172a;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #334155;
+        --accent: #60a5fa;
+        --up: #f87171;
+        --up-bg: #3b1820;
+        --down: #60a5fa;
+        --down-bg: #172554;
+        --warn-bg: #33270d;
+        --warn-text: #fcd34d;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container { max-width: 820px; margin: 0 auto; padding: 16px 14px 48px; }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 18px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    }
+    .hero-top {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px;
+      margin-bottom: 10px;
+    }
+    .date-label { font-size: 13px; font-weight: 700; color: var(--accent); letter-spacing: 0.02em; }
+    .hero h1 { margin: 0 0 10px; font-size: 21px; line-height: 1.35; }
+    .hero-stats { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 10px; }
+    .archive-bar {
+      margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border);
+      display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    }
+    .archive-bar label { font-size: 12px; color: var(--muted); font-weight: 600; }
+    .archive-bar select {
+      flex: 1; min-width: 200px; padding: 7px 10px; border-radius: 8px;
+      border: 1px solid var(--border); background: var(--surface-soft); color: var(--text); font-size: 13px;
+    }
+    .quick-nav {
+      display: flex; gap: 8px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 16px;
+    }
+    .quick-nav a {
+      white-space: nowrap; text-decoration: none; font-size: 13px; font-weight: 600;
+      color: var(--text); background: var(--surface); border: 1px solid var(--border);
+      padding: 7px 12px; border-radius: 999px;
+    }
+    .section { margin-bottom: 24px; }
+    .section-title {
+      font-size: 17px; font-weight: 800; margin: 0 0 12px;
+      display: flex; align-items: center; gap: 6px;
+    }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 16px; margin-bottom: 12px;
+      box-shadow: 0 1px 6px rgba(0, 0, 0, 0.03);
+    }
+    .stock-title-row {
+      display: flex; justify-content: space-between; align-items: flex-start; gap: 8px;
+    }
+    .card h3 { margin: 0; font-size: 16px; line-height: 1.4; }
+    .ticker { font-size: 12px; font-weight: 500; color: var(--muted); margin-left: 4px; }
+    .sub-meta {
+      font-size: 12px; color: var(--muted); margin-top: 5px;
+      display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
+    }
+    .badge {
+      display: inline-block; font-size: 11px; font-weight: 700;
+      padding: 3px 8px; border-radius: 999px; white-space: nowrap;
+    }
+    .mood-bull { background: var(--up-bg); color: var(--up); }
+    .mood-bear { background: var(--down-bg); color: var(--down); }
+    .mood-mixed, .mood-caution { background: var(--warn-bg); color: var(--warn-text); }
+    .tag-up { background: var(--up-bg); color: var(--up); }
+    .tag-down { background: var(--down-bg); color: var(--down); }
+    .tag-issue { background: var(--warn-bg); color: var(--warn-text); }
+    .tag-sector { background: var(--down-bg); color: var(--down); margin-right: 4px; }
+    .delta-up { background: var(--up-bg); color: var(--up); }
+    .delta-down { background: var(--down-bg); color: var(--down); }
+    .meta-pill {
+      font-size: 11px; font-weight: 600; padding: 2px 7px; border-radius: 6px;
+      background: var(--surface-soft); border: 1px solid var(--border);
+    }
+    .price-bar {
+      margin: 10px 0 8px; padding: 9px 12px; border-radius: 10px;
+      background: var(--surface-soft); font-size: 14px;
+    }
+    .price-prev { color: var(--muted); text-decoration: line-through; }
+    .price-now { font-size: 15px; }
+    .report-title { margin: 6px 0 8px; font-size: 14px; font-weight: 600; color: var(--text); }
+    .bullet-list { margin: 0; padding-left: 18px; font-size: 14px; }
+    .bullet-list li { margin-bottom: 5px; }
+    .risk-box, .impact-box {
+      margin-top: 10px; padding: 9px 11px; border-radius: 10px;
+      font-size: 13px; background: var(--warn-bg); color: var(--warn-text);
+    }
+    .impact-box { background: var(--surface-soft); color: var(--text); border-left: 3px solid var(--accent); }
+    .sector-summary { margin: 8px 0; font-size: 14px; }
+    .card-links, .source-chips {
+      margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px;
+    }
+    .btn-link, .source-chip {
+      text-decoration: none; font-size: 12px; font-weight: 600;
+      padding: 6px 10px; border-radius: 8px; border: 1px solid var(--border);
+      color: var(--text); background: var(--surface-soft);
+    }
+    .btn-link.primary {
+      background: var(--accent); color: #ffffff; border-color: var(--accent);
+    }
+    .empty-msg { color: var(--muted); font-size: 14px; padding: 12px; }
+    footer {
+      margin-top: 32px; padding-top: 14px; border-top: 1px solid var(--border);
+      font-size: 12px; color: var(--muted); text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="hero-top">
+        <span class="date-label">☀️ 2026-12-07 모닝 증권사 리포트</span>
+        <span class="badge mood-caution">⚠️ 경계</span>
+      </div>
+      <h1>AI 수익성 우려와 차익 매물에 증시 급락, 데이터센터·실적 개선주 주목</h1>
+      <div class="hero-stats">
+        <span>생성: 2026-12-07 12:50 KST</span>
+        <span>수집: 142건 중 19건 선별</span>
+        <span>요약: gemini-3.8-flash</span>
+      </div>
+      <div class="archive-bar">
+        <label for="archive-select">지난 리포트</label>
+        <select id="archive-select" onchange="if(this.value) location.href=this.value;"><option value="../reports/2026-12-07.html" selected>2026-12-07 — AI 수익성 우려와 차익 매물에 증시 급락, 데</option><option value="../reports/2026-12-04.html">2026-12-04 — 메모리 업황 낙관론 속 전력·양자보안 부각, 실</option><option value="../reports/2026-12-03.html">2026-12-03 — AI·반도체 훈풍 속 실적과 신사업 중심 옥석 </option><option value="../reports/2026-12-01.html">2026-12-01 — 외국인 수급 유입 및 증안펀드 가동 속 반도체·</option><option value="../reports/2026-11-30.html">2026-11-30 — 증안펀드 가동 및 AI 저가 매수세 유입 속 반</option><option value="../reports/2026-11-28.html">2026-11-28 — 미 증시 휴장 속 지정학적 리스크 지속, 실적·</option><option value="../reports/2026-11-27.html">2026-11-27 — 미 증시 휴장 속 지정학적 긴장과 AI 수급 변</option><option value="../reports/2026-11-26.html">2026-11-26 — 코스피 6.2% 급락 속 AI 우려와 관세 부담</option></select>
+      </div>
+    </header>
+
+    <nav class="quick-nav">
+      <a href="#market">📈 주요 시황</a>
+      <a href="#target-up">🚀 목표가 상향 (4)</a>
+      <a href="#issues">🔥 이슈 종목 (6)</a>
+      <a href="#sectors">🏭 산업/섹터 (4)</a>
+      <a href="#watch">✅ 장전 체크</a>
+    </nav>
+
+    <section id="market" class="section">
+      <h2 class="section-title">📈 주요 시황 & 거시경제</h2>
+      <div class="card">
+        <ul class="bullet-list"><li>오픈AI 4분기 내부 매출 목표치 약 20% 미달 보도 및 엔비디아 분기보고서 제출 지연 우려로 미 기술주 급락, 필라델피아 반도체 지수 하락 등 AI 수익성 의구심 부각</li><li>국내 증시는 단기 급등에 따른 차익실현 매물과 위험자산 선호 심리 위축으로 코스피 5.0%, 코스닥 5.9% 급락하며 양 시장 매도 사이드카 발동</li><li>미국 11월 비농업 고용 부진(-6천명)으로 10년물 국채수익률 하락 및 긴축 경계는 완화되었으나, 12월 FOMC 및 BoJ 금리 인상 가능성 등 통화정책 이벤트 주시 필요</li></ul>
+        <div class="source-chips"><a class="source-chip" href="https://stock.pstatic.net/stock-research/market/58/20261207_market_594151000.pdf" target="_blank" rel="noopener">📄 KB증권 · 12/7 KB 리서치 모닝코멘트</a><a class="source-chip" href="https://stock.pstatic.net/stock-research/market/63/20261207_market_941569000.pdf" target="_blank" rel="noopener">📄 유진투자증권 · 주간 증시 브리핑</a><a class="source-chip" href="https://stock.pstatic.net/stock-research/market/40/20261207_market_270267000.pdf" target="_blank" rel="noopener">📄 IBK투자증권 · [IBKS Daily] Morning Brief(2…</a><a class="source-chip" href="https://stock.pstatic.net/stock-research/market/21/20261207_market_54185000.pdf" target="_blank" rel="noopener">📄 신한투자증권 · Daily 신한생각 (12월 7일)</a><a class="source-chip" href="https://stock.pstatic.net/stock-research/market/76/20261207_market_588951000.pdf" target="_blank" rel="noopener">📄 다올투자증권 · Daily Morning Brief(2026.12.…</a></div>
+      </div>
+    </section>
+
+    <section id="target-up" class="section">
+      <h2 class="section-title">🚀 목표가 상향 핵심 종목</h2>
+      
+    <article class="card stock-card">
+      <div class="card-head">
+        <div class="stock-title-row">
+          <h3>자이에스앤디 <span class="ticker">317400</span></h3>
+          <span class="badge tag-up">목표가 상향</span>
+        </div>
+        <div class="sub-meta">
+          <span>한화투자증권</span> · <span>2026-12-04</span>
+          <span class="meta-pill">Buy</span> <span class="meta-pill delta-up">괴리율 +96.1%</span>
+        </div>
+      </div>
+      <div class="price-bar"><span class="price-prev">10,000원</span> → <strong class="price-now">14,000원</strong> <span class="badge delta-up">+40.0%</span></div>
+      <p class="report-title">4분기부터 확인될 실적 성장</p>
+      <ul class="bullet-list"><li>건축 부문 실행원가율 확정 및 주택 부문 3분기 흑자전환에 이어 4분기부터 가파른 실적 개선 본격화</li><li>올해 주택 착공 9개 현장(약 9,400억원) 확보 및 내년 착공 확대로 주택 매출 고성장 지속 전망</li><li>동해 AIDC 시공 참여 가시화 시 추가적인 실적 추정치 상향 기대</li></ul>
+      <div class="risk-box"><strong>유의/리스크</strong> 주택 착공 지연 및 신규 데이터센터 프로젝트 수주 가시화 여부 모니터링 필요</div>
+      <div class="card-links"><a class="btn-link primary" href="https://stock.pstatic.net/stock-research/company/16/20261204_company_400105000.pdf" target="_blank" rel="noopener">📄 원문 PDF</a><a class="btn-link" href="https://stock.naver.com/research/company/98654" target="_blank" rel="noopener">🔗 네이버 리서치</a></div>
+    </article>
+    
+    <article class="card stock-card">
+      <div class="card-head">
+        <div class="stock-title-row">
+          <h3>코나아이 <span class="ticker">052400</span></h3>
+          <span class="badge tag-up">목표가 상향</span>
+        </div>
+        <div class="sub-meta">
+          <span>신한투자증권</span> · <span>2026-12-04</span>
+          <span class="meta-pill">매수</span> <span class="meta-pill delta-up">괴리율 +127.3%</span>
+        </div>
+      </div>
+      <div class="price-bar"><span class="price-prev">38,000원</span> → <strong class="price-now">44,000원</strong> <span class="badge delta-up">+15.8%</span></div>
+      <p class="report-title">정책은 확정, 선명해진 성장의 방향</p>
+      <ul class="bullet-list"><li>2027년 지역화폐 국비 예산 2.56조원 확정으로 플랫폼 사업의 실적 성장 가시성 확보</li><li>미국 PSC 인수를 통한 현지 생산·영업 기반 구축으로 북미 스마트카드 고객 다변화</li><li>2027년 예상 영업이익 1,364억원(추정치 +10% 상향) 및 현 주가 2027F PER 3.5배 수준의 밸류에이션 매력</li></ul>
+      <div class="risk-box"><strong>유의/리스크</strong> 정부 예산 집행 일정 변경 및 북미 시장 안착 속도에 따른 변동성</div>
+      <div class="card-links"><a class="btn-link primary" href="https://stock.pstatic.net/stock-research/company/21/20261204_company_102542000.pdf" target="_blank" rel="noopener">📄 원문 PDF</a><a class="btn-link" href="https://stock.naver.com/research/company/98632" target="_blank" rel="noopener">🔗 네이버 리서치</a></div>
+    </article>
+    
+    <article class="card stock-card">
+      <div class="card-head">
+        <div class="stock-title-row">
+          <h3>GS건설 <span class="ticker">006360</span></h3>
+          <span class="badge tag-up">턴어라운드/재평가</span>
+        </div>
+        <div class="sub-meta">
+          <span>한화투자증권</span> · <span>2026-12-07</span>
+          <span class="meta-pill">Buy</span> <span class="meta-pill delta-up">괴리율 +54.3%</span>
+        </div>
+      </div>
+      <div class="price-bar"><span class="price-prev">45,000원</span> → <strong class="price-now">48,000원</strong> <span class="badge delta-up">+6.7%</span></div>
+      <p class="report-title">GS건설을 사는 첫 번째 이유</p>
+      <ul class="bullet-list"><li>대형 건설사 중 2027년 이익 증가율 최상위권 전망, 2026년 일회성 비용 반영 기저효과 종료</li><li>주택 착공 증가와 추가 비용 축소로 내년부터 영업이익 턴어라운드 본격화</li><li>동해 AIDC 사업 참여가 실적 개선 기울기를 가파르게 할 핵심 알파 요인</li></ul>
+      <div class="risk-box"><strong>유의/리스크</strong> 국내 주택 경기 회복 둔화 및 분양·착공 일정 차질 리스크</div>
+      <div class="card-links"><a class="btn-link primary" href="https://stock.pstatic.net/stock-research/company/16/20261207_company_980147000.pdf" target="_blank" rel="noopener">📄 원문 PDF</a><a class="btn-link" href="https://stock.naver.com/research/company/98667" target="_blank" rel="noopener">🔗 네이버 리서치</a></div>
+    </article>
+    
+    <article class="card stock-card">
+      <div class="card-head">
+        <div class="stock-title-row">
+          <h3>티엘비 <span class="ticker">356860</span></h3>
+          <span class="badge tag-up">실적 서프라이즈</span>
+        </div>
+        <div class="sub-meta">
+          <span>대신증권</span> · <span>2026-12-07</span>
+          <span class="meta-pill">Buy</span> <span class="meta-pill delta-up">괴리율 +29.4%</span>
+        </div>
+      </div>
+      <div class="price-bar"><span class="price-prev">60,000원</span> → <strong class="price-now">63,000원</strong> <span class="badge delta-up">+5.0%</span></div>
+      <p class="report-title">깜짝실적의 연속! 4Q 확대, 2027년 점프!</p>
+      <ul class="bullet-list"><li>4Q26 예상 매출 1,212억원(YoY +67.1%), 영업이익 245억원(YoY +185.4%)으로 10분기 연속 QoQ 성장 예상</li><li>2027년 매출 5,817억원(YoY +53.4%), 영업이익 1,223억원(YoY +89.4%)으로 사상 최대 실적 경신 전망</li><li>실적 호조를 반영해 2026년, 2027년 EPS를 각각 5.0%, 22.4% 상향 조정</li></ul>
+      <div class="risk-box"><strong>유의/리스크</strong> 전방 메모리 및 IT 수요 둔화 시 고성장세 지속 여부 불확실성</div>
+      <div class="card-links"><a class="btn-link primary" href="https://stock.pstatic.net/stock-research/company/15/20261207_company_874049000.pdf" target="_blank" rel="noopener">📄 원문 PDF</a><a class="btn-link" href="https://stock.naver.com/research/company/98665" target="_blank" rel="noopener">🔗 네이버 리서치</a></div>
+    </article>
+    
+    </section>
+
+    <section id="issues" class="section">
+      <h2 class="section-title">🔥 이슈 & 주목 종목</h2>
+      
+    <article class="card stock-card">
+      <div class="card-head">
+        <div class="stock-title-row">
+          <h3>LS <span class="ticker">006260</span></h3>
+          <span class="badge tag-down">목표가 하향</span>
+        </div>
+        <div class="sub-meta">
+          <span>iM증권</span> · <span>2026-12-07</span>
+          <span class="meta-pill">Buy</span> <span class="meta-pill delta-up">괴리율 +40.5%</span>
+        </div>
+      </div>
+      <div class="price-bar"><span class="price-prev">570,000원</span> → <strong class="price-now">300,000원</strong> <span class="badge delta-down">-47.4%</span></div>
+      <p class="report-title">BAAJA 수혜 집합체</p>
+      <ul class="bullet-list"><li>트럼프 대통령의 BAAJA 서명으로 에너지 인프라 및 AI 데이터센터 인허가 절차 간소화 수혜</li><li>대형 AI 데이터센터의 전력망 개선 비용 분담 규정으로 송전망 확충 및 프로젝트 가속화</li></ul>
+      <div class="risk-box"><strong>유의/리스크</strong> 목표주가 300,000원으로 47.4% 대폭 하향 조정된 만큼 밸류에이션 및 단기 센티먼트 재평가 부담</div>
+      <div class="card-links"><a class="btn-link primary" href="https://stock.pstatic.net/stock-research/company/61/20261207_company_330146000.pdf" target="_blank" rel="noopener">📄 원문 PDF</a><a class="btn-link" href="https://stock.naver.com/research/company/98664" target="_blank" rel="noopener">🔗 네이버 리서치</a></div>
+    </article>
+    
+    <article class="card stock-card">
+      <div class="card-head">
+        <div class="stock-title-row">
+          <h3>롯데쇼핑 <span class="ticker">023530</span></h3>
+          <span class="badge tag-down">목표가 하향</span>
+        </div>
+        <div class="sub-meta">
+          <span>키움증권</span> · <span>2026-12-07</span>
+          <span class="meta-pill">Buy</span> <span class="meta-pill delta-up">괴리율 +41.4%</span>
+        </div>
+      </div>
+      <div class="price-bar"><span class="price-prev">130,000원</span> → <strong class="price-now">110,000원</strong> <span class="badge delta-down">-15.4%</span></div>
+      <p class="report-title">할인점에 대한 기대와 백화점에 대한 우려</p>
+      <ul class="bullet-list"><li>4분기 연결 영업이익 1,892억원으로 하향 조정, 목표가 110,000원으로 15.4% 하향</li><li>주식시장 급락 자산효과 악화와 원화 강세로 백화점 기존점 성장률 둔화 및 희망퇴직 인건비 반영</li></ul>
+      <div class="risk-box"><strong>유의/리스크</strong> 소비 심리 위축에 따른 고마진 명품·외국인 매출 둔화 및 일회성 비용 증가</div>
+      <div class="card-links"><a class="btn-link primary" href="https://stock.pstatic.net/stock-research/company/39/20261207_company_8322000.pdf" target="_blank" rel="noopener">📄 원문 PDF</a><a class="btn-link" href="https://stock.naver.com/research/company/98663" target="_blank" rel="noopener">🔗 네이버 리서치</a></div>
+    </article>
+    
+    <article class="card stock-card">
+      <div class="card-head">
+        <div class="stock-title-row">
+          <h3>에프에스티 <span class="ticker">036810</span></h3>
+          <span class="badge tag-issue">실적 호조</span>
+        </div>
+        <div class="sub-meta">
+          <span>유안타증권</span> · <span>2026-12-07</span>
+          <span class="meta-pill">Buy</span> <span class="meta-pill delta-up">괴리율 +81.1%</span>
+        </div>
+      </div>
+      <div class="price-bar"><span class="price-prev">48,000원</span> → <strong class="price-now">48,000원</strong> <span class="badge delta-up">+0.0%</span></div>
+      <p class="report-title">EUV 장비로 문 열고, 펠리클로 레벨업</p>
+      <ul class="bullet-list"><li>4Q26 영업이익 20억원으로 흑자전환 예상, 일회성 비용 제외 시 하반기 영업이익 약 80억원 추산</li><li>2027년 연간 매출 4,630억원(YoY +37.4%), 영업이익 501억원(YoY +437.9%) 사상 최대 실적 전망</li><li>칠러 P5·용인·테일러 투자 수혜 및 SiC 포커스링 점유율 확대로 자회사 고성장</li></ul>
+      <div class="risk-box"><strong>유의/리스크</strong> 반도체 고객사 설비투자(CapEx) 집행 속도 지연 가능성</div>
+      <div class="card-links"><a class="btn-link primary" href="https://stock.pstatic.net/stock-research/company/18/20261207_company_75041000.pdf" target="_blank" rel="noopener">📄 원문 PDF</a><a class="btn-link" href="https://stock.naver.com/research/company/98666" target="_blank" rel="noopener">🔗 네이버 리서치</a></div>
+    </article>
+    
+    <article class="card stock-card">
+      <div class="card-head">
+        <div class="stock-title-row">
+          <h3>아이엘 <span class="ticker">307180</span></h3>
+          <span class="badge tag-issue">실적/리스크 주의</span>
+        </div>
+        <div class="sub-meta">
+          <span>키움증권</span> · <span>2026-12-07</span>
+          <span class="meta-pill">없음</span> 
+        </div>
+      </div>
+      
+      <p class="report-title">중국 휴머노이드와 파트너십 다지기</p>
+      <ul class="bullet-list"><li>자동차 램프 실리콘 렌즈 수직계열화 구축 및 2026년 3분기까지 영업흑자 기조 유지</li><li>보스턴 다이내믹스향 실리콘 렌즈 공급 추진으로 로봇 부품 영역 확장</li></ul>
+      <div class="risk-box"><strong>유의/리스크</strong> 외부 자금 조달 필요성에 따른 전환사채(CB) 오버행 및 유상증자 등 주가 희석 리스크 염두</div>
+      <div class="card-links"><a class="btn-link primary" href="https://stock.pstatic.net/stock-research/company/39/20261207_company_171125000.pdf" target="_blank" rel="noopener">📄 원문 PDF</a><a class="btn-link" href="https://stock.naver.com/research/company/98662" target="_blank" rel="noopener">🔗 네이버 리서치</a></div>
+    </article>
+    
+    <article class="card stock-card">
+      <div class="card-head">
+        <div class="stock-title-row">
+          <h3>나인테크 <span class="ticker">267320</span></h3>
+          <span class="badge tag-issue">신규 커버리지</span>
+        </div>
+        <div class="sub-meta">
+          <span>한국IR협의회</span> · <span>2026-12-07</span>
+          <span class="meta-pill">없음</span> 
+        </div>
+      </div>
+      
+      <p class="report-title">27년 신규 ESS장비 수주 기대. 신사업으로 성장축 다변화</p>
+      <ul class="bullet-list"><li>LG엔솔 공급 레퍼런스 바탕 고용량 ESS 셀 조립장비 개발, 2027년 2차전지 장비 매출 580억원(YoY +64.3%) 추정</li><li>전고체 배터리 부품, 나트륨이온 배터리, 열전소자 AI 서버 냉각 등 신사업 다각화 추진</li><li>2027년 연결 매출 1,220억원(YoY +36.5%), 영업이익 44억원(YoY +54.5%) 전망</li></ul>
+      <div class="risk-box"><strong>유의/리스크</strong> 2027F PER 45.8배로 밸류에이션 부담 상존 및 고객사 ESS 투자 집행 지연 리스크</div>
+      <div class="card-links"><a class="btn-link primary" href="https://stock.pstatic.net/stock-research/company/74/20261207_company_601216000.pdf" target="_blank" rel="noopener">📄 원문 PDF</a><a class="btn-link" href="https://stock.naver.com/research/company/98661" target="_blank" rel="noopener">🔗 네이버 리서치</a></div>
+    </article>
+    
+    <article class="card stock-card">
+      <div class="card-head">
+        <div class="stock-title-row">
+          <h3>에이피알 <span class="ticker">278470</span></h3>
+          <span class="badge tag-issue">실적 호조</span>
+        </div>
+        <div class="sub-meta">
+          <span>IBK투자증권</span> · <span>2026-12-07</span>
+          <span class="meta-pill">매수</span> <span class="meta-pill delta-up">괴리율 +62.6%</span>
+        </div>
+      </div>
+      <div class="price-bar"><span class="price-prev">500,000원</span> → <strong class="price-now">500,000원</strong> <span class="badge delta-up">+0.0%</span></div>
+      <p class="report-title">외형 성장에 더해지는 사업 포트폴리오 확장</p>
+      <ul class="bullet-list"><li>블랙프라이데이 기간 아마존 미국 16개 등 유럽 주요국 18~26개 상위 랭크 및 얼타뷰티 프레스티지 1위 달성</li><li>2026년 북미 매출 1조 4,148억원, 유럽 매출 5,401억원 등 글로벌 고성장 지속 전망</li><li>유럽 해상운송 전환으로 2027년 1분기부터 점진적 물류비 절감 및 수익성 개선 기대</li></ul>
+      <div class="risk-box"><strong>유의/리스크</strong> 글로벌 마케팅 경쟁 심화 및 오프라인 채널 안착 과정에서의 판촉 비용 확대 가능성</div>
+      <div class="card-links"><a class="btn-link primary" href="https://stock.pstatic.net/stock-research/company/40/20261207_company_626097000.pdf" target="_blank" rel="noopener">📄 원문 PDF</a><a class="btn-link" href="https://stock.naver.com/research/company/98659" target="_blank" rel="noopener">🔗 네이버 리서치</a></div>
+    </article>
+    
+    </section>
+
+    <section id="sectors" class="section">
+      <h2 class="section-title">🏭 주목 산업 / 섹터 이슈</h2>
+      
+    <article class="card sector-card">
+      <div class="stock-title-row">
+        <h3><span class="badge tag-sector">화장품</span> Weekly Retail-Cos.Letter: 2026년 화장품 수출 증가율은 4분기가 가장 높을 듯</h3>
+      </div>
+      <div class="sub-meta">하나증권 · 2026-12-07</div>
+      <p class="sector-summary">11월 화장품 수출액은 11.69억 달러(YoY +53%)로 2개월 연속 50%대 고신장을 기록했습니다. 미국·유럽 등 오프라인 채널 신규 진출 확대와 인디 브랜드 입점 효과로 ODM 업체들이 연말 휴가 없이 풀가동 중입니다.</p>
+      <div class="impact-box"><strong>영향/포인트</strong> 해외 유통 채널 확대와 견조한 물량 성장을 바탕으로 4분기 및 연말 화장품·ODM 업종 실적 호조 기대</div>
+      <div class="card-links"><a class="btn-link primary" href="https://stock.pstatic.net/stock-research/industry/57/20261207_industry_205505000.pdf" target="_blank" rel="noopener">📄 원문 PDF</a><a class="btn-link" href="https://stock.naver.com/research/industry/47433" target="_blank" rel="noopener">🔗 리서치 보기</a></div>
+    </article>
+    
+    <article class="card sector-card">
+      <div class="stock-title-row">
+        <h3><span class="badge tag-sector">미디어/엔터/레저</span> 신한 플랫폼팀 Weekly: 돈이 되는 오지랖(12월 1주차)</h3>
+      </div>
+      <div class="sub-meta">신한투자증권 · 2026-12-07</div>
+      <p class="sector-summary">중국의 원정도박 방지 조례 공포로 11월 카지노 3사 매출이 YoY 감소(파라다이스 -6%, GKL -2%, 롯데관광개발 -26%)하며 단기 수급이 악화되었습니다. 반면 엔터는 BTS 월드투어 누적 매출 7.6억 달러 기록, 미디어는 티빙 글로벌 진출 등으로 모멘텀을 모색 중입니다.</p>
+      <div class="impact-box"><strong>영향/포인트</strong> 카지노 업종은 중국 규제 여파로 단기 센티먼트 둔화 불가피, 엔터·콘텐츠주는 대형 IP 기반 차별화 진행</div>
+      <div class="card-links"><a class="btn-link primary" href="https://www.shinhansec.com/siw/insights/research/list/view-popup.do" target="_blank" rel="noopener">📄 원문 PDF</a><a class="btn-link" href="https://stock.naver.com/research/industry/47430" target="_blank" rel="noopener">🔗 리서치 보기</a></div>
+    </article>
+    
+    <article class="card sector-card">
+      <div class="stock-title-row">
+        <h3><span class="badge tag-sector">건설</span> 신한 건설 Weekly(12월 1주차)</h3>
+      </div>
+      <div class="sub-meta">신한투자증권 · 2026-12-07</div>
+      <p class="sector-summary">데이터센터 앵커테넌트 유치와 미 신규 원전 발주 기대감으로 주간 건설업종 주가가 7.8% 상승했습니다. 자이S&amp;D, GS건설 등 데이터센터 관련주와 삼성E&amp;A, 현대건설 등 원전·CapEx 수혜주의 강세가 두드러졌습니다.</p>
+      <div class="impact-box"><strong>영향/포인트</strong> 데이터센터 유치 및 미국 원전 프로젝트 구체화 일정에 따라 데이터센터·원전 중심 건설사 비중 확대 유효</div>
+      <div class="card-links"><a class="btn-link primary" href="https://www.shinhansec.com/siw/insights/research/list/view-popup.do" target="_blank" rel="noopener">📄 원문 PDF</a><a class="btn-link" href="https://stock.naver.com/research/industry/47442" target="_blank" rel="noopener">🔗 리서치 보기</a></div>
+    </article>
+    
+    <article class="card sector-card">
+      <div class="stock-title-row">
+        <h3><span class="badge tag-sector">디지털자산</span> 디지털 자산 Daily</h3>
+      </div>
+      <div class="sub-meta">유안타증권 · 2026-12-07</div>
+      <p class="sector-summary">NSA 및 클라우드플레어의 암호 보안 경고, ETF 자금 유출 등으로 비트코인이 급락했으나 단기 투매 바닥 확인 후 4만 5천 달러 선으로 반등했습니다. 온체인 지표상 손실 구간 바닥권에 진입했으나 거시경제 불안과 12월 금리인상 경계감은 잔존합니다.</p>
+      <div class="impact-box"><strong>영향/포인트</strong> 암호화폐 관련 단기 위험회피 심리가 주식시장 및 관련 성장주 변동성을 확대할 요인으로 작용</div>
+      <div class="card-links"><a class="btn-link primary" href="https://stock.pstatic.net/stock-research/industry/18/20261207_industry_695865000.pdf" target="_blank" rel="noopener">📄 원문 PDF</a><a class="btn-link" href="https://stock.naver.com/research/industry/47441" target="_blank" rel="noopener">🔗 리서치 보기</a></div>
+    </article>
+    
+    </section>
+
+    <section id="watch" class="section">
+      <h2 class="section-title">✅ 오늘 장전 체크포인트</h2>
+      <div class="card">
+        <ul class="bullet-list"><li>오픈AI 매출 둔화 및 미 반도체 급락 충격에 따른 국내 IT/반도체 대형주 추가 차익 매물 소화 여부 점검</li><li>미국 BAAJA 법안 통과로 인허가 간소화 수혜가 기대되는 전력망·송전 인프라 및 데이터센터 관련 건설주 흐름 주시</li><li>이번 주 예정된 선물옵션 동시만기일(10일), 미국 12월 FOMC 결과 및 글로벌 금리 경로 체크</li></ul>
+      </div>
+    </section>
+
+    <footer>
+      본 요약은 네이버 증권·한경 컨센서스 공개 리포트를 AI로 정리한 개인 참고용 자료이며, 투자 판단과 책임은 본인에게 있습니다.
+    </footer>
+  </main>
+</body>
+</html>
