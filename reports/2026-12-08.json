@@ -1,0 +1,328 @@
+{
+  "briefing_date": "2026-12-08",
+  "effective_dates": [
+    "2026-12-08",
+    "2026-12-07"
+  ],
+  "generated_at": "2026-12-08 16:54 KST",
+  "total_scanned": 122,
+  "selected_count": 18,
+  "model_used": "gemini-3.8-flash",
+  "headline": "글로벌 기술주 충격 속 반도체 피크아웃 우려 vs 인프라·실적 턴어라운드 주목",
+  "market_mood": "경계",
+  "kakao_summary": "[12/08 증권 리포트]\n시황: 美 기술주 급락·메모리 피크아웃 우려에 코스피 경계감, FOMC·CPI 대기\n상향: NHN(+32.1%), GS건설(+6.7%), 티엘비(+5.0%)\n이슈: BAAJA 법안 수혜 전력/건설 부각, 유통주 목표가 하향 주의",
+  "market_overview": [
+    "미국 증시는 엔비디아 내부통제 취약점 및 보고서 지연, 테슬라-스페이스X 합병 결렬, 번스타인의 메모리 정점 전망(마이크론 하향) 등으로 필라델피아 반도체지수가 급락하며 약세 마감했습니다.",
+    "국내 증시는 글로벌 기술주 충격과 메모리 반도체 피크아웃 우려로 대형 반도체주 중심 약세 출발이 예상되며, 외국인 수급 이탈 완화 여부가 장중 반등의 관건입니다.",
+    "반도체 변동성 확대 속에서 저PBR 종목 및 자본시장 개편 관련 주주환원 기대 종목군이 방어력을 보이며, 시장은 12월 FOMC, 브로드컴 실적, 미국 CPI 발표 등 주요 이벤트를 대기 중입니다."
+  ],
+  "market_sources": [
+    {
+      "report_id": "M1",
+      "title": "Daily Market Digest (12월 8일)",
+      "broker": "신한투자증권",
+      "category": "market",
+      "write_date": "2026-12-08",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/21/20261208_market_643192000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38438"
+    },
+    {
+      "report_id": "M2",
+      "title": "[IBKS Daily] Morning Brief(261208)",
+      "broker": "IBK투자증권",
+      "category": "market",
+      "write_date": "2026-12-08",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/40/20261208_market_238491000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38433"
+    },
+    {
+      "report_id": "M3",
+      "title": "SK증권 Global Carbon Market Daily_261208",
+      "broker": "SK증권",
+      "category": "market",
+      "write_date": "2026-12-08",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/64/20261208_market_782183000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38430"
+    },
+    {
+      "report_id": "M4",
+      "title": "[Market Time] 메모리 반도체 피크 아웃 우려 재확산",
+      "broker": "iM증권",
+      "category": "market",
+      "write_date": "2026-12-08",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/61/20261208_market_79180000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38436"
+    },
+    {
+      "report_id": "M5",
+      "title": "12/8 KB 리서치 모닝코멘트",
+      "broker": "KB증권",
+      "category": "market",
+      "write_date": "2026-12-08",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/58/20261208_market_929938000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38432"
+    }
+  ],
+  "sector_highlights": [
+    {
+      "report_id": "I1",
+      "sector": "인터넷포탈",
+      "title": "[IBKS Daily] 인터넷/게임",
+      "broker": "IBK투자증권",
+      "write_date": "2026-12-08",
+      "summary": "네오클라우드 기업 네비우스가 내년 상반기 한국 법인 설립을 추진하며 국내 AI GPU 클라우드 시장 진입을 예고했습니다. 고성능 GPU 서버 장애 복구 및 냉각 기술을 바탕으로 사업 확장을 노리고 있습니다.",
+      "impact": "국내 시장에서 NHN클라우드, SK텔레콤, 네이버클라우드 등 기존 사업자들과의 점유율 및 수주 경쟁이 본격화될 전망입니다.",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/40/20261208_industry_979607000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47448"
+    },
+    {
+      "report_id": "I2",
+      "sector": "자동차",
+      "title": "현실화",
+      "broker": "대신증권",
+      "write_date": "2026-12-08",
+      "summary": "12월 자동차 업종은 낙폭 과대 인식, CES 및 피지컬 AI 모멘텀, 배당 매력을 바탕으로 대응을 권고하며 최선호주로 기아, 현대차, 에스엘이 제시되었습니다.",
+      "impact": "현대모비스 및 현대위아의 사업부 매각 관련 주식매수청구권 청구 기간 도래로 인한 단기 주가 변동성 경계가 필요합니다.",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/15/20261208_industry_760195000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47462"
+    },
+    {
+      "report_id": "I3",
+      "sector": "기타 (리츠)",
+      "title": "리츠 체크포인트: 배당 안정성과 조달 경쟁력",
+      "broker": "대신증권",
+      "write_date": "2026-12-08",
+      "summary": "국내 리츠 시장은 12개월 선행 예상 배당수익률이 10.4%에 달함에도 불구하고, 제이알글로벌리츠의 회생신청에 따른 신용 및 유동성 불안과 금리 상승 부담으로 연초 대비 16.7% 하락했습니다.",
+      "impact": "향후 시장금리의 안정과 배당에 대한 신뢰 회복이 확인되기 전까지는 단기 투자심리 반등이 제한적일 수 있습니다.",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/15/20261208_industry_741454000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47461"
+    },
+    {
+      "report_id": "I4",
+      "sector": "건설",
+      "title": "BAAJA, 5차 국가철도망 수혜 분석",
+      "broker": "하나증권",
+      "write_date": "2026-12-08",
+      "summary": "미국 BAAJA(초당적 인허가 개혁법안) 통과로 에너지 인프라 인허가 단축 및 데이터센터 사업자의 전력망 비용 직접 부담이 법제화되며 비하인드더미터(BTM) 발전 투자가 가속화될 전망입니다. 국내에서는 236조원 규모의 5차 국가철도망 공청회가 진행되었습니다.",
+      "impact": "미국 SMR EPC 참여 기업(삼성물산, 현대건설, DL이앤씨)과 국내외 데이터센터 시공 수혜주(GS건설 등)의 수혜가 예상됩니다.",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/57/20261208_industry_572008000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47452"
+    }
+  ],
+  "target_up_picks": [
+    {
+      "report_id": "U1",
+      "stock_name": "NHN",
+      "stock_code": "181710",
+      "broker": "키움증권",
+      "write_date": "2026-12-08",
+      "title": "AI 브레이크다운",
+      "tag": "목표가 상향",
+      "opinion": "OutPerform",
+      "goal_price": 74000,
+      "prev_goal_price": 56000,
+      "price_at_write": 62400,
+      "goal_change_pct": 32.1,
+      "upside_pct": 18.6,
+      "read_count": 2038,
+      "key_points": [
+        "목표주가를 56,000원에서 74,000원으로 32.1% 상향하며 투자의견 Outperform을 유지했습니다.",
+        "AI 데이터센터 사업손익 시뮬레이션을 반영하여 2027년 지배주주순이익을 종전 대비 150억원 증분된 1,197억원으로 추정하고 목표 PER 20배를 적용했습니다."
+      ],
+      "risk_point": "네비우스 등 글로벌 네오클라우드 기업의 국내 진출에 따른 AI 클라우드 인프라 시장 경쟁 심화 가능성이 상존합니다.",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20261208_company_731274000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98673"
+    },
+    {
+      "report_id": "U2",
+      "stock_name": "GS건설",
+      "stock_code": "006360",
+      "broker": "한화투자증권",
+      "write_date": "2026-12-07",
+      "title": "GS건설을 사는 첫 번째 이유",
+      "tag": "목표가 상향",
+      "opinion": "Buy",
+      "goal_price": 48000,
+      "prev_goal_price": 45000,
+      "price_at_write": 31100,
+      "goal_change_pct": 6.7,
+      "upside_pct": 54.3,
+      "read_count": 4740,
+      "key_points": [
+        "목표주가를 45,000원에서 48,000원으로 6.7% 상향 조정하고 투자의견 Buy를 유지했습니다.",
+        "2026년 주택 착공 증가와 일회성 비용 축소에 힘입어 대형 건설사 중 2027년 가장 가파른 영업이익 턴어라운드가 기대되며, 동해 AIDC 착공이 추가 알파 요인으로 작용합니다."
+      ],
+      "risk_point": "주택 부문의 과거 부실 비용 정산 추이와 신규 프로젝트 공사진행 속도에 대한 모니터링이 필요합니다.",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20261207_company_980147000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98667"
+    },
+    {
+      "report_id": "U3",
+      "stock_name": "티엘비",
+      "stock_code": "356860",
+      "broker": "대신증권",
+      "write_date": "2026-12-07",
+      "title": "깜짝실적의 연속! 4Q 확대, 2027년 점프!",
+      "tag": "목표가 상향",
+      "opinion": "Buy",
+      "goal_price": 63000,
+      "prev_goal_price": 60000,
+      "price_at_write": 48700,
+      "goal_change_pct": 5.0,
+      "upside_pct": 29.4,
+      "read_count": 3786,
+      "key_points": [
+        "목표주가를 60,000원에서 63,000원으로 5.0% 상향 조정하고 투자의견 매수를 유지했습니다.",
+        "4Q26 매출 1,212억원(+67.1% YoY), 영업이익 245억원(+185.4% YoY)으로 10분기 연속 성장을 기록할 전망이며, 2027년 EPS 추정치를 +22.4% 상향했습니다."
+      ],
+      "risk_point": "글로벌 메모리 반도체 업황의 단기 피크아웃 우려에 따른 후방 PCB 부품 주문 변동 가능성을 주시해야 합니다.",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20261207_company_874049000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98665"
+    }
+  ],
+  "issue_stock_picks": [
+    {
+      "report_id": "S1",
+      "stock_name": "LS",
+      "stock_code": "006260",
+      "broker": "iM증권",
+      "write_date": "2026-12-07",
+      "title": "BAAJA 수혜 집합체",
+      "tag": "목표가 하향",
+      "opinion": "Buy",
+      "goal_price": 300000,
+      "prev_goal_price": 570000,
+      "price_at_write": 213500,
+      "goal_change_pct": -47.4,
+      "upside_pct": 40.5,
+      "read_count": 5672,
+      "key_points": [
+        "미국 BAAJA(에너지 인허가 개혁법안) 서명으로 발전소, 송전망, AI 데이터센터 프로젝트 추진 속도가 가속화되는 직접적 수혜가 기대됩니다.",
+        "장기 수혜 기대에도 불구하고 목표주가는 기존 570,000원에서 300,000원으로 47.4% 대폭 하향 조정되었습니다."
+      ],
+      "risk_point": "대규모 목표주가 하향에 따른 단기 투자심리 위축 및 밸류에이션 재조정 압력이 존재합니다.",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20261207_company_330146000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98664"
+    },
+    {
+      "report_id": "S2",
+      "stock_name": "신세계",
+      "stock_code": "004170",
+      "broker": "키움증권",
+      "write_date": "2026-12-08",
+      "title": "실적 가시성 확보가 중요",
+      "tag": "목표가 하향",
+      "opinion": "Buy",
+      "goal_price": 380000,
+      "prev_goal_price": 470000,
+      "price_at_write": 259500,
+      "goal_change_pct": -19.1,
+      "upside_pct": 46.4,
+      "read_count": 1756,
+      "key_points": [
+        "국내 주식시장 급락에 따른 자산효과 악화 및 원화 강세로 백화점 기존점 성장률이 둔화되며 4분기 연결 영업이익 전망치를 2,124억원으로 하향했습니다.",
+        "목표주가를 470,000원에서 380,000원으로 19.1% 하향 조정했습니다."
+      ],
+      "risk_point": "명품 매출 비중이 높아 소비 심리 위축 및 자산시장 부진에 따른 실적 둔화 민감도가 큽니다.",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20261208_company_726281000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98670"
+    },
+    {
+      "report_id": "S3",
+      "stock_name": "롯데쇼핑",
+      "stock_code": "023530",
+      "broker": "키움증권",
+      "write_date": "2026-12-07",
+      "title": "할인점에 대한 기대와 백화점에 대한 우려",
+      "tag": "목표가 하향",
+      "opinion": "Buy",
+      "goal_price": 110000,
+      "prev_goal_price": 130000,
+      "price_at_write": 77800,
+      "goal_change_pct": -15.4,
+      "upside_pct": 41.4,
+      "read_count": 4658,
+      "key_points": [
+        "백화점 매출 부진과 함께 주요 사업부 희망퇴직에 따른 일회성 인건비 발생을 반영해 4분기 영업이익 전망치를 1,892억원으로 낮췄습니다.",
+        "이에 따라 목표주가를 기존 130,000원에서 110,000원으로 15.4% 하향 조정했습니다."
+      ],
+      "risk_point": "백화점 업황 부진과 구조조정 비용 발생에 따른 단기 실적 가시성 저하가 부담 요인입니다.",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20261207_company_8322000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98663"
+    },
+    {
+      "report_id": "S4",
+      "stock_name": "SK텔레콤",
+      "stock_code": "017670",
+      "broker": "하나증권",
+      "write_date": "2026-12-08",
+      "title": "업사이드 리스크가 훨씬 더 큰 시점",
+      "tag": "배당/이슈",
+      "opinion": "Buy",
+      "goal_price": 140000,
+      "prev_goal_price": 140000,
+      "price_at_write": 72100,
+      "goal_change_pct": 0.0,
+      "upside_pct": 94.2,
+      "read_count": 2116,
+      "key_points": [
+        "투자의견 Buy 및 목표주가 140,000원을 유지하며 통신업종 최선호주로 제시되었습니다.",
+        "2027년 비과세 배당 실시 예정으로 세후 기대 배당수익률이 역사적 고점에 위치하며, 데이터센터 목표 미달 및 앤트로픽 가치 하락 우려는 이미 주가에 충분히 선반영되었습니다."
+      ],
+      "risk_point": "향후 5G 신규 주파수 경매 및 요금제 개편 과정에서의 정책적 불확실성이 존재합니다.",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20261208_company_116715000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98675"
+    },
+    {
+      "report_id": "S5",
+      "stock_name": "F&F",
+      "stock_code": "383220",
+      "broker": "한화투자증권",
+      "write_date": "2026-12-08",
+      "title": "테일러메이드 관련 코멘트 - 이제는 F&F의 시간",
+      "tag": "배당/이슈",
+      "opinion": "Buy",
+      "goal_price": 95000,
+      "prev_goal_price": 95000,
+      "price_at_write": 61800,
+      "goal_change_pct": 0.0,
+      "upside_pct": 53.7,
+      "read_count": 1576,
+      "key_points": [
+        "센트로이드로부터 테일러메이드 주식(100% 가치 약 28.5억 달러, 3.8조원) 양도 통지를 수령했으며, 14일 내 동일 조건의 우선인수권 행사 여부를 결정해야 합니다.",
+        "인수가 기준 2025년 EV/EBITDA는 13~14배 수준으로, 피어 대비 경영권 프리미엄이 거의 반영되지 않은 수준입니다."
+      ],
+      "risk_point": "우선인수권 행사 여부에 따른 대규모 자금 소요 및 자금 조달 리스크를 점검할 필요가 있습니다.",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20261208_company_308784000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98677"
+    },
+    {
+      "report_id": "S6",
+      "stock_name": "아스플로",
+      "stock_code": "159010",
+      "broker": "키움증권",
+      "write_date": "2026-12-08",
+      "title": "반도체 증설 사이클 수혜 지속 전망",
+      "tag": "실적 호조",
+      "opinion": "없음",
+      "goal_price": null,
+      "prev_goal_price": null,
+      "price_at_write": null,
+      "goal_change_pct": null,
+      "upside_pct": null,
+      "read_count": 1253,
+      "key_points": [
+        "반도체 팹 시공용 가스 배관 부품 풀라인업 업체로, 글로벌 톱티어 장비사 및 대만 파운드리 공급에 이어 2026년 북미 메모리/파운드리 퀄테스트를 완료했습니다.",
+        "2027년부터 북미 주요 고객사향 공급이 본격화되며 글로벌 거래선 확장에 따른 성장 사이클 수혜가 지속될 전망입니다."
+      ],
+      "risk_point": "글로벌 메모리 설비투자(CapEx) 속도 조절 시 시공용 부품 수주 일정이 지연될 수 있습니다.",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20261208_company_674104000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98671"
+    }
+  ],
+  "watch_points": [
+    "엔비디아 회계 노이즈 및 마이크론 투자의견 하향으로 촉발된 국내 반도체(삼성전자, SK하이닉스) 외국인 수급 이탈 강도 확인",
+    "미국 BAAJA 법안 최종 통과에 따른 전력기기·데이터센터·원전(SMR) 관련 수혜주의 차별화 장세 점검",
+    "이번 주 미국 12월 FOMC 기준금리 결정, 브로드컴 실적 발표, 미국 11월 CPI 등 대형 거시 이벤트 앞둔 관망 심리 유의"
+  ]
+}
