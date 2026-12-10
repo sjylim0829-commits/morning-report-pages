@@ -1,0 +1,312 @@
+{
+  "briefing_date": "2026-12-10",
+  "effective_dates": [
+    "2026-12-10"
+  ],
+  "generated_at": "2026-12-10 19:52 KST",
+  "total_scanned": 127,
+  "selected_count": 17,
+  "model_used": "gemini-3.8-flash",
+  "headline": "FOMC 기준금리 인상 속 반도체·AI 인프라 및 보안 모멘텀 주목",
+  "market_mood": "혼조",
+  "kakao_summary": "[12/10 증권 리포트]\n시황: FOMC 25bp 인상에도 美 반도체 반등, 국내 대형 반도체 중심 상승 출발 전망\n상향: LG씨엔에스(+19.6%), 동국제약(+17.2%)\n이슈: 로봇 부품사 생산능력 확대 및 차세대 배터리 장비 수주 모멘텀 주목",
+  "market_overview": [
+    "美 연준 12월 FOMC에서 기준금리 25bp 인상(상단 4.25%) 및 2027년까지 2회 추가 인상 점도표 시사, 시장은 파월 후임 워시 발언을 다소 완화적으로 해석하며 국채금리 하락 마감",
+    "미국 증시는 FOMC 긴축 우려에도 브로드컴 호실적 및 가이던스 상회, 엔비디아 분기보고서 제출 등으로 장 후반 반도체주 중심 반등세 시현",
+    "국내 증시는 마이크론 자사주 매입 재개 기대감과 필라델피아 반도체지수 상승에 힘입어 반도체 대형주 중심 상승 출발 전망, 외국인 현·선물 순매수 유입 여부가 핵심 변수"
+  ],
+  "market_sources": [
+    {
+      "report_id": "M1",
+      "title": "12/10 KB 리서치 모닝코멘트",
+      "broker": "KB증권",
+      "category": "market",
+      "write_date": "2026-12-10",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/58/20261210_market_985795000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38461"
+    },
+    {
+      "report_id": "M2",
+      "title": "[IBKS Daily] Morning Brief(261210)",
+      "broker": "IBK투자증권",
+      "category": "market",
+      "write_date": "2026-12-10",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/40/20261210_market_407063000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38462"
+    },
+    {
+      "report_id": "M3",
+      "title": "Daily 신한생각 (12월 10일)",
+      "broker": "신한투자증권",
+      "category": "market",
+      "write_date": "2026-12-10",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/21/20261210_market_211579000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38468"
+    },
+    {
+      "report_id": "M4",
+      "title": "Daily Morning Brief(2026.12.10)",
+      "broker": "다올투자증권",
+      "category": "market",
+      "write_date": "2026-12-10",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/76/20261210_market_936945000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38467"
+    },
+    {
+      "report_id": "M5",
+      "title": "[Market Time] 마이크론 대규모 주주환원 기대감 확대",
+      "broker": "iM증권",
+      "category": "market",
+      "write_date": "2026-12-10",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/61/20261210_market_252897000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38464"
+    }
+  ],
+  "sector_highlights": [
+    {
+      "report_id": "I1",
+      "sector": "인터넷포탈",
+      "title": "[IBKS Daily] 인터넷/게임",
+      "broker": "IBK투자증권",
+      "write_date": "2026-12-10",
+      "summary": "네이버클라우드가 군 전용 AI 데이터센터 확보 시점을 2030년 이후로 전망하며 국방 시장에 민관 병행 활용 AI 풀스택 인프라 제공을 제안했습니다. 인터넷 및 SW 주요 기업들의 밸류에이션 점검과 공공·국방 AI 인프라 시장 확대가 기대됩니다.",
+      "impact": "국방 및 공공 분야 AI 인프라 수주 모멘텀 확대 전망",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/40/20261210_industry_801901000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47485"
+    },
+    {
+      "report_id": "I2",
+      "sector": "섬유의류",
+      "title": "따뜻한 겨울, 식어가는 소비 심리",
+      "broker": "신한투자증권",
+      "write_date": "2026-12-10",
+      "summary": "이상고온 현상과 소비 심리 약화로 4분기 성수기 진입에도 주요 내수 브랜드사들의 10~11월 매출 성장이 한 자릿수 초중반에 그쳤습니다. 고금리 및 부의 효과 축소 속에 해외 시장 진출 성과와 내수 방어력이 핵심 차별화 요소로 지목됩니다.",
+      "impact": "해외 진출 경쟁력을 보유한 상위 브랜드사 위주의 방어적 접근 필요",
+      "pdf_url": "https://www.shinhansec.com/siw/insights/research/list/view-popup.do",
+      "detail_url": "https://stock.naver.com/research/industry/47483"
+    },
+    {
+      "report_id": "I3",
+      "sector": "기타 (디지털 자산)",
+      "title": "디지털 자산Daily",
+      "broker": "유안타증권",
+      "write_date": "2026-12-10",
+      "summary": "FOMC의 매파적 점도표(2027년 말 중앙값 4.6%) 발표에도 불구하고 비트코인이 현물 ETF 자금 유입(이틀간 +632.2백만 달러)과 숏스퀴즈에 힘입어 5만 달러선을 회복했습니다.",
+      "impact": "거시 불확실성 소화에 따른 가상자산 변동성 완화 및 현물 수급 회복세",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/18/20261210_industry_152588000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47493"
+    },
+    {
+      "report_id": "I4",
+      "sector": "증권",
+      "title": "잠들지 않는 미국 증시",
+      "broker": "하나증권",
+      "write_date": "2026-12-10",
+      "summary": "미국 5개 거래소가 주 5일 23시간 거래를 개시하며 주간 휴장시간을 88시간에서 53시간으로 대폭 단축했습니다. 이는 휴장시간에 발생하던 온체인 토큰화 주식 및 파생상품 거래 수요를 흡수하기 위한 조치입니다.",
+      "impact": "글로벌 주식 야간거래 시장 활성화 및 대체 거래 플랫폼과의 유동성 경쟁 심화",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/57/20261210_industry_19218000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47492"
+    }
+  ],
+  "target_up_picks": [
+    {
+      "report_id": "U1",
+      "stock_name": "LG씨엔에스",
+      "stock_code": "064400",
+      "broker": "대신증권",
+      "write_date": "2026-12-10",
+      "title": "증가하는 AI 해킹, 외양간 고쳐드립니다",
+      "tag": "목표가 상향",
+      "opinion": "Buy",
+      "goal_price": 110000,
+      "prev_goal_price": 92000,
+      "price_at_write": 92100,
+      "goal_change_pct": 19.6,
+      "upside_pct": 19.4,
+      "read_count": 4373,
+      "key_points": [
+        "AI 기술을 악용한 사이버 해킹 증가로 금융·제조·국방 전반의 시스템 보안 투자 당위성 확대",
+        "LG에너지솔루션 등 그룹 계열사 및 산업 전반의 시스템 업그레이드 수혜로 2027년 EPS 5,522원에 타깃 멀티플 19.2배 적용",
+        "목표주가 92,000원에서 110,000원으로 +19.6% 상향 조정"
+      ],
+      "risk_point": "계열사 생산차질 리스크 및 전방 산업의 IT 설비투자 집행 지연 가능성",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20261210_company_346558000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98715"
+    },
+    {
+      "report_id": "U2",
+      "stock_name": "동국제약",
+      "stock_code": "086450",
+      "broker": "하나증권",
+      "write_date": "2026-12-10",
+      "title": "청담동 등대",
+      "tag": "목표가 상향",
+      "opinion": "Buy",
+      "goal_price": 34000,
+      "prev_goal_price": 29000,
+      "price_at_write": 26350,
+      "goal_change_pct": 17.2,
+      "upside_pct": 29.0,
+      "read_count": 2547,
+      "key_points": [
+        "4분기 연결 매출 2,724억원(YoY +12%), 영업이익 246억원(YoY +1%) 추정",
+        "본사 OTC(YoY +12%)와 헬스케어(YoY +43%) 호조, 특히 화장품 연간 수출 1,300억원(전년 대비 4배 이상) 급증",
+        "목표주가 29,000원에서 34,000원으로 +17.2% 상향 조정"
+      ],
+      "risk_point": "ETC 부문 약가 인하 영향(매출 YoY -5%) 및 자회사 리봄화장품 등 연결 계열사 수익성 둔화",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20261210_company_848868000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98716"
+    }
+  ],
+  "issue_stock_picks": [
+    {
+      "report_id": "S1",
+      "stock_name": "닷밀",
+      "stock_code": "464580",
+      "broker": "미래에셋증권",
+      "write_date": "2026-12-10",
+      "title": "B2C 매출 반등, 1H27 공공 수주에 주목",
+      "tag": "실적/리스크 주의",
+      "opinion": "없음",
+      "goal_price": null,
+      "prev_goal_price": null,
+      "price_at_write": 1130,
+      "goal_change_pct": null,
+      "upside_pct": null,
+      "read_count": 2012,
+      "key_points": [
+        "3Q26 매출 58억원(-57.9% YoY), 영업손실 32억원으로 적자 전환",
+        "지자체 공공 발주 지연과 전년 대형 민간 프로젝트 기저효과로 수주 매출 감소",
+        "신규 전시 개장에 따른 초기 구축비 및 마케팅비 집행 부담 확대"
+      ],
+      "risk_point": "공공 및 민간 수주 회복 시점 지연 시 고정비 부담 지속",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/56/20261210_company_835157000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98695"
+    },
+    {
+      "report_id": "S2",
+      "stock_name": "로보티즈",
+      "stock_code": "108490",
+      "broker": "iM증권",
+      "write_date": "2026-12-10",
+      "title": "2027년 우즈베키스탄 공장 가동을 기다리며",
+      "tag": "실적 호조",
+      "opinion": "Buy",
+      "goal_price": 375000,
+      "prev_goal_price": null,
+      "price_at_write": 284000,
+      "goal_change_pct": null,
+      "upside_pct": 32.0,
+      "read_count": 2936,
+      "key_points": [
+        "3Q26 매출 134.7억원(+45.8% YoY) 달성했으나 성과급 및 원가 부담으로 영업손실 26.1억원 적자 기록",
+        "액츄에이터 수주잔고 100만개 이상으로 급증, 생산능력 제약 물량은 4분기로 이연",
+        "2027년 우즈베키스탄 신공장 가동 시 연간 생산능력 100만개 이상으로 2배 확대 전망"
+      ],
+      "risk_point": "국내 생산능력 병목 현상 및 환율 변동, 저가 제품군 비중 확대에 따른 원가율 부담",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20261210_company_824552000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98707"
+    },
+    {
+      "report_id": "S3",
+      "stock_name": "에스피지",
+      "stock_code": "058610",
+      "broker": "iM증권",
+      "write_date": "2026-12-10",
+      "title": "레인보우로보틱스향 감속기 공급 업체",
+      "tag": "실적/리스크 주의",
+      "opinion": "Buy",
+      "goal_price": 170000,
+      "prev_goal_price": null,
+      "price_at_write": 102400,
+      "goal_change_pct": null,
+      "upside_pct": 66.0,
+      "read_count": 3934,
+      "key_points": [
+        "3Q26 매출 825억원(-1.9% YoY), 영업이익 34.3억원(-30.5% YoY), 순손실 2.6억원 기록",
+        "원화 강세와 주요 고객사의 반도체 장비 감속기 공급 일정 조정 영향으로 외형 정체",
+        "4분기 감속기·액츄에이터 신규 매출 인식 및 2027년 P5·레인보우로보틱스 공급 본격화 기대"
+      ],
+      "risk_point": "수출 비중이 높은 구조로 인한 환율 변동성 및 로봇 R&D 선투자 비용 부담",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20261210_company_839413000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98706"
+    },
+    {
+      "report_id": "S4",
+      "stock_name": "필에너지",
+      "stock_code": "378340",
+      "broker": "한국IR협의회",
+      "write_date": "2026-12-10",
+      "title": "북미 ESS로 반등 시작, 전고체 시계도 돌아간다",
+      "tag": "턴어라운드/재평가",
+      "opinion": "없음",
+      "goal_price": null,
+      "prev_goal_price": null,
+      "price_at_write": null,
+      "goal_change_pct": null,
+      "upside_pct": null,
+      "read_count": 2068,
+      "key_points": [
+        "3Q26 매출 520억원, 영업이익 13억원 달성하며 6개 분기 만에 영업이익 흑자 전환 성공",
+        "2026년 북미 ESS향 추정 조립 설비 공급계약 1,573억원 확보 완료",
+        "팩토리얼 협력 기반 파일럿 수주 및 주요 고객사 전고체 배터리 라인 스태킹 장비 수주 모멘텀 보유"
+      ],
+      "risk_point": "2027년 매출(1,430억원)의 소폭 역성장 추정 및 고객사 양산 라인 투자 일정 의존성",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20261210_company_830040000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98711"
+    },
+    {
+      "report_id": "S5",
+      "stock_name": "클로봇",
+      "stock_code": "466100",
+      "broker": "미래에셋증권",
+      "write_date": "2026-12-10",
+      "title": "DLS 인수 완료, 로봇 솔루션 기업으로 전환",
+      "tag": "핵심 테마",
+      "opinion": "없음",
+      "goal_price": null,
+      "prev_goal_price": null,
+      "price_at_write": 24150,
+      "goal_change_pct": null,
+      "upside_pct": null,
+      "read_count": 2612,
+      "key_points": [
+        "지분 전량 인수를 위해 667억원 투자하여 물류 솔루션 업체 DLS 인수 완료",
+        "1,132억원 규모의 주주배정 유상증자 납입 완료로 인수 및 사업 자금 확보",
+        "기존 로봇 SW 플랫폼에서 물류자동화 설계·구축·운영을 아우르는 풀스택 솔루션 기업으로 전환"
+      ],
+      "risk_point": "재무제표 내 영업권 540억원 및 태국 관련 충당부채 499억원 계상에 따른 잠재적 재무 부담",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/56/20261210_company_216299000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98714"
+    },
+    {
+      "report_id": "S6",
+      "stock_name": "엔비알모션",
+      "stock_code": "0004V0",
+      "broker": "미래에셋증권",
+      "write_date": "2026-12-10",
+      "title": "증설 효과를 확인할 2027년",
+      "tag": "핵심 테마",
+      "opinion": "없음",
+      "goal_price": null,
+      "prev_goal_price": null,
+      "price_at_write": 4650,
+      "goal_change_pct": null,
+      "upside_pct": null,
+      "read_count": 2155,
+      "key_points": [
+        "로봇, 우주항공, 건설 인프라 등으로 베어링 수요 확대에 대응해 1천억원 규모 설비 증설 진행",
+        "11월 중 장비 이전 완료 후 잔여 설비 세팅을 연내 마무리할 계획",
+        "생산라인 확충에 따른 실질적인 외형 증설 효과는 2027년부터 본격 반영 전망"
+      ],
+      "risk_point": "설비 안정화 지연에 따라 증설 효과 가시화 시점이 2027년으로 순연된 점",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/56/20261210_company_219476000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98698"
+    }
+  ],
+  "watch_points": [
+    "美 연준 금리 인상 후 필라델피아 반도체지수 반등이 국내 삼성전자·SK하이닉스 등 대형 반도체주 외인 순매수로 직결되는지 확인",
+    "브로드컴 호실적 발표로 촉발된 AI 인프라 투자 심리가 로봇, 통신/SI, 보안 섹터 전반으로 확산되는지 점검",
+    "금일 한국 선물옵션만기일 도래에 따른 외국인 파생 수급 및 장 마감 동시호가 변동성 유의"
+  ]
+}
