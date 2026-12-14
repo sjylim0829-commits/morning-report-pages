@@ -1,0 +1,290 @@
+{
+  "briefing_date": "2026-12-14",
+  "effective_dates": [
+    "2026-12-14",
+    "2026-12-11"
+  ],
+  "generated_at": "2026-12-14 19:16 KST",
+  "total_scanned": 152,
+  "selected_count": 16,
+  "model_used": "gemini-3.8-flash",
+  "headline": "AI 자금조달 노이즈 속 글로벌 긴축 경계와 반등 모색",
+  "market_mood": "혼조",
+  "kakao_summary": "[12/14 모닝 브리핑]\n시황: 美 반도체 반등 속 英·EU·日 긴축 경계 및 AI 자금조달 노이즈 지속\n상향: 달바글로벌(+8.1%, 4Q OP 442억 호조)\n이슈: 삼성전자 4Q 실적 둔화 우려, LG전자 AI 냉각 수혜 주목",
+  "market_overview": [
+    "美 증시는 AI 인프라 자금조달 우려에도 저가 매수세와 반도체 반등으로 나스닥 중심 상승 마감, 유가는 중동 긴장 완화 기대에 급락",
+    "국내 증시는 엔스케일 사태 및 외국인 대규모 매도로 급락 후 야간 선물 반등세이나, SK하이닉스 자사주 매입 종료 임박 등 수급 변수 상존",
+    "이번 주 영국(BOE)·유로존(ECB)·일본(BOJ)의 동반 25bp 금리 인상 전망 및 오라클·마이크론 실적 등 주요 매크로·AI 이벤트 대기",
+    "미국 장단기금리차가 13bp로 축소되어 역전 가능성이 제기되며, 경기 우려 속 낙폭과대 고베타 및 성장주 중심의 길목 지키기 전략 대두"
+  ],
+  "market_sources": [
+    {
+      "report_id": "M1",
+      "title": "12/14 KB 리서치 모닝코멘트",
+      "broker": "KB증권",
+      "category": "market",
+      "write_date": "2026-12-14",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/58/20261214_market_168777000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38498"
+    },
+    {
+      "report_id": "M2",
+      "title": "Daily 신한생각 (12월 14일)",
+      "broker": "신한투자증권",
+      "category": "market",
+      "write_date": "2026-12-14",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/21/20261214_market_884329000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38503"
+    },
+    {
+      "report_id": "M3",
+      "title": "[IBKS Daily] Morning Brief(261214)",
+      "broker": "IBK투자증권",
+      "category": "market",
+      "write_date": "2026-12-14",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/40/20261214_market_432645000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38499"
+    },
+    {
+      "report_id": "M4",
+      "title": "[Market Nowcast] 눈 대신 내리는 비",
+      "broker": "SK증권",
+      "category": "market",
+      "write_date": "2026-12-14",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/64/20261214_market_721877000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38504"
+    },
+    {
+      "report_id": "M5",
+      "title": "화수분전략",
+      "broker": "하나증권",
+      "category": "invest",
+      "write_date": "2026-12-14",
+      "pdf_url": "https://stock.pstatic.net/stock-research/invest/57/20261214_invest_203847000.pdf",
+      "detail_url": "https://stock.naver.com/research/invest/41149"
+    }
+  ],
+  "sector_highlights": [
+    {
+      "report_id": "I1",
+      "sector": "건설",
+      "title": "신한 건설 Weekly (12월 3주차)",
+      "broker": "신한투자증권",
+      "write_date": "2026-12-14",
+      "summary": "AI 인프라 노이즈에도 네이버 컴퓨팅 계약 및 GS그룹 동해 AIDC 등 국내 데이터센터 사업화가 가속화되고 있습니다. 민간 AIDC 프로젝트 실질화로 건설사의 데이터센터 수주 및 실적 상향 가능성이 유효합니다.",
+      "impact": "AIDC 관련 건설주 주가 조정 시 매수 대응 권고",
+      "pdf_url": "https://www.shinhansec.com/siw/insights/research/list/view-popup.do",
+      "detail_url": "https://stock.naver.com/research/industry/47529"
+    },
+    {
+      "report_id": "I2",
+      "sector": "게임/인터넷",
+      "title": "[IBKS Daily] 인터넷/게임",
+      "broker": "IBK투자증권",
+      "write_date": "2026-12-14",
+      "summary": "카카오게임즈가 '패스 오브 엑자일 2'를 무료 플레이로 전환하여 정식 출시했으며 6막 캠페인을 완결했습니다. 전반적인 인터넷 및 게임 섹터는 단기 급락 속 밸류에이션 및 신작 모멘텀을 점검하는 국면입니다.",
+      "impact": "신작 출시 모멘텀에 따른 게임주 개별 반등 여부 주목",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/40/20261214_industry_366672000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47519"
+    },
+    {
+      "report_id": "I3",
+      "sector": "반도체",
+      "title": "Nscale 사태: AI 인프라 투자 과정에서 발생한 금융 병목",
+      "broker": "한화투자증권",
+      "write_date": "2026-12-14",
+      "summary": "엔스케일의 웨스트버지니아 AIDC 공사 중단은 앤트로픽향 계약 후 구속력 있는 금융 약정을 확보하지 못한 금융 병목이 현실화된 결과입니다. 신규 수요의 구조적 훼손이라기보다는 프로젝트성 자금조달 리스크가 노출된 사태입니다.",
+      "impact": "AI 인프라 및 네오클라우드 관련 차입/자금조달 여건에 대한 경계감 지속",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/16/20261214_industry_170810000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47537"
+    },
+    {
+      "report_id": "I4",
+      "sector": "2차전지/배터리",
+      "title": "‘Diversify EU’ 법안의 시사점",
+      "broker": "하나증권",
+      "write_date": "2026-12-14",
+      "summary": "EU의 'Diversify EU' 법안과 IAA 등은 배터리 및 주요 부품의 탈중국 공급망 다변화와 리쇼어링 기조를 상징합니다. 서구권의 China De-risking 정책은 국내 배터리 기업의 멀티플을 방어하는 핵심 요인입니다.",
+      "impact": "정책 수혜가 기대되는 실적 성장 대형주 중심 배터리 비중 확대 권고",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/57/20261214_industry_747150000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47534"
+    }
+  ],
+  "target_up_picks": [
+    {
+      "report_id": "U1",
+      "stock_name": "달바글로벌",
+      "stock_code": "483650",
+      "broker": "하나증권",
+      "write_date": "2026-12-11",
+      "title": "돋보이는 수익성 관리",
+      "tag": "목표가 상향",
+      "opinion": "Buy",
+      "goal_price": 200000,
+      "prev_goal_price": 185000,
+      "price_at_write": 133600,
+      "goal_change_pct": 8.1,
+      "upside_pct": 49.7,
+      "read_count": 9775,
+      "key_points": [
+        "목표주가 185,000원에서 200,000원으로 8.1% 상향 조정",
+        "4Q26 영업이익 442억원(YoY +73%)으로 컨센서스(401억원) 대폭 상회 추정",
+        "선케어 공급 지연 해소 및 북미(+24%), 유럽(+129%) 등 해외 수출 고성장 지속"
+      ],
+      "risk_point": "올리브영 매대 리뉴얼에 따른 국내 사업 단기 매출 공백(YoY -3% 추정)",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20261211_company_528544000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98741"
+    }
+  ],
+  "issue_stock_picks": [
+    {
+      "report_id": "S1",
+      "stock_name": "CJ",
+      "stock_code": "001040",
+      "broker": "iM증권",
+      "write_date": "2026-12-14",
+      "title": "합병 공정가액 도입으로 밸류업 기반 마련",
+      "tag": "목표가 하향",
+      "opinion": "Buy",
+      "goal_price": 175000,
+      "prev_goal_price": 215000,
+      "price_at_write": 133400,
+      "goal_change_pct": -18.6,
+      "upside_pct": 31.2,
+      "read_count": 2163,
+      "key_points": [
+        "목표주가 215,000원에서 175,000원으로 -18.6% 하향",
+        "자사주 소각 의무화 상법 개정으로 2027년 9월 이전 자사주(CJ 7.3%, 올리브영 22.6%) 상당부분 소각 가시화",
+        "중복상장 규제로 CJ올리브영 단독 상장 대신 합병을 통한 기업구조 개편 가능성 대두"
+      ],
+      "risk_point": "합병 추진 과정에서의 비율 산정 및 지배구조 개편 일정 관련 불확실성",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20261214_company_428780000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98753"
+    },
+    {
+      "report_id": "S2",
+      "stock_name": "선익시스템",
+      "stock_code": "171090",
+      "broker": "IBK투자증권",
+      "write_date": "2026-12-14",
+      "title": "실적 성장에 모멘텀까지 핫해질 2027년",
+      "tag": "목표가 하향",
+      "opinion": "매수",
+      "goal_price": 124000,
+      "prev_goal_price": 141000,
+      "price_at_write": 70100,
+      "goal_change_pct": -12.1,
+      "upside_pct": 76.9,
+      "read_count": 1578,
+      "key_points": [
+        "목표주가 141,000원에서 124,000원으로 -12.1% 하향",
+        "4Q26 대형 증착기 매출 인식으로 영업이익 672억원(YoY +25.5%) 성장 재개 전망",
+        "2026년 연간 실적은 전년 대형기 납품 기저효과로 매출(-29.2%), OP(-39.2%) 역성장 불가피"
+      ],
+      "risk_point": "연간 실적 역성장 및 전방 고객사의 수주 집행 스케줄 변동 리스크",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20261214_company_491893000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98749"
+    },
+    {
+      "report_id": "S3",
+      "stock_name": "LS에코에너지",
+      "stock_code": "229640",
+      "broker": "IBK투자증권",
+      "write_date": "2026-12-11",
+      "title": "해마다 더해질 성장 동력",
+      "tag": "목표가 하향",
+      "opinion": "매수",
+      "goal_price": 69000,
+      "prev_goal_price": 76000,
+      "price_at_write": 40600,
+      "goal_change_pct": -9.2,
+      "upside_pct": 70.0,
+      "read_count": 4072,
+      "key_points": [
+        "목표주가 76,000원에서 69,000원으로 -9.2% 하향",
+        "4Q26 영업이익 210억원(YoY +60.6%)으로 컨센서스(196억원) 상회 전망",
+        "베트남·동남아 버스덕트 호조 및 2027년 UC(연 700~800억원) 등 신사업 양산 본격화"
+      ],
+      "risk_point": "전기동 가격 하락에 따른 판매단가 저하 및 덴마크 초고압 케이블 기존 계약 종료 영향",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20261211_company_424558000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98737"
+    },
+    {
+      "report_id": "S4",
+      "stock_name": "삼성전자",
+      "stock_code": "005930",
+      "broker": "키움증권",
+      "write_date": "2026-12-14",
+      "title": "4Q26 실적 기대치 하회 예상",
+      "tag": "실적 호조",
+      "opinion": "Buy",
+      "goal_price": 270000,
+      "prev_goal_price": null,
+      "price_at_write": 175900,
+      "goal_change_pct": null,
+      "upside_pct": 53.5,
+      "read_count": 19132,
+      "key_points": [
+        "4Q26 영업이익 124조원(+15% QoQ)으로 기존 전망치(134조원) 하회 예상",
+        "PC·스마트폰 유통 재고 증가 및 중국 CSP 수요 부진으로 범용 메모리 가격 조정 필요",
+        "다만 HBM 부문의 실적은 견조하게 큰 폭의 성장세 유지"
+      ],
+      "risk_point": "PC 및 모바일 전방 수요 둔화 장기화에 따른 범용 메모리 고정가 하락 압력",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20261214_company_938629000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98746"
+    },
+    {
+      "report_id": "S5",
+      "stock_name": "LG전자",
+      "stock_code": "066570",
+      "broker": "iM증권",
+      "write_date": "2026-12-14",
+      "title": "경쟁사가 제시한 AI DC 냉각솔루션의 가격표",
+      "tag": "핵심 테마",
+      "opinion": "Buy",
+      "goal_price": 250000,
+      "prev_goal_price": 250000,
+      "price_at_write": 145700,
+      "goal_change_pct": 0.0,
+      "upside_pct": 71.6,
+      "read_count": 4034,
+      "key_points": [
+        "목표주가 250,000원 유지 및 Buy 의견 유지",
+        "삼성전자의 모덱서스 145억달러(EV/EBITDA 31배) 인수로 동사 AI 냉각솔루션 가치 재평가 계기 마련",
+        "3Q26 AI 냉각솔루션 수주잔고 3조원 돌파 및 미국 버지니아 신공장 등 생산능력 3배 확대 추진"
+      ],
+      "risk_point": "전통 가전 및 IT 전방 수요 변동성과 냉각 솔루션 글로벌 경쟁 심화 여부",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20261214_company_651774000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98755"
+    },
+    {
+      "report_id": "S6",
+      "stock_name": "쓰리에이로직스",
+      "stock_code": "177900",
+      "broker": "신한투자증권",
+      "write_date": "2026-12-14",
+      "title": "늦어지는 외형 성장",
+      "tag": "신규 커버리지",
+      "opinion": "없음",
+      "goal_price": null,
+      "prev_goal_price": null,
+      "price_at_write": 3125,
+      "goal_change_pct": null,
+      "upside_pct": null,
+      "read_count": 2453,
+      "key_points": [
+        "국내 유일 NFC 칩 국산화 팹리스 업체로 Not Rated 제시",
+        "신제품 매출화 지연으로 2026년 실적 가이던스(매출 300억, OP 40억) 하회 전망",
+        "팹리스 레버리지 특성상 2027~2028년 외형 성장 본격화 시 큰 폭의 턴어라운드 기대"
+      ],
+      "risk_point": "신제품 채택 지연에 따른 매출 회복 속도 둔화 및 시가총액(310억원) 소형주 수급 변동성",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/21/20261214_company_963856000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98752"
+    }
+  ],
+  "watch_points": [
+    "美 반도체 반등에 따른 국내 대형 반도체주 주초 갭상승 출발 및 외국인 순매수 전환 여부",
+    "15일 오라클, 18일 마이크론 실적 발표를 통한 AI 인프라 투자 지속 가능성 확인",
+    "17~18일 영국(BOE)·유로존(ECB)·일본(BOJ)의 통화정책 회의 및 글로벌 동반 긴축 강도 점검"
+  ]
+}
