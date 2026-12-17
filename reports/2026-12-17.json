@@ -1,0 +1,285 @@
+{
+  "briefing_date": "2026-12-17",
+  "effective_dates": [
+    "2026-12-17",
+    "2026-12-16"
+  ],
+  "generated_at": "2026-12-17 11:51 KST",
+  "total_scanned": 129,
+  "selected_count": 16,
+  "model_used": "gemini-3.8-flash",
+  "headline": "대중국 수출 완화와 메모리 훈풍에 반도체 반등 기대",
+  "market_mood": "강세",
+  "kakao_summary": "[12/17 증권 리포트]\n시황: 미·중 반도체 완화 및 마이크론 호재로 5천피 회복 흐름\n상향: 제주항공(+66.7%)\n이슈: 삼전(4Q 영업익 하향 조정), NAVER(AI 버드 출시), 디앤디파마텍",
+  "market_overview": [
+    "미국 증시는 마이크론의 애플향 85억 달러 공급 계약 및 대중국 반도체 수출 확대 발언 등에 힘입어 필라델피아 반도체 지수(+6.0%) 중심으로 강세 마감했습니다.",
+    "코스피는 외국인 매도와 불확실성 속 장중 4,800선까지 하락했으나 반도체주 반등에 힘입어 5,039.7P로 상승 전환해 5,000선을 수복했습니다.",
+    "국제유가는 원유 재고 감소와 지정학적 이슈로 WTI 기준 78.34달러(+2.97%)로 급등했으며, 달러 인덱스는 106.56으로 21개월 만에 최고치를 기록했습니다.",
+    "국내 증시의 추가 반등 지속성은 장중 외국인 수급 방향과 18일 오전 예정된 마이크론 실적 발표 결과가 핵심 변수입니다."
+  ],
+  "market_sources": [
+    {
+      "report_id": "M1",
+      "title": "12/17 KB 리서치 모닝코멘트",
+      "broker": "KB증권",
+      "category": "market",
+      "write_date": "2026-12-17",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/58/20261217_market_342044000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38538"
+    },
+    {
+      "report_id": "M2",
+      "title": "[IBKS Daily] Morning Brief(261217)",
+      "broker": "IBK투자증권",
+      "category": "market",
+      "write_date": "2026-12-17",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/40/20261217_market_449069000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38539"
+    },
+    {
+      "report_id": "M3",
+      "title": "Daily Market Digest (12월 17일)",
+      "broker": "신한투자증권",
+      "category": "market",
+      "write_date": "2026-12-17",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/-/20261217_market_781985000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38543"
+    },
+    {
+      "report_id": "M4",
+      "title": "[Market Time] 대중국 수출 완화 및 마이크론 계약 체결",
+      "broker": "iM증권",
+      "category": "market",
+      "write_date": "2026-12-17",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/61/20261217_market_919422000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38541"
+    },
+    {
+      "report_id": "M5",
+      "title": "Eugene Daily Snapshot - 코스피 5천 방어전",
+      "broker": "유진투자증권",
+      "category": "market",
+      "write_date": "2026-12-17",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/63/20261217_market_555637000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38542"
+    }
+  ],
+  "sector_highlights": [
+    {
+      "report_id": "I1",
+      "sector": "로봇/방산/조선",
+      "title": "안녕하세요 데일리에요(로봇/방산/조선)",
+      "broker": "유진투자증권",
+      "write_date": "2026-12-17",
+      "summary": "로봇 부문은 세종 생산시설 확충 및 피지컬인텔리전스 대규모 투자유치 등 기술 진전이 나타났습니다. 방산 및 조선 부문은 LIG넥스원의 2,559억원 장거리레이더 계약과 한화오션의 가스운반선 수주 등 견조한 수주 모멘텀이 이어졌습니다.",
+      "impact": "개별 프로젝트 수주 및 글로벌 투자 확대 소식에 따른 긍정적 영향이 기대됩니다.",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/-/20261217_industry_361554000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47578"
+    },
+    {
+      "report_id": "I2",
+      "sector": "인터넷포탈",
+      "title": "[IBKS Daily] 인터넷/게임",
+      "broker": "IBK투자증권",
+      "write_date": "2026-12-17",
+      "summary": "한국거래소에서 신설법인 카카오AI의 재상장 예비심사 안건을 심의 중이며, 승인 여부가 카카오 인적분할 성패의 핵심 분수령입니다.",
+      "impact": "재상장 승인 여부에 따라 카카오 그룹 전반의 주가 변동성 확대가 예상됩니다.",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/40/20261217_industry_168386000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47576"
+    },
+    {
+      "report_id": "I3",
+      "sector": "자동차 부품",
+      "title": "지금 사야하는 자동차 중소형주 2선",
+      "broker": "하나증권",
+      "write_date": "2026-12-17",
+      "summary": "한국단자는 구리 가격 및 원/달러 환율 시차로 2~3분기 영업이익률이 4.6%로 부진했으나, 2027년 1분기 5%대, 2분기 7% 내외로 실적 턴어라운드가 예상됩니다. 또한 글로벌 휴머노이드 B사로부터 로봇 액추에이터용 커넥터를 수주해 장기 성장동력을 확보했습니다.",
+      "impact": "원가 부담 완화와 로봇 부품 신규 납품 레퍼런스로 중장기 밸류에이션 리레이팅이 기대됩니다.",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/57/20261217_industry_138339000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47580"
+    },
+    {
+      "report_id": "I4",
+      "sector": "인터넷/게임",
+      "title": "[인터넷/게임] IBKS Daily",
+      "broker": "IBK투자증권",
+      "write_date": "2026-12-17",
+      "summary": "인터넷 및 게임 업종은 최근 1개월간 양방향미디어(-12.5%)와 주요 게임주의 전반적인 주가 조정이 지속되며 밸류에이션 부담 완화 국면에 진입했습니다.",
+      "impact": "실적 차별화 종목을 중심으로 선별적인 반등 흐름이 전개될 전망입니다.",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655008",
+      "detail_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655008"
+    }
+  ],
+  "target_up_picks": [
+    {
+      "report_id": "U1",
+      "stock_name": "제주항공",
+      "stock_code": "089590",
+      "broker": "한화투자증권",
+      "write_date": "2026-12-16",
+      "title": "여전한 업사이드",
+      "tag": "목표가 상향",
+      "opinion": "Buy",
+      "goal_price": 15000,
+      "prev_goal_price": 9000,
+      "price_at_write": 10490,
+      "goal_change_pct": 66.7,
+      "upside_pct": 43.0,
+      "read_count": 4685,
+      "key_points": [
+        "항공유 가격이 배럴당 120달러선까지 빠르게 하락해 원가 절감에 따른 직접적인 이익 개선이 기대됩니다.",
+        "11월 일본 노선 비수기 호조와 중국 노선 수송객 급증(YoY +28%)으로 견조한 여객 수요가 유지되고 있습니다.",
+        "목표주가가 9,000원에서 15,000원으로 +66.7% 상향 조정되었습니다."
+      ],
+      "risk_point": "유가 재반등 위험 및 국제 정세 변화에 따른 여행 수요 변동성.",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20261216_company_748110000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98804"
+    }
+  ],
+  "issue_stock_picks": [
+    {
+      "report_id": "S1",
+      "stock_name": "삼성전자",
+      "stock_code": "005930",
+      "broker": "하나증권",
+      "write_date": "2026-12-17",
+      "title": "B2C 수요 둔화는 선반영. 주주환원 정책 기대",
+      "tag": "목표가 하향",
+      "opinion": "Buy",
+      "goal_price": 400000,
+      "prev_goal_price": 480000,
+      "price_at_write": 174000,
+      "goal_change_pct": -16.7,
+      "upside_pct": 129.9,
+      "read_count": 2657,
+      "key_points": [
+        "4Q26 영업이익 전망치를 스마트폰 및 PC 출하 부진, 범용 메모리 가격 둔화, 파운드리 적자 확대를 반영해 기존 134조원에서 126조원으로 하향 조정했습니다.",
+        "목표주가가 480,000원에서 400,000원으로 -16.7% 하향 조정되었습니다."
+      ],
+      "risk_point": "B2C 세트 수요 둔화 지속 및 파운드리/LSI 부문 개발비용 증가로 인한 적자 확대.",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20261217_company_590187000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98822"
+    },
+    {
+      "report_id": "S2",
+      "stock_name": "NAVER",
+      "stock_code": "035420",
+      "broker": "하나증권",
+      "write_date": "2026-12-17",
+      "title": "버드, 날개를 달아줘",
+      "tag": "목표가 하향",
+      "opinion": "Buy",
+      "goal_price": 260000,
+      "prev_goal_price": 340000,
+      "price_at_write": 147700,
+      "goal_change_pct": -23.5,
+      "upside_pct": 76.0,
+      "read_count": 1897,
+      "key_points": [
+        "B2C AI 에이전트 앱 '버드'를 신규 출시하며 대중화 경쟁에 본격 대응하고 있습니다.",
+        "플랫폼 위 플랫폼으로서 초기 트래픽 흡수 및 시장 점유율 확보가 핵심 과제입니다.",
+        "목표주가가 340,000원에서 260,000원으로 -23.5% 하향 조정되었습니다."
+      ],
+      "risk_point": "국내외 빅테크(메타, 통신사 등) 간의 B2C AI 에이전트 경쟁 심화.",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20261217_company_891973000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98821"
+    },
+    {
+      "report_id": "S3",
+      "stock_name": "삼성전자",
+      "stock_code": "005930",
+      "broker": "DS투자증권",
+      "write_date": "2026-12-17",
+      "title": "4Q26 Pre: 스팟 가격 너머의 투자포인트",
+      "tag": "실적 호조",
+      "opinion": "매수",
+      "goal_price": 530000,
+      "prev_goal_price": 530000,
+      "price_at_write": 174000,
+      "goal_change_pct": 0.0,
+      "upside_pct": 204.6,
+      "read_count": 3456,
+      "key_points": [
+        "4Q26 영업이익 124.7조원(+16% QoQ)을 전망하며, DRAM 및 NAND ASP 상승(각각 +10%, +7%)을 예상합니다.",
+        "2027년 DRAM 공급 부족 심화와 주요 고객사향 물량 확정으로 스팟가 하락 우려 속에서도 계약가 방어가 가능할 전망입니다."
+      ],
+      "risk_point": "MX 사업부 스마트폰 출하량 두 자릿수 감소 및 원가 부담.",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/66/20261217_company_28751000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98824"
+    },
+    {
+      "report_id": "S4",
+      "stock_name": "KB금융",
+      "stock_code": "105560",
+      "broker": "키움증권",
+      "write_date": "2026-12-17",
+      "title": "높아진 ROE 주주환원율 60%도 가시권",
+      "tag": "실적 호조",
+      "opinion": "Buy",
+      "goal_price": 230000,
+      "prev_goal_price": 230000,
+      "price_at_write": 135700,
+      "goal_change_pct": 0.0,
+      "upside_pct": 69.5,
+      "read_count": 1604,
+      "key_points": [
+        "2026년 3분기 누적 연결순이익 5.79조원(YoY +13.1%)으로 연간 사상 최대 실적 달성이 확실시됩니다.",
+        "이자·비이자이익 동반 증가와 충당금 감소, 은행·비은행(6:4) 균형 포트폴리오를 기반으로 주주환원율 60% 진입이 가시권입니다."
+      ],
+      "risk_point": "향후 거시경제 둔화에 따른 대출 자산 건전성 악화 가능성.",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20261217_company_34810000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98819"
+    },
+    {
+      "report_id": "S5",
+      "stock_name": "E8",
+      "stock_code": "418620",
+      "broker": "한화투자증권",
+      "write_date": "2026-12-17",
+      "title": "외형 성장 및 수익성 개선 여부가 관건",
+      "tag": "배당/이슈",
+      "opinion": "없음",
+      "goal_price": null,
+      "prev_goal_price": null,
+      "price_at_write": 1762,
+      "goal_change_pct": null,
+      "upside_pct": null,
+      "read_count": 868,
+      "key_points": [
+        "삼성전자향 8.1억원, 현대·기아향 8.8억원, LG CNS향 2억원 규모의 디지털 트윈 및 온톨로지 공급 계약을 체결했습니다.",
+        "제조업 내 산업용 AI 및 시뮬레이션 공정 최적화 영역 확대로 주요 대기업 레퍼런스를 확보했습니다."
+      ],
+      "risk_point": "고객사별 커스터마이징 요구에 따라 소프트웨어 본연의 고수익성 달성까지 시간 소요 불가피.",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20261217_company_678752000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98825"
+    },
+    {
+      "report_id": "S6",
+      "stock_name": "디앤디파마텍",
+      "stock_code": "347850",
+      "broker": "IBK투자증권",
+      "write_date": "2026-12-17",
+      "title": "산타보다 기다려지는 기술이전",
+      "tag": "핵심 테마",
+      "opinion": "매수",
+      "goal_price": 51000,
+      "prev_goal_price": null,
+      "price_at_write": 33900,
+      "goal_change_pct": null,
+      "upside_pct": 50.4,
+      "read_count": 1064,
+      "key_points": [
+        "MASH 치료제 '자보페그두타이드' 미국 임상 2상에서 섬유화 개선율(+34.2%p) 및 MASH 해소율(+57.2%p)의 우수한 데이터를 입증했습니다.",
+        "연평균 28% 성장이 전망되는 글로벌 MASH 치료제 시장 내 유효성 확인 후보물질로서 희소가치가 부각됩니다."
+      ],
+      "risk_point": "글로벌 기술이전 계약 체결 시점 및 후속 임상 진행 관련 불확실성.",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20261217_company_915412000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98818"
+    }
+  ],
+  "watch_points": [
+    "미국 반도체 지수 급등(+6.0%)에 따른 국내 반도체 대형주 중심의 외국인 현선물 순매수 복귀 여부",
+    "유가 반등(WTI 78달러대) 및 달러 강세(106.5선) 등 매크로 지표 변동성 확대 대응",
+    "18일 오전 예정된 마이크론 테크놀로지 실적 발표 및 향후 가이던스 확인"
+  ]
+}
