@@ -1,0 +1,332 @@
+{
+  "briefing_date": "2026-12-21",
+  "effective_dates": [
+    "2026-12-21",
+    "2026-12-18"
+  ],
+  "generated_at": "2026-12-21 10:35 KST",
+  "total_scanned": 140,
+  "selected_count": 18,
+  "model_used": "gemini-3.8-flash",
+  "headline": "AI 우려 완화 속 연말 숨고르기 장세 지속",
+  "market_mood": "혼조",
+  "kakao_summary": "[12/21 증권 리포트]\n시황: AI 우려 완화 및 연말 관망세 속 코스피 5,150선 방어\n상향: 삼성E&A(+11%), IPARK현산(+5.9%), 현대모비스(+1.8%)\n이슈: 대미 전력 프로젝트 가시화로 두산에너빌리티·BHI 수혜 주목",
+  "market_overview": [
+    "코스피는 미국의 대중 반도체 수출 확대 기대와 AI 투자 우려 진정으로 5,150pt선을 방어했으나 연말을 앞두고 관망세 지속",
+    "마이크론의 견조한 실적에도 가이던스 둔화 우려로 반도체 업종 변동성이 확대되었으나 엔비디아 반등으로 충격 완화",
+    "ECB·BOJ 통화정책 경계감 및 글로벌 긴축 흐름 속에 원/달러 환율은 1,330원대 후반으로 하향 안정화",
+    "연말 대주주 양도세 회피성 개인 매물과 배당차익거래 등 수급 이벤트가 맞물려 연초 외국인 수급 복귀 여부가 지수 방향성 결정 전망"
+  ],
+  "market_sources": [
+    {
+      "report_id": "M1",
+      "title": "12/18 KB 리서치 장마감코멘트",
+      "broker": "KB증권",
+      "category": "market",
+      "write_date": "2026-12-21",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/58/20261221_market_105367000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38568"
+    },
+    {
+      "report_id": "M2",
+      "title": "주간 증시 브리핑",
+      "broker": "유진투자증권",
+      "category": "market",
+      "write_date": "2026-12-21",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/63/20261221_market_476832000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38571"
+    },
+    {
+      "report_id": "M3",
+      "title": "[IBKS Daily] Morning Brief(261221)",
+      "broker": "IBK투자증권",
+      "category": "market",
+      "write_date": "2026-12-21",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/40/20261221_market_416075000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38573"
+    },
+    {
+      "report_id": "M4",
+      "title": "Daily 신한생각 (12월 21일)",
+      "broker": "신한투자증권",
+      "category": "market",
+      "write_date": "2026-12-21",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/21/20261221_market_441268000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38577"
+    },
+    {
+      "report_id": "M5",
+      "title": "[Market Nowcast] 연말맞이",
+      "broker": "SK증권",
+      "category": "market",
+      "write_date": "2026-12-21",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/64/20261221_market_439062000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38574"
+    }
+  ],
+  "sector_highlights": [
+    {
+      "report_id": "I1",
+      "sector": "게임",
+      "title": "[IBKS Daily] 인터넷/게임",
+      "broker": "IBK투자증권",
+      "write_date": "2026-12-21",
+      "summary": "엔씨소프트가 박병무 공동대표 임기 만료 후 김택진 단독대표 체제로 전환하며 2027년 매출 목표로 3.2~3.4조 원을 제시함. 신규 확보 사업의 수익성 제고 및 외형 성장이 핵심 시험대임.",
+      "impact": "경영 체제 개편에 따른 단기적 체질 개선 및 신사업 수익화 가속 기대",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/40/20261221_industry_270501000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47601"
+    },
+    {
+      "report_id": "I2",
+      "sector": "기타 (2차전지)",
+      "title": "긍부정 요인 상존, 주가는 호재에 민감한 가격대",
+      "broker": "하나증권",
+      "write_date": "2026-12-21",
+      "summary": "12월 들어 ESS 부문의 물량 리스크 해소와 서구권(미국 무역확장법 232조, 유럽 IAA 등)의 탈중국 정책으로 밸류에이션 근거 공고화. 다만 2027년 ESS 마진에 대한 눈높이 조정은 불가피함.",
+      "impact": "실적 추정치 하향 소화 필요하나, 현 주가는 호재에 민감한 저평가 구간으로 대형주 위주 매수 유효",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/57/20261221_industry_968216000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47611"
+    },
+    {
+      "report_id": "I3",
+      "sector": "미디어/엔터",
+      "title": "신한 플랫폼팀 WEEKLY: 돈이 되는 오지랖 (12월 3주차)",
+      "broker": "신한투자증권",
+      "write_date": "2026-12-21",
+      "summary": "티빙의 북미·유럽 등 글로벌 순차 진출 본격화와 영화 '어벤져스:둠스데이' 특수관 사전예매 호조(1,500만 달러 돌파) 등 콘텐츠 모멘텀 지속. 엔터 부문은 주요 IP의 해외 투어 확대로 외형 성장 도모.",
+      "impact": "글로벌 유통망 확장 및 고마진 특수 포맷 기반 미디어·엔터주 실적 개선 기대",
+      "pdf_url": "https://www.shinhansec.com/siw/insights/research/list/view-popup.do",
+      "detail_url": "https://stock.naver.com/research/industry/47610"
+    },
+    {
+      "report_id": "I4",
+      "sector": "은행",
+      "title": "우려와 달리 defensive 매력은 여전하지만...",
+      "broker": "하나증권",
+      "write_date": "2026-12-21",
+      "summary": "은행채 사상 최대 발행 후 고금리 차환 부담 증가 및 바젤Ⅲ 자본하한 상향(65%→70%)에 따른 4대 은행 RWA 총 44조 원 확대 부담 상존. 해외 자회사(인도네시아 KB뱅크 풋옵션 등) 추가 자본 투입 우려 대두.",
+      "impact": "자본 비율 관리 및 조달 비용 증가 부담으로 방어주 매력 대비 단기 모멘텀 제한",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/57/20261221_industry_731915000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47612"
+    }
+  ],
+  "target_up_picks": [
+    {
+      "report_id": "U1",
+      "stock_name": "삼성E&A",
+      "stock_code": "028050",
+      "broker": "하나증권",
+      "write_date": "2026-12-18",
+      "title": "계열사 수주 분석 후 목표주가 상향",
+      "tag": "목표가 상향",
+      "opinion": "Buy",
+      "goal_price": 81000,
+      "prev_goal_price": 73000,
+      "price_at_write": 68400,
+      "goal_change_pct": 11.0,
+      "upside_pct": 18.4,
+      "read_count": 17995,
+      "key_points": [
+        "4Q26 매출 3.2조원(+15.4% YoY), 영업이익 4,419억원(+59.3% YoY)으로 가이던스 달성 전망",
+        "첨단산업 및 뉴에너지 계열사 수주 확대로 2027년 연간 수주 16.4조원 추정",
+        "자사주 6,900억원 매입·소각 별도 집행에 이은 차기 3개년 주주환원정책 발표 기대"
+      ],
+      "risk_point": "새로 발표될 3개년 주주환원정책 수준 및 계열사향 발주 변동 가능성",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20261218_company_574826000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98855"
+    },
+    {
+      "report_id": "U2",
+      "stock_name": "IPARK현대산업개발",
+      "stock_code": "294870",
+      "broker": "유안타증권",
+      "write_date": "2026-12-18",
+      "title": "마진은 올라왔고, 이제는 매출이 올라올 차례다!",
+      "tag": "목표가 상향",
+      "opinion": "Buy",
+      "goal_price": 36000,
+      "prev_goal_price": 34000,
+      "price_at_write": 25800,
+      "goal_change_pct": 5.9,
+      "upside_pct": 39.5,
+      "read_count": 8389,
+      "key_points": [
+        "2027년 매출액 4조 9,557억원(+27.1% YoY), 영업이익 7,912억원(+41.9% YoY) 전망",
+        "외주주택 GPM 19.9%, 자체공사 GPM 30% 수준 유지로 탄탄한 마진 확보",
+        "서울원 아이파크 및 복정역세권 착공 등으로 본격적인 외형 회복 사이클 진입"
+      ],
+      "risk_point": "부동산 경기 둔화 시 자체 사업장 분양률 및 공사 진행 속도 저하 리스크",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/18/20261218_company_572522000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98853"
+    },
+    {
+      "report_id": "U3",
+      "stock_name": "현대모비스",
+      "stock_code": "012330",
+      "broker": "iM증권",
+      "write_date": "2026-12-21",
+      "title": "그럼에도 불구 램프 사업부 매각 진행",
+      "tag": "목표가 상향",
+      "opinion": "Buy",
+      "goal_price": 580000,
+      "prev_goal_price": 570000,
+      "price_at_write": 412000,
+      "goal_change_pct": 1.8,
+      "upside_pct": 40.8,
+      "read_count": 1298,
+      "key_points": [
+        "주식매수청구 1.6조원(발행주식 4.4%) 행사에도 이사회가 램프 사업부 분할·매각 철회 없이 강행 확정",
+        "약 1.0조원 순현금 유출 발생하나 저수익 비핵심 사업 정리 및 자사주 1.6조원 취득 환원 효과 발생",
+        "인도 공장 화재·반도체 비용 등 일회성 악재 기반영 후 핵심 부품 흑자 기조 유지"
+      ],
+      "risk_point": "자사주 매수 대금 유출에 따른 단기 재무 부담 및 취득 자사주의 최종 소각 여부 미공시",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20261221_company_90760000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98861"
+    }
+  ],
+  "issue_stock_picks": [
+    {
+      "report_id": "S1",
+      "stock_name": "현대건설",
+      "stock_code": "000720",
+      "broker": "유안타증권",
+      "write_date": "2026-12-18",
+      "title": "본업은 회복 중! 원전도 곧 몰려온다!",
+      "tag": "목표가 하향",
+      "opinion": "Buy",
+      "goal_price": 128000,
+      "prev_goal_price": 205000,
+      "price_at_write": 76700,
+      "goal_change_pct": -37.6,
+      "upside_pct": 66.9,
+      "read_count": 9460,
+      "key_points": [
+        "2027년 연결 영업이익 1조 2,318억원(+45.4% YoY)으로 본업 턴어라운드 본격화",
+        "별도 건축/주택 고원가 현장 준공 및 해외 플랜트(사우디·샤힌) 마무리로 흑자 전환 전망"
+      ],
+      "risk_point": "업종 멀티플 조정에 따른 목표주가 대폭 하향(-37.6%)",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/18/20261218_company_537427000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98852"
+    },
+    {
+      "report_id": "S2",
+      "stock_name": "두산에너빌리티",
+      "stock_code": "034020",
+      "broker": "유안타증권",
+      "write_date": "2026-12-18",
+      "title": "가스터빈은 이미 든든하고, 원전이 상방을 연다!",
+      "tag": "목표가 하향",
+      "opinion": "Buy",
+      "goal_price": 86000,
+      "prev_goal_price": 149000,
+      "price_at_write": 48800,
+      "goal_change_pct": -42.3,
+      "upside_pct": 76.2,
+      "read_count": 21918,
+      "key_points": [
+        "2027년 연결 영업이익 1조 4,694억원(+30.7% YoY)으로 견조한 성장세 지속",
+        "원자력 및 가스터빈 중심 고수익 사업 비중 확대로 에너빌리티부문 OPM 7.5% 도달 전망"
+      ],
+      "risk_point": "밸류에이션 조정에 따른 목표주가 하향(-42.3%)",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/18/20261218_company_78979000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98854"
+    },
+    {
+      "report_id": "S3",
+      "stock_name": "SK",
+      "stock_code": "034730",
+      "broker": "iM증권",
+      "write_date": "2026-12-21",
+      "title": "중복상장 우려 해소 및 개정 상법 수혜",
+      "tag": "목표가 하향",
+      "opinion": "Buy",
+      "goal_price": 700000,
+      "prev_goal_price": 950000,
+      "price_at_write": 531000,
+      "goal_change_pct": -26.3,
+      "upside_pct": 31.8,
+      "read_count": 1076,
+      "key_points": [
+        "SK에코플랜트 지분 100% 자회사 편입 확정으로 중복상장 할인 우려 해소",
+        "SK하이닉스 대규모 투자 연계 수주 확대로 에코플랜트 배당 수익 증대 전망"
+      ],
+      "risk_point": "지주사 순자산가치(NAV) 할인율 축소에도 목표주가 하향(-26.3%)",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20261221_company_242422000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98858"
+    },
+    {
+      "report_id": "S4",
+      "stock_name": "두산에너빌리티",
+      "stock_code": "034020",
+      "broker": "iM증권",
+      "write_date": "2026-12-21",
+      "title": "Project Star/Power 등 발주 가시화 ⇒ 수주 모멘텀 가속화",
+      "tag": "실적 호조",
+      "opinion": "없음",
+      "goal_price": null,
+      "prev_goal_price": null,
+      "price_at_write": 50400,
+      "goal_change_pct": null,
+      "upside_pct": null,
+      "read_count": 1609,
+      "key_points": [
+        "223억 달러 규모 미국 텍사스 'Project Star' 2차 투자금(76억 달러) 송금 임박으로 가스터빈·증기터빈 수주 가시화",
+        "한미 원전 프레임워크(Project Power) 및 웨스팅하우스 발주 확대로 원전 핵심 주기기 수주 모멘텀 가속"
+      ],
+      "risk_point": "미국 대형 프로젝트 인허가 및 최종 계약 체결 시점 지연 리스크",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20261221_company_402188000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98859"
+    },
+    {
+      "report_id": "S5",
+      "stock_name": "와이지엔터테인먼트",
+      "stock_code": "122870",
+      "broker": "하나증권",
+      "write_date": "2026-12-21",
+      "title": "텐센트 지분 변동과 2027년 높은 모멘텀",
+      "tag": "배당/이슈",
+      "opinion": "Buy",
+      "goal_price": 63000,
+      "prev_goal_price": 63000,
+      "price_at_write": 46000,
+      "goal_change_pct": 0.0,
+      "upside_pct": 37.0,
+      "read_count": 738,
+      "key_points": [
+        "텐센트 지분 4.3% 매각은 TME(텐센트뮤직)로의 지분 이전으로 음악 사업 협력 강화 성격",
+        "한국 아티스트의 중국 및 글로벌 공연·MD 사업 확대와 중화권 협력 모멘텀 본격화"
+      ],
+      "risk_point": "단기적인 주요 주주 지분 변동에 따른 수급 변동성 우려",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20261221_company_558623000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98863"
+    },
+    {
+      "report_id": "S6",
+      "stock_name": "비에이치아이",
+      "stock_code": "083650",
+      "broker": "iM증권",
+      "write_date": "2026-12-21",
+      "title": "대미투자 관련 수주 가시성 높아질 듯",
+      "tag": "실적 호조",
+      "opinion": "없음",
+      "goal_price": null,
+      "prev_goal_price": null,
+      "price_at_write": 40150,
+      "goal_change_pct": null,
+      "upside_pct": null,
+      "read_count": 931,
+      "key_points": [
+        "미국 'Project Star' 가스복합발전소 추진으로 HRSG(배열회수보일러) 수주 기대 고조",
+        "웨스팅하우스 AP1000 프로젝트 및 대규모 금융지원에 따른 복수기 등 원전 BOP 설비 수혜 가시화"
+      ],
+      "risk_point": "글로벌 에너지 정책 변동 및 원전 프로젝트 세부 파이낸싱 진행 속도",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20261221_company_617624000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98860"
+    }
+  ],
+  "watch_points": [
+    "미국 나스닥100 정기 변경 및 대형 기술주 중심의 수급 흐름 지속성",
+    "한국 12월 1~20일 수출 지표와 중국 대출우대금리(LPR) 결정에 따른 아시아 증시 반응",
+    "연말 대주주 양도세 회피성 개인 매도와 배당차익거래 수급 변동 속 외국인의 현물 매수 유입 여부"
+  ]
+}
