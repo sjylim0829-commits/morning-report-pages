@@ -1,0 +1,310 @@
+{
+  "briefing_date": "2026-12-22",
+  "effective_dates": [
+    "2026-12-22",
+    "2026-12-21"
+  ],
+  "generated_at": "2026-12-22 12:32 KST",
+  "total_scanned": 122,
+  "selected_count": 17,
+  "model_used": "gemini-3.8-flash",
+  "headline": "빅테크·로봇 랠리 속 반도체 대중 규제 경계감 공존",
+  "market_mood": "혼조",
+  "kakao_summary": "[12/22 증권 리포트]\n시황: 美 빅테크 랠리·국내 로봇 강세 vs 美 대중 수출통제 경계\n상향: LIG디펜스(+7.5%), 현대모비스(+1.8%)\n이슈: NC·LX인터 목표가 하향, 피지컬AI·반도체 부품 주목",
+  "market_overview": [
+    "미국 증시는 연말 산타랠리 기대 속 대형 기술주 중심으로 4거래일 연속 상승했으나, 미 10년물 국채금리가 5%를 재돌파하고 대중 첨단 AI 반도체 수출통제 법안 통과 영향으로 장비주 중심 하락세 기록",
+    "국내 증시는 12월 1~20일 반도체 수출 호조와 CES 2027 기대감, 현대차그룹 중심의 피지컬 AI 및 보스턴다이나믹스 아틀라스 기대감으로 코스피 2.7% 급등 마감",
+    "대중 반도체 수출통제 법안의 美 의회 만장일치 통과 및 외국인 12거래일 연속 순매도 지속 등 연말 수급과 통제 변수 주시 필요"
+  ],
+  "market_sources": [
+    {
+      "report_id": "M1",
+      "title": "12/22 KB 리서치 모닝코멘트",
+      "broker": "KB증권",
+      "category": "market",
+      "write_date": "2026-12-22",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/58/20261222_market_785183000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38587"
+    },
+    {
+      "report_id": "M2",
+      "title": "[IBKS Daily] Morning Brief(261222)",
+      "broker": "IBK투자증권",
+      "category": "market",
+      "write_date": "2026-12-22",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/40/20261222_market_841360000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38586"
+    },
+    {
+      "report_id": "M3",
+      "title": "Daily Market Digest (12월 22일)",
+      "broker": "신한투자증권",
+      "category": "market",
+      "write_date": "2026-12-22",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/21/20261222_market_653858000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38590"
+    },
+    {
+      "report_id": "M4",
+      "title": "Eugene Daily Snapshot - 산타 대신 아틀라스",
+      "broker": "유진투자증권",
+      "category": "market",
+      "write_date": "2026-12-22",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/63/20261222_market_145421000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38589"
+    },
+    {
+      "report_id": "M5",
+      "title": "12/21 큠틴 아메리카 (미국주식 Weekly)",
+      "broker": "키움증권",
+      "category": "market",
+      "write_date": "2026-12-22",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/39/20261222_market_869387000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38584"
+    }
+  ],
+  "sector_highlights": [
+    {
+      "report_id": "I1",
+      "sector": "인터넷포탈",
+      "title": "[IBKS Daily] 인터넷/게임",
+      "broker": "IBK투자증권",
+      "write_date": "2026-12-22",
+      "summary": "네이버가 AI 에이전트 '버드' 활성화를 위해 리워드 이벤트를 진행하는 등 플랫폼 기업 간 AI 사용자 선점 경쟁이 심화되고 있습니다. 버드와 피클 등 일간 활성 이용자 수의 가파른 증가세 속에 플랫폼 및 통신사 간 시장 선점 경쟁이 가속화되고 있습니다.",
+      "impact": "초기 AI 에이전트 생태계 구축 및 트래픽 확보를 위한 플랫폼사 간 마케팅 경쟁 지속 전망",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/40/20261222_industry_70730000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47624"
+    },
+    {
+      "report_id": "I2",
+      "sector": "건설",
+      "title": "해외 LNG 수주, 국내 건설투자 확대",
+      "broker": "하나증권",
+      "write_date": "2026-12-22",
+      "summary": "대우건설과 현대건설이 파푸아뉴기니 LNG 프로젝트에서 각각 3.2조원, 2.1조원 규모의 수주를 공시하며 2028년부터 본격적인 매출 인식이 예상됩니다. 국내 주택 시장은 전국 매매수급동향이 9주 연속 하락세를 보이며 관망세가 짙어지고 있습니다.",
+      "impact": "해외 대형 플랜트 수주를 보유한 대형 건설사 중심의 실적 차별화 지속",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/57/20261222_industry_631279000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47631"
+    },
+    {
+      "report_id": "I3",
+      "sector": "철강금속",
+      "title": "철강 Weekly - 구리, 순매수 포지션 청산 마무리 국면",
+      "broker": "유진투자증권",
+      "write_date": "2026-12-22",
+      "summary": "LME 구리 가격은 관세 소멸 및 매크로 부담으로 고점 대비 20% 하락했으나 비상업용 순포지션이 최저치에 근접하며 투기적 청산이 일단락되었습니다. 칠레 등 주요 광산 차질과 중국 제련소 감축 제안으로 실물 공급 경색 신호가 뚜렷해 저점 형성 후 반등이 기대됩니다.",
+      "impact": "단기 재고 소화 이후 구조적 공급 부족에 따른 비철금속 가격 반등 가능성",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/63/20261222_industry_174412000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47625"
+    },
+    {
+      "report_id": "I4",
+      "sector": "로봇/방산/조선",
+      "title": "안녕하세요 데일리에요(로봇/방산/조선)",
+      "broker": "유진투자증권",
+      "write_date": "2026-12-22",
+      "summary": "국내외 대기업들이 CES를 앞두고 휴머노이드 아틀라스 물류 전략, 로봇손, 고출력 배터리 적용 등 로봇 기술 및 수주를 잇달아 공개하고 있습니다. 방산 부문 또한 천호 3차 양산 등 수주 낭보가 이어지며 미래 성장 축으로 부각되고 있습니다.",
+      "impact": "CES 2027 모멘텀과 맞물려 로봇 및 피지컬 AI 관련주 강세 흐름 뒷받침",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/63/20261222_industry_920976000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47630"
+    }
+  ],
+  "target_up_picks": [
+    {
+      "report_id": "U1",
+      "stock_name": "LIG디펜스앤에어로스페이스",
+      "stock_code": "079550",
+      "broker": "한화투자증권",
+      "write_date": "2026-12-22",
+      "title": "단기·중장기 모두 비중 확대에 매력적인 시점",
+      "tag": "목표가 상향",
+      "opinion": "Buy",
+      "goal_price": 720000,
+      "prev_goal_price": 670000,
+      "price_at_write": 418500,
+      "goal_change_pct": 7.5,
+      "upside_pct": 72.0,
+      "read_count": 1604,
+      "key_points": [
+        "목표주가 670,000원에서 720,000원으로 7.5% 상향 (Buy 유지)",
+        "2027년 매출액 5.7조원(+18.6% YoY), 영업이익 0.5조원(+31.6% YoY)으로 고성장 전망",
+        "UAE·사우디·이라크향 천궁-II 수출 확대로 수출 비중이 33%까지 확대되어 수익성 개선 견인"
+      ],
+      "risk_point": "고스트로보틱스 영업적자 200억원 및 손실충당금 620억원 등 일회성 및 연구개발 비용 반영",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20261222_company_189879000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98879"
+    },
+    {
+      "report_id": "U2",
+      "stock_name": "현대모비스",
+      "stock_code": "012330",
+      "broker": "iM증권",
+      "write_date": "2026-12-21",
+      "title": "그럼에도 불구 램프 사업부 매각 진행",
+      "tag": "목표가 상향",
+      "opinion": "Buy",
+      "goal_price": 580000,
+      "prev_goal_price": 570000,
+      "price_at_write": 412000,
+      "goal_change_pct": 1.8,
+      "upside_pct": 40.8,
+      "read_count": 7306,
+      "key_points": [
+        "목표주가 570,000원에서 580,000원으로 1.8% 상향 (Buy 유지)",
+        "주식매수청구액 약 1.6조원 발생에도 램프 사업부 분할 및 매각을 원안대로 진행하기로 결정",
+        "약 1.0조원의 순현금 유출에도 저수익 비핵심 사업 정리 및 자사주 1.6조원 매수에 따른 환원 효과 기대"
+      ],
+      "risk_point": "단기 1조원 순유출 부담 및 청구 매수 주식(약 390만주)에 대한 소각 결정 미공시",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20261222_company_160142000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98861"
+    }
+  ],
+  "issue_stock_picks": [
+    {
+      "report_id": "S1",
+      "stock_name": "NC",
+      "stock_code": "036570",
+      "broker": "IBK투자증권",
+      "write_date": "2026-12-22",
+      "title": "스크램블리 인수로 완성한 모바일 캐주얼 시너지",
+      "tag": "목표가 하향",
+      "opinion": "매수",
+      "goal_price": 250000,
+      "prev_goal_price": 340000,
+      "price_at_write": 178500,
+      "goal_change_pct": -26.5,
+      "upside_pct": 40.1,
+      "read_count": 1059,
+      "key_points": [
+        "목표주가 340,000원에서 250,000원으로 26.5% 하향 (매수 유지)",
+        "종속회사 베로플레이를 통해 이탈리아 모바일 리워드 플랫폼 '스크램블리' 지분 70%를 1,686억원에 인수",
+        "스크램블리의 2026년 예상 매출액 8,300만 달러, 영업이익 1,800만 달러로 모바일 캐주얼 및 인앱결제 시너지 기대"
+      ],
+      "risk_point": "본업 성장성 둔화 및 대규모 현금 출자에 따른 밸류에이션 하향 조정",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20261222_company_777920000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98868"
+    },
+    {
+      "report_id": "S2",
+      "stock_name": "LX인터내셔널",
+      "stock_code": "001120",
+      "broker": "하나증권",
+      "write_date": "2026-12-22",
+      "title": "좋은 시황에 덜 좋은 실적",
+      "tag": "목표가 하향",
+      "opinion": "Buy",
+      "goal_price": 60000,
+      "prev_goal_price": 66000,
+      "price_at_write": 32500,
+      "goal_change_pct": -9.1,
+      "upside_pct": 84.6,
+      "read_count": 1261,
+      "key_points": [
+        "목표주가 66,000원에서 60,000원으로 9.1% 하향 (Buy 유지)",
+        "유연탄 가격 강세에도 인도네시아 내수 공급 정책 변화로 자체 광산 판매처 및 도급 물량 변동 발생",
+        "4분기 실적은 컨센서스에 부합할 전망이나 물류 마진 하락 가능성 상존"
+      ],
+      "risk_point": "인도네시아 정부 정책 변화에 따른 광산 실적 변동 및 물류 부문 운임 대비 마진 하락 우려",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20261222_company_168989000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98878"
+    },
+    {
+      "report_id": "S3",
+      "stock_name": "에스피소프트",
+      "stock_code": "443670",
+      "broker": "IBK투자증권",
+      "write_date": "2026-12-22",
+      "title": "전환이 필요한 시점",
+      "tag": "실적/리스크 주의",
+      "opinion": "없음",
+      "goal_price": null,
+      "prev_goal_price": null,
+      "price_at_write": 7320,
+      "goal_change_pct": null,
+      "upside_pct": null,
+      "read_count": 978,
+      "key_points": [
+        "3Q26 매출액 129.5억원(-1.7% YoY), 영업이익 5.8억원(-50.4% YoY)으로 대폭 부진",
+        "기업들의 클라우드 전환 가속화로 주력인 MS SPLA(서버용 구독) 수요 둔화 및 웹하드 솔루션 매출 축소"
+      ],
+      "risk_point": "전방 클라우드 시장 환경의 구조적 변화로 인해 기존 IT 서비스 사업의 단기 반등 제한적",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20261222_company_884246000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98875"
+    },
+    {
+      "report_id": "S4",
+      "stock_name": "다원넥스뷰",
+      "stock_code": "323350",
+      "broker": "신한투자증권",
+      "write_date": "2026-12-22",
+      "title": "예상대로 견고한 하반기",
+      "tag": "신규 커버리지",
+      "opinion": "없음",
+      "goal_price": null,
+      "prev_goal_price": null,
+      "price_at_write": 15700,
+      "goal_change_pct": null,
+      "upside_pct": null,
+      "read_count": 1185,
+      "key_points": [
+        "DRAM 증설 및 FC-BGA 고도화로 프로브카드 탐침 접합 및 마이크로 리페어 장비 수혜 본격화",
+        "3Q26 매출액 102억원(+158% YoY), 영업이익 26억원(+2,016% YoY) 기록하며 실적 턴어라운드 입증"
+      ],
+      "risk_point": "전방 반도체 투자 사이클 변동성 및 주요 고객사 투자 집행 일정 의존도",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/21/20261222_company_33862000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98874"
+    },
+    {
+      "report_id": "S5",
+      "stock_name": "에이엘티",
+      "stock_code": "172670",
+      "broker": "한국IR협의회",
+      "write_date": "2026-12-22",
+      "title": "메모리 컨트롤러가 이끄는 실적 도약",
+      "tag": "실적 호조",
+      "opinion": "없음",
+      "goal_price": null,
+      "prev_goal_price": null,
+      "price_at_write": null,
+      "goal_change_pct": null,
+      "upside_pct": null,
+      "read_count": 1165,
+      "key_points": [
+        "AI 데이터센터향 eSSD 수요 확대로 메모리 컨트롤러(MC) 테스트 부문 생산능력을 320억원에서 500억원으로 증설",
+        "2027년 연결 매출액 745억원(+19.6% YoY), 영업이익 97억원(+153.4% YoY)으로 영업레버리지 본격화 전망"
+      ],
+      "risk_point": "증설 이후 생산라인의 높은 가동률 유지 여부 및 고객사 CIS 외주 물량 확정 결과 확인 필요",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20261222_company_555257000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98871"
+    },
+    {
+      "report_id": "S6",
+      "stock_name": "인텔리안테크",
+      "stock_code": "189300",
+      "broker": "IBK투자증권",
+      "write_date": "2026-12-22",
+      "title": "위성통신 랠리의 숨은 진주",
+      "tag": "핵심 테마",
+      "opinion": "매수",
+      "goal_price": 89000,
+      "prev_goal_price": null,
+      "price_at_write": 66200,
+      "goal_change_pct": null,
+      "upside_pct": 34.4,
+      "read_count": 1505,
+      "key_points": [
+        "투자의견 매수 및 목표주가 89,000원 유지",
+        "지상 이동통신 규제 환경 및 국방 Sovereign 위성망 구축에 따라 스페이스X 독점 불가 환경 도래",
+        "非 스페이스X 진영 확대에 따른 지상 안테나 및 위성 인프라 장비 수요 증가 수혜"
+      ],
+      "risk_point": "글로벌 저궤도 통신망 사업자들의 인프라 구축 일정 지연 가능성",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20261222_company_573984000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98869"
+    }
+  ],
+  "watch_points": [
+    "美 의회의 대중 AI 칩·장비 수출통제 법안 통과에 따른 국내 반도체 대형주 및 소부장 영향 점검",
+    "미국 10년물 국채금리 5% 재돌파에 따른 연말 고밸류 기술주 및 성장주 변동성 확대 여부",
+    "현대차그룹의 아틀라스 물류 실증 등 CES 2027 로봇 모멘텀과 기관·외국인 수급 방향성"
+  ]
+}
