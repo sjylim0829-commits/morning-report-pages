@@ -1,0 +1,287 @@
+{
+  "briefing_date": "2026-12-24",
+  "effective_dates": [
+    "2026-12-24",
+    "2026-12-23"
+  ],
+  "generated_at": "2026-12-24 11:56 KST",
+  "total_scanned": 115,
+  "selected_count": 16,
+  "model_used": "gemini-3.8-flash",
+  "headline": "미·중 무역 휴전 연장에 반도체 반등 기대 속 개별 리스크 점검",
+  "market_mood": "혼조",
+  "kakao_summary": "[12/24 모닝 브리핑]\n시황: 미·중 무역 휴전 6개월 연장에 반도체 반등 기대 속 희토류 차익 경계\n상향: 대한항공(+9.8%, 합병 효과)\n이슈: 하나마이크론·리가켐 목표가 하향, 현대모비스 실적 개선 주목",
+  "market_overview": [
+    "미·중 무역 휴전이 2027년 7월 10일까지 6개월 연장되며 관세 및 충돌 위험이 완화되어 반도체 업종 중심의 투자심리 개선 기대",
+    "트럼프 대통령의 대중 반도체 수출 규제법안 비판에 따른 반도체 지수 반등과 유가 하락(-3.6%)이 긍정적이나, 대중국 통제 관련 의회 불확실성은 상존",
+    "중국의 대미 희토류 수출 제한 가능성으로 급등했던 희토류·비철금속 테마주는 미·중 휴전 발표 이후 미국 MP머티리얼스 시간외 하락 영향으로 차익실현 경계 필요",
+    "전일 국내 코스피는 반발 매수 및 체코 원전 보조금 승인 소식 등으로 1.0% 반등한 5,223.4pt 마감, 원/달러 환율은 1,338.9원으로 소폭 하락"
+  ],
+  "market_sources": [
+    {
+      "report_id": "M1",
+      "title": "12/24 KB 리서치 모닝코멘트",
+      "broker": "KB증권",
+      "category": "market",
+      "write_date": "2026-12-24",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/58/20261224_market_356055000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38611"
+    },
+    {
+      "report_id": "M2",
+      "title": "Daily 신한생각 (12월 24일)",
+      "broker": "신한투자증권",
+      "category": "market",
+      "write_date": "2026-12-24",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/21/20261224_market_699714000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38614"
+    },
+    {
+      "report_id": "M3",
+      "title": "[IBKS Daily] Morning Brief(261224)",
+      "broker": "IBK투자증권",
+      "category": "market",
+      "write_date": "2026-12-24",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/40/20261224_market_798795000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38617"
+    },
+    {
+      "report_id": "M4",
+      "title": "[Market Time] 미-중 무역 휴전 연장, 대중국 수출 통제 경계감은 지속",
+      "broker": "iM증권",
+      "category": "market",
+      "write_date": "2026-12-24",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/61/20261224_market_727698000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38613"
+    },
+    {
+      "report_id": "M5",
+      "title": "SK증권 Global Carbon Market Daily_261224",
+      "broker": "SK증권",
+      "category": "market",
+      "write_date": "2026-12-24",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/64/20261224_market_935113000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38610"
+    }
+  ],
+  "sector_highlights": [
+    {
+      "report_id": "I1",
+      "sector": "로봇/방산/조선",
+      "title": "안녕하세요 데일리에요(로봇/방산/조선)",
+      "broker": "유진투자증권",
+      "write_date": "2026-12-24",
+      "summary": "로봇 부문은 레인보우로보틱스 RB-Y1의 FCC 승인 및 CES 2027 출품, 테슬라의 독 EMAG 인수 등 모멘텀 지속. 방산은 한화시스템 천광 양산과 한화에어로 슬로바키아 제안, 조선은 HD현대의 원전 설계 인증 획득 등 주요 수주 및 개발 이벤트 발생.",
+      "impact": "글로벌 정책 및 CES 2027 기대감으로 로봇·방산·조선 개별 수주 모멘텀 부각 전망",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/63/20261224_industry_601266000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47652"
+    },
+    {
+      "report_id": "I2",
+      "sector": "인터넷/게임",
+      "title": "[IBKS Daily] 인터넷/게임",
+      "broker": "IBK투자증권",
+      "write_date": "2026-12-24",
+      "summary": "카카오엔터테인먼트가 웹툰 및 웹소설 사업 일부를 물적분할(가칭 카카오페이지)하여 지분 전량을 카카오픽코마에 양도하기로 결정함. 분할 후 카카오엔터는 음악과 미디어 사업에 집중할 계획.",
+      "impact": "카카오 그룹 스토리 및 콘텐츠 사업 재편에 따른 시너지 및 가치 점검 필요",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/40/20261224_industry_63447000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47655"
+    },
+    {
+      "report_id": "I3",
+      "sector": "유틸리티",
+      "title": "요금인하 2.5조원은 여전히 크다",
+      "broker": "하나증권",
+      "write_date": "2026-12-24",
+      "summary": "2027년 4월부터 비수도권 산업용 전기요금이 평균 9원/kWh(4.9%) 인하되는 지역요금제 추진으로 한국전력 매출 2.5조원 감소 추정. 1분기 연료비 조정단가는 유지되었으나 향후 한전 실적 컨센서스 하향 조정 불가피 전망.",
+      "impact": "산업용 전기요금 인하 정책 가시화로 한국전력 등 유틸리티 실적 눈높이 하향 리스크",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/57/20261224_industry_86591000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47653"
+    },
+    {
+      "report_id": "I4",
+      "sector": "탄소배출권/에너지",
+      "title": "Global Carbon Daily",
+      "broker": "SK증권",
+      "write_date": "2026-12-24",
+      "summary": "트럼프의 대이란 즉각 군사행동 일축 발언으로 국제유가가 3%대 급락(WTI 81.3달러). 국내 온실가스 배출권(KAU) 가격은 톤당 32,400원(+2.4%)을 기록.",
+      "impact": "유가 급락에 따른 에너지주 변동성 확대 및 배출권 가격 흐름 주시",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655142",
+      "detail_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655142"
+    }
+  ],
+  "target_up_picks": [
+    {
+      "report_id": "U1",
+      "stock_name": "대한항공",
+      "stock_code": "003490",
+      "broker": "하나증권",
+      "write_date": "2026-12-23",
+      "title": "4Q26 Pre: 내년을 기대하세요",
+      "tag": "목표가 상향",
+      "opinion": "Buy",
+      "goal_price": 45000,
+      "prev_goal_price": 41000,
+      "price_at_write": 29800,
+      "goal_change_pct": 9.8,
+      "upside_pct": 51.0,
+      "read_count": 4844,
+      "key_points": [
+        "목표주가 41,000원에서 45,000원으로 9.8% 상향 조정",
+        "4분기 별도 매출액 5조 6,830억원(+25% YoY), 아시아나항공 합병 손익(15일분) 첫 반영",
+        "여객 운임(+17% YoY)과 화물 운임(+29% YoY) 동반 상승세"
+      ],
+      "risk_point": "유류비 70% YoY 급증과 아시아나 관련 적자(-400억원) 및 통합 격려금 비용 부담으로 4분기 영업이익은 3,500억원(-15% YoY) 감익 전망",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20261223_company_313571000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98892"
+    }
+  ],
+  "issue_stock_picks": [
+    {
+      "report_id": "S1",
+      "stock_name": "하나마이크론",
+      "stock_code": "067310",
+      "broker": "대신증권",
+      "write_date": "2026-12-24",
+      "title": "패키징 사업 중심 성장 지속",
+      "tag": "목표가 하향",
+      "opinion": "Buy",
+      "goal_price": 33000,
+      "prev_goal_price": 57000,
+      "price_at_write": 23300,
+      "goal_change_pct": -42.1,
+      "upside_pct": 41.6,
+      "read_count": 716,
+      "key_points": [
+        "목표 P/E를 21배에서 16배로 낮추며 목표주가를 33,000원으로 42.1% 하향",
+        "삼성전자의 범용 반도체 후공정 외주 확대로 4Q26 메모리 패키징 매출 QoQ 30% 중반 성장 기대",
+        "2027년 및 2028년 패키징 매출은 각각 YoY 100%, 35% 고성장 전망"
+      ],
+      "risk_point": "메모리 반도체 사이클 의구심 및 고객사의 후공정 직접 투자 기조에 따른 단기 투자심리 위축",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20261224_company_592667000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98916"
+    },
+    {
+      "report_id": "S2",
+      "stock_name": "리가켐바이오",
+      "stock_code": "141080",
+      "broker": "미래에셋증권",
+      "write_date": "2026-12-24",
+      "title": "기술력에 수익을 더해야 할 시간",
+      "tag": "목표가 하향",
+      "opinion": "매수",
+      "goal_price": 170000,
+      "prev_goal_price": 230000,
+      "price_at_write": 66600,
+      "goal_change_pct": -26.1,
+      "upside_pct": 155.3,
+      "read_count": 1441,
+      "key_points": [
+        "목표주가를 기존 230,000원에서 170,000원으로 26.1% 하향 조정",
+        "CS5001(ROR1) DLBCL 완전관해율 100%, IKS014 ORR 47% 등 ADC 플랫폼 임상 데이터 축적 지속"
+      ],
+      "risk_point": "LCB14 중국 허가 신청 2027년 지연, LCB84 얀센 옵션 행사 미정, CS5001 임상 일시 중단 등 상업화 수익화 일정 지연",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/56/20261224_company_367767000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98898"
+    },
+    {
+      "report_id": "S3",
+      "stock_name": "LX인터내셔널",
+      "stock_code": "001120",
+      "broker": "신한투자증권",
+      "write_date": "2026-12-24",
+      "title": "아쉬운 실적을 달래줄 배당",
+      "tag": "목표가 하향",
+      "opinion": "매수",
+      "goal_price": 61000,
+      "prev_goal_price": 66000,
+      "price_at_write": 34000,
+      "goal_change_pct": -7.6,
+      "upside_pct": 79.4,
+      "read_count": 925,
+      "key_points": [
+        "목표주가를 61,000원으로 7.6% 하향하나 매수의견 유지",
+        "4분기 영업이익 1,125억원(+102.7% YoY)으로 시장 기대치(1,177억원) 소폭 하회 예상",
+        "주당 배당금 2,500원 가정 시 예상 배당수익률 7.7%로 높은 배당 매력 보유"
+      ],
+      "risk_point": "해상운임 및 석탄 시황 강세에도 불구하고 실적 눈높이 하향 조정 불가피",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/21/20261224_company_184870000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98908"
+    },
+    {
+      "report_id": "S4",
+      "stock_name": "현대모비스",
+      "stock_code": "012330",
+      "broker": "신한투자증권",
+      "write_date": "2026-12-24",
+      "title": "모비스의 새로운 Saga를 기다리며",
+      "tag": "실적 호조",
+      "opinion": "매수",
+      "goal_price": 620000,
+      "prev_goal_price": 620000,
+      "price_at_write": 444500,
+      "goal_change_pct": 0.0,
+      "upside_pct": 39.5,
+      "read_count": 1854,
+      "key_points": [
+        "목표주가 620,000원 및 매수의견 유지",
+        "4분기 영업이익 1.04조원(+11.8% YoY)으로 AS 사업부 중심 양호한 수익성 달성 전망",
+        "2027년 사업 구조 재편 성과 가시화 및 2028년 SDV·로보틱스 기반 밸류에이션 재평가 기대"
+      ],
+      "risk_point": "환율 변동성 등 비우호적인 매크로 환경 지속 여부 점검 필요",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/21/20261224_company_905115000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98907"
+    },
+    {
+      "report_id": "S5",
+      "stock_name": "로킷헬스케어",
+      "stock_code": "376900",
+      "broker": "SK증권",
+      "write_date": "2026-12-24",
+      "title": "[IPO 기업 업데이트] 27년, 확인의 시간",
+      "tag": "실적/리스크 주의",
+      "opinion": "없음",
+      "goal_price": null,
+      "prev_goal_price": null,
+      "price_at_write": 23800,
+      "goal_change_pct": null,
+      "upside_pct": null,
+      "read_count": 960,
+      "key_points": [
+        "3분기 누적 매출 224억원(+34.5% YoY), 임상 비용 확대로 영업손실 253억원 기록해 연간 적자 불가피",
+        "국내 연골 재생 임상 12월 환자 등록 완료(28년 초 결과), 당뇨발 임상 27년 말 신의료기술 평가 기대"
+      ],
+      "risk_point": "미국 노스웰 헬스 본계약이 2027년 상반기로 지연되며 본격적인 매출 가시화 및 흑자 턴어라운드가 2028년으로 순연",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20261224_company_577299000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98906"
+    },
+    {
+      "report_id": "S6",
+      "stock_name": "롯데칠성",
+      "stock_code": "005300",
+      "broker": "키움증권",
+      "write_date": "2026-12-24",
+      "title": "2027년은 원가 개선의 해",
+      "tag": "실적/리스크 주의",
+      "opinion": "Buy",
+      "goal_price": 160000,
+      "prev_goal_price": 160000,
+      "price_at_write": 105900,
+      "goal_change_pct": 0.0,
+      "upside_pct": 51.1,
+      "read_count": 1068,
+      "key_points": [
+        "목표주가 160,000원 유지, 2027년 원가 개선 기대",
+        "4분기 연결 영업이익은 인건비 부담 완화 등으로 전년 동기 대비 개선 전망"
+      ],
+      "risk_point": "캔·PET 포장재 원가 상승, 가격 인상 후 약해진 수요, 미얀마 원액 수급 차질로 2026년 연간 영업이익 가이던스 달성 불가 판단",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20261224_company_554883000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98905"
+    }
+  ],
+  "watch_points": [
+    "미·중 무역 휴전 연장에 따른 삼성전자·SK하이닉스 등 반도체 대형주로의 외국인 순매수 지속 여부",
+    "수출 통제 완화 분위기로 인한 전일 급등 희토류 및 비철금속 테마주의 차익실현 매물 출회 주의",
+    "트럼프 군사 조치 일축에 따른 유가 급락(-3.6%)이 항공·화학 및 정유 섹터 수익성에 미칠 영향"
+  ]
+}
