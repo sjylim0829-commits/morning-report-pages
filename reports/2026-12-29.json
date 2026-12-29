@@ -1,0 +1,289 @@
+{
+  "briefing_date": "2026-12-29",
+  "effective_dates": [
+    "2026-12-29",
+    "2026-12-28"
+  ],
+  "generated_at": "2026-12-29 13:26 KST",
+  "total_scanned": 122,
+  "selected_count": 16,
+  "model_used": "gemini-3.8-flash",
+  "headline": "대중 반도체 통제법·지정학 불안 속 배당락일 전개",
+  "market_mood": "경계",
+  "kakao_summary": "[12/29 증권 리포트]\n시황: 美 대중 반도체 수출규제 발효 확정과 배당락일 영향에 경계 심리\n상향: 삼성E&A(+7.6%)\n이슈: 반도체 투톱(삼성전자·SK하이닉스) 목표가 하향, 롯데쇼핑 어닝 쇼크 주의",
+  "market_overview": [
+    "트럼프 미국 대통령의 서명 없는 대중 반도체 수출통제법 발효 수순 및 쿠바 군사시설 공습에 따른 지정학적 긴장으로 글로벌 시장 불확실성 확대",
+    "국내 증시는 개인 대주주 양도세 회피성 매물 출회 및 반도체 투톱 약세로 5,130선 후퇴 후, 29일 결산법인 배당락일을 맞아 수급 재편 주목",
+    "미국 10년물 국채수익률 5% 상회 지속 및 AI 인프라 자금 조달 우려 속에서도 저가 매수세 유입으로 뉴욕 반도체 지수는 소폭 반등"
+  ],
+  "market_sources": [
+    {
+      "report_id": "M1",
+      "title": "12/29 KB 리서치 모닝코멘트",
+      "broker": "KB증권",
+      "category": "market",
+      "write_date": "2026-12-29",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/58/20261229_market_492051000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38639"
+    },
+    {
+      "report_id": "M2",
+      "title": "[IBKS Daily] Morning Brief(261229)",
+      "broker": "IBK투자증권",
+      "category": "market",
+      "write_date": "2026-12-29",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/40/20261229_market_210552000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38638"
+    },
+    {
+      "report_id": "M3",
+      "title": "Daily Market Digest (12월 29일)",
+      "broker": "신한투자증권",
+      "category": "market",
+      "write_date": "2026-12-29",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/21/20261229_market_282898000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38643"
+    },
+    {
+      "report_id": "M4",
+      "title": "Eugene Daily Snapshot - 조용한 연말은 없다, 쿠바와 배당락",
+      "broker": "유진투자증권",
+      "category": "market",
+      "write_date": "2026-12-29",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/63/20261229_market_709286000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38640"
+    },
+    {
+      "report_id": "M5",
+      "title": "국내주식 마감 시황 (26.12.28) - 배당 막차 매수 Vs. 대주주 양도세 회피성 매도",
+      "broker": "유안타증권",
+      "category": "market",
+      "write_date": "2026-12-29",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/18/20261229_market_138716000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38644"
+    }
+  ],
+  "sector_highlights": [
+    {
+      "report_id": "I1",
+      "sector": "게임/인터넷",
+      "title": "[IBKS Daily] 인터넷/게임",
+      "broker": "IBK투자증권",
+      "write_date": "2026-12-29",
+      "summary": "크래프톤은 올해 3분기까지 14곳에 약 3,550억 원을 신규 출자(모빌리티·엔터·AI 반도체 4곳에 2,400억 원)했으며, 4분기에는 AI 데이터센터 자회사 크래프톤 그리드에 2,500억 원 출자 및 GPU 확보에 2,770억 원 투자를 결정함.",
+      "impact": "게임사의 AI 인프라 및 신기술 영역으로의 대규모 자본 투자 확대 흐름 부각.",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/40/20261229_industry_895205000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47684"
+    },
+    {
+      "report_id": "I2",
+      "sector": "로봇",
+      "title": "안녕하세요 데일리에요(로봇/방산/조선)",
+      "broker": "유진투자증권",
+      "write_date": "2026-12-29",
+      "summary": "아틀라스 로봇 손 양산 채비 및 한국피아이엠의 美 휴머노이드 핸드 소재 검증 등 국내 공급망 확대 뉴스가 이어짐. 해외에서는 유비테크 산업용 휴머노이드 5,000대 누적 생산 및 애지봇의 실물형 휴머노이드 공개 예정 등 상용화 가속.",
+      "impact": "휴머노이드 및 로봇 하드웨어 부품 관련 공급망 중심의 개별 모멘텀 지속.",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/63/20261229_industry_725045000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47686"
+    },
+    {
+      "report_id": "I3",
+      "sector": "인터넷/게임",
+      "title": "[인터넷/게임] IBKS Daily",
+      "broker": "IBK투자증권",
+      "write_date": "2026-12-29",
+      "summary": "코스피 및 인터넷 주요주 단기 조정 흐름 속에서 카카오게임즈, 웹젠, 한컴 등 중소형주 및 개별 게임주의 주가 및 멀티플 변동성 점검.",
+      "impact": "대형 기술주 약세 속 개별 실적 및 밸류에이션 매력도에 따른 차별화 전개 전망.",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655191",
+      "detail_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655191"
+    },
+    {
+      "report_id": "I4",
+      "sector": "보험",
+      "title": "해약환급금준비금 완화: 저량과 유량을 둘 다 봐야",
+      "broker": "한화투자증권",
+      "write_date": "2026-12-29",
+      "summary": "금융당국의 해약환급금준비금 완화 방안 발표로 업종 전체 준비금 규모가 67.7조원에서 28.8조원으로 급감 전망. 현대해상(1조원 중후반), 한화생명(5조원대) 등 결산 배당가능이익 확보가 유력해짐.",
+      "impact": "배당가능이익 확충으로 보험주 주주환원 여력 확대 및 불확실성 완화 기대.",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/16/20261229_industry_118694000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47690"
+    }
+  ],
+  "target_up_picks": [
+    {
+      "report_id": "U1",
+      "stock_name": "삼성E&A",
+      "stock_code": "028050",
+      "broker": "신한투자증권",
+      "write_date": "2026-12-29",
+      "title": "선순환의 시작",
+      "tag": "목표가 상향",
+      "opinion": "매수",
+      "goal_price": 85000,
+      "prev_goal_price": 79000,
+      "price_at_write": 69300,
+      "goal_change_pct": 7.6,
+      "upside_pct": 22.7,
+      "read_count": 1433,
+      "key_points": [
+        "목표주가를 79,000원에서 85,000원으로 7.6% 상향 조정",
+        "2026년 연결 영업이익 1조 4,084억원 전망 및 기대 이상의 수익성 중심 실적 모멘텀",
+        "3개년 주주환원 확대 가능성과 글로벌 에너지 인프라 발주 증가 수혜 기대"
+      ],
+      "risk_point": "3분기 실적 발표 이후 주가 25.1% 상승으로 관계사 수주 모멘텀이 상당 부분 기반영됨",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/21/20261229_company_1668000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98942"
+    }
+  ],
+  "issue_stock_picks": [
+    {
+      "report_id": "S1",
+      "stock_name": "삼성전자",
+      "stock_code": "005930",
+      "broker": "iM증권",
+      "write_date": "2026-12-28",
+      "title": "타이밍보다는 밸류에이션으로 접근",
+      "tag": "목표가 하향",
+      "opinion": "Buy",
+      "goal_price": 290000,
+      "prev_goal_price": 370000,
+      "price_at_write": 183700,
+      "goal_change_pct": -21.6,
+      "upside_pct": 57.9,
+      "read_count": 15926,
+      "key_points": [
+        "2028년 이익 추정치 하향 및 목표 멀티플(기존 +2SD→+1SD 1.9배) 조정으로 목표가 290,000원으로 -21.6% 하향",
+        "4Q26 실적 전망 하향(매출 207조원, 영업이익 125조원) 및 '28년 영업이익 전망 599조원으로 수정",
+        "현 주가는 2027년 BPS 기준 PBR 1.1배 수준으로 비관론이 상당 부분 반영된 밸류에이션 구간"
+      ],
+      "risk_point": "데이터센터 투자 지연, 대중국 수출 규제 강화, 메모리 현물가 하락 리스크 지속",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/61/20261228_company_915608000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98925"
+    },
+    {
+      "report_id": "S2",
+      "stock_name": "롯데쇼핑",
+      "stock_code": "023530",
+      "broker": "한화투자증권",
+      "write_date": "2026-12-29",
+      "title": "4Q26 Preview : 과도한 우려 지양해야",
+      "tag": "어닝 쇼크",
+      "opinion": "Buy",
+      "goal_price": 120000,
+      "prev_goal_price": 170000,
+      "price_at_write": 74500,
+      "goal_change_pct": -29.4,
+      "upside_pct": 61.1,
+      "read_count": 1439,
+      "key_points": [
+        "목표주가를 170,000원에서 120,000원으로 -29.4% 하향 조정",
+        "4Q26 영업이익 1,485억원(-35% YoY)으로 시장 컨센서스(2,241억원) 대폭 하회 전망",
+        "백화점 기존점성장률(SSSG) -6% YoY 기록 및 희망퇴직 등 일회성 비용 약 600억원 반영"
+      ],
+      "risk_point": "소비 심리 위축 및 자산가격 하락에 따른 백화점 VIP 패션 매출 둔화",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20261229_company_251343000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98949"
+    },
+    {
+      "report_id": "S3",
+      "stock_name": "SK하이닉스",
+      "stock_code": "000660",
+      "broker": "하나증권",
+      "write_date": "2026-12-28",
+      "title": "무난한 실적. 미중 갈등 예의주시 필요",
+      "tag": "목표가 하향",
+      "opinion": "Buy",
+      "goal_price": 2800000,
+      "prev_goal_price": 3600000,
+      "price_at_write": 1178000,
+      "goal_change_pct": -22.2,
+      "upside_pct": 137.7,
+      "read_count": 13003,
+      "key_points": [
+        "목표주가를 3,600,000원에서 2,800,000원으로 -22.2% 하향",
+        "4Q26 영업이익 99조원(+415% YoY)으로 호실적이나 출하량 둔화 감안해 기존 전망치 소폭 하향",
+        "B2C(스마트폰·PC) 수요 부진 및 중화권 CSP 고객사의 AI 가속기 규제에 따른 서버 투자 제약"
+      ],
+      "risk_point": "미중 반도체 갈등 노이즈 및 중화권 IT 고객사들의 투자 축소 움직임 예의주시 필요",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20261228_company_900961000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98927"
+    },
+    {
+      "report_id": "S4",
+      "stock_name": "나이스정보통신",
+      "stock_code": "036800",
+      "broker": "IBK투자증권",
+      "write_date": "2026-12-29",
+      "title": "소비 부진에도 결제주를 추천하는 이유",
+      "tag": "신규 커버리지",
+      "opinion": "매수",
+      "goal_price": 10000,
+      "prev_goal_price": null,
+      "price_at_write": 7500,
+      "goal_change_pct": null,
+      "upside_pct": 33.3,
+      "read_count": 1178,
+      "key_points": [
+        "투자의견 매수, 목표주가 10,000원으로 신규 커버리지 개시",
+        "2027년 고금리 환경 속에서도 정부 재정 여력 확대 및 재난지원금 가능성 등 정책 반등 모멘텀 부상",
+        "주력 VAN 사업 특성상 단가 감소보다 결제 건수 확대에 따른 수혜 전망"
+      ],
+      "risk_point": "전반적인 민간 소비 위축 장기화에 따른 결제 대금 성장 둔화",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20261229_company_271895000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98933"
+    },
+    {
+      "report_id": "S5",
+      "stock_name": "서진시스템",
+      "stock_code": "178320",
+      "broker": "SK증권",
+      "write_date": "2026-12-29",
+      "title": "투자 매력 높아진 지금이 비중 확대 시점",
+      "tag": "실적 호조",
+      "opinion": "매수",
+      "goal_price": 70000,
+      "prev_goal_price": 70000,
+      "price_at_write": 27050,
+      "goal_change_pct": 0.0,
+      "upside_pct": 158.8,
+      "read_count": 2721,
+      "key_points": [
+        "목표주가 70,000원 및 매수 의견 유지",
+        "2027년 글로벌 화두인 공급망 '병목 해소'의 직접적인 적임자로 성장 국면 진입 전망",
+        "연말 대주주 양도세 및 배당 기준일 경과로 적극적 비중 확대 타이밍 도래"
+      ],
+      "risk_point": "글로벌 공급망 재편 속도 둔화 시 수혜 폭 축소 가능성",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/64/20261229_company_929387000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98938"
+    },
+    {
+      "report_id": "S6",
+      "stock_name": "포스코인터내셔널",
+      "stock_code": "047050",
+      "broker": "하나증권",
+      "write_date": "2026-12-29",
+      "title": "인도네시아 가스전 지분 인수 발표",
+      "tag": "배당/이슈",
+      "opinion": "Buy",
+      "goal_price": 105000,
+      "prev_goal_price": 105000,
+      "price_at_write": 53300,
+      "goal_change_pct": 0.0,
+      "upside_pct": 97.0,
+      "read_count": 1678,
+      "key_points": [
+        "목표주가 105,000원 및 Buy 의견 유지",
+        "인도네시아 Andaman 해상 3개 광구(Andaman II, South, Central) 지분 1.2억 달러에 인수 계약 체결",
+        "평가 매장량 4.4Tcf 중 지분 매장량 약 1.3Tcf 확보 및 5개 유망 구조 추가 탐사 잠재력 보유"
+      ],
+      "risk_point": "2027년 인도네시아 정부 승인 등 거래 종결 절차 및 자산 평가 매장량 변동성",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/57/20261229_company_370036000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98945"
+    }
+  ],
+  "watch_points": [
+    "12월 결산법인 배당락일 도래에 따른 지수 하락 압력 및 연말 개인 대주주 양도세 매물 출회 종료 후 수급 이동 확인",
+    "트럼프 대통령의 대중 반도체 수출통제법 1월 1일 발효 확정과 중국 희토류 보복 검토 등 통상 갈등 리스크 점검",
+    "미국 국채 10년물 5.0% 상회 지속 및 오라클 등 주요 AI 기업 자금조달 노이즈 속 빅테크 주가 흐름 주시"
+  ]
+}
