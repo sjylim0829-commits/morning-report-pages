@@ -1,0 +1,409 @@
+{
+  "briefing_date": "2026-12-30",
+  "effective_dates": [
+    "2026-12-30",
+    "2026-12-29"
+  ],
+  "generated_at": "2026-12-30 12:02 KST",
+  "total_scanned": 128,
+  "selected_count": 21,
+  "model_used": "gemini-3.8-flash",
+  "headline": "폐장일 금리 상승·메모리 둔화 우려 속 선별 대응",
+  "market_mood": "경계",
+  "kakao_summary": "[12/30 증권 리포트]\n시황: 미 국채금리 5% 돌파 및 반도체 규제·메모리 둔화 우려에 경계\n상향: 스튜디오드래곤(+27.9%), 더블유게임즈(+21.4%), 현대오토에버(+14%)\n이슈: SK하이닉스 목표가 하향(-36.7%), AI 보안 및 로봇·게임 신작 주목",
+  "market_overview": [
+    "미국 국채 10년물 금리가 5.06%를 기록하고 구글 제미나이 코드 유출 이슈와 대중 반도체 수출통제 발효 임박 등으로 필라델피아 반도체지수가 1.94% 하락 마감했습니다.",
+    "트렌드포스의 1Q27 D램 가격 상승률 둔화(QoQ 3~8%) 및 낸드 하락(-3~8%) 전망, 코스피200 야간선물 하락(-2.35%) 등 메모리 업황 부담 요인이 부각되었습니다.",
+    "전일 국내 증시는 배당락 부담에도 저가 매수세로 코스피(+1.9%), 코스닥(+3.3%) 동반 급등했으나, 금일 폐장일을 맞아 외국인 수급 변동성 및 메모리 대형주 낙폭 축소 여부가 관건입니다."
+  ],
+  "market_sources": [
+    {
+      "report_id": "M1",
+      "title": "12/30 KB 리서치 모닝코멘트",
+      "broker": "KB증권",
+      "category": "market",
+      "write_date": "2026-12-30",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/58/20261230_market_815608000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38649"
+    },
+    {
+      "report_id": "M2",
+      "title": "[IBKS Daily] Morning Brief(261230)",
+      "broker": "IBK투자증권",
+      "category": "market",
+      "write_date": "2026-12-30",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/40/20261230_market_675297000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38658"
+    },
+    {
+      "report_id": "M3",
+      "title": "Daily Market Digest (12월 30일)",
+      "broker": "신한투자증권",
+      "category": "market",
+      "write_date": "2026-12-30",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/21/20261230_market_232130000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38654"
+    },
+    {
+      "report_id": "M4",
+      "title": "Eugene Daily Snapshot - 코스닥 +3% 급등은 1월 효과의 예고편일까",
+      "broker": "유진투자증권",
+      "category": "market",
+      "write_date": "2026-12-30",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/63/20261230_market_156365000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38653"
+    },
+    {
+      "report_id": "M5",
+      "title": "[Market Time] 국채 금리 상승 속 AI 사이버 보안 우려는 지속",
+      "broker": "iM증권",
+      "category": "market",
+      "write_date": "2026-12-30",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/61/20261230_market_786141000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38652"
+    }
+  ],
+  "sector_highlights": [
+    {
+      "report_id": "I1",
+      "sector": "인터넷포탈/게임",
+      "title": "[IBKS Daily] 인터넷/게임",
+      "broker": "IBK투자증권",
+      "write_date": "2026-12-30",
+      "summary": "카카오게임즈는 계열사 및 라이온하트, 미투온과의 협력을 확대하고 있으며 1월 26일 신작 '오딘Q: 발키리스콜'을 한·대만·일 동시 출시할 예정입니다. 미투온 지분 인수를 통해 캐주얼 및 소셜카지노로 포트폴리오 다각화를 추진하고 있습니다.",
+      "impact": "신작 흥행 성과 및 포트폴리오 다변화에 따른 게임주 전반의 모멘텀 차별화 예상",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/40/20261230_industry_185492000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47694"
+    },
+    {
+      "report_id": "I2",
+      "sector": "로봇/방산/조선",
+      "title": "안녕하세요 데일리에요(로봇/방산/조선)",
+      "broker": "유진투자증권",
+      "write_date": "2026-12-30",
+      "summary": "삼성SDS가 CES에서 이기종 로봇 관제 플랫폼 신규 브랜드를 공개할 예정이며, 한화시스템의 자율전투 AI 개발 및 슬로바키아 K-2 전차 도입 후보 재부상 등 방산 수주 모멘텀이 이어지고 있습니다. 정부는 2027년 핵잠수함 상세설계 및 건조 진입을 추진 중입니다.",
+      "impact": "CES 2027 개막을 앞두고 로봇 및 방산·조선 등 주력 산업재로의 수급 유입 기대",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/63/20261230_industry_709001000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47702"
+    },
+    {
+      "report_id": "I3",
+      "sector": "인터넷/게임",
+      "title": "[인터넷/게임] IBKS Daily",
+      "broker": "IBK투자증권",
+      "write_date": "2026-12-30",
+      "summary": "국내 주요 인터넷 및 게임 기업의 밸류에이션 점검 결과, 양방향미디어와서비스 업종의 2026F ROE는 5.9%, 게임엔터테인먼트는 8.2% 수준을 기록 중입니다. 크래프톤, NAVER 등 대형 소프트웨어 기업들의 1M 주가 조정 후 저점 형성이 진행되고 있습니다.",
+      "impact": "업종 내 실적 안정성과 밸류에이션 매력을 보유한 개별 종목군 중심 선별 접근 필요",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655203",
+      "detail_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655203"
+    },
+    {
+      "report_id": "I4",
+      "sector": "은행",
+      "title": "11월 은행 금리: 하나는 좋아졌지만, 다른 하나는 아직…",
+      "broker": "한화투자증권",
+      "write_date": "2026-12-30",
+      "summary": "11월 예금은행 잔액 기준 예대금리차(NIS)는 2.21%로 전월 대비 1bp 상승했습니다. CD금리 상승으로 신규 기업대출 금리가 20bp 뛰며 대출금리 상승을 이끌었으나, 단기 수신 조달 비용 상승으로 인해 4Q26 마진 개선 폭은 제한적일 것으로 평가됩니다.",
+      "impact": "예대금리차 횡보 지속으로 4분기 순이자마진(NIM) 큰 폭 반등에 대한 기대감은 다소 제한적",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/16/20261230_industry_720140000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47697"
+    }
+  ],
+  "target_up_picks": [
+    {
+      "report_id": "U1",
+      "stock_name": "스튜디오드래곤",
+      "stock_code": "253450",
+      "broker": "삼성증권",
+      "write_date": "2026-12-29",
+      "title": "변화의 방향은 명확하다",
+      "tag": "목표가 상향",
+      "opinion": "Buy",
+      "goal_price": 39000,
+      "prev_goal_price": 30500,
+      "price_at_write": 29450,
+      "goal_change_pct": 27.9,
+      "upside_pct": 32.4,
+      "read_count": 2169,
+      "key_points": [
+        "목표주가 30,500원에서 39,000원으로 27.9% 상향 (상승여력 32.4%)",
+        "창립 10주년 'New Dimension' 비전 하에 제작 전 공정 AI 전환(AX)으로 3년 내 제작 효율성 30% 개선 목표",
+        "300편 이상 라이브러리 기반 구작 재판매 및 브랜디드 드라마 확대로 장기 IP 매출 비중 30% 목표"
+      ],
+      "risk_point": "단기적인 제작 편성 시점 변동 및 신규 IP 비즈니스 안착 지연 가능성",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/78/20261229_company_202620000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98956"
+    },
+    {
+      "report_id": "U2",
+      "stock_name": "더블유게임즈",
+      "stock_code": "192080",
+      "broker": "대신증권",
+      "write_date": "2026-12-30",
+      "title": "불황 속에 찾게 되는 카지노 게임",
+      "tag": "신규 커버리지",
+      "opinion": "Buy",
+      "goal_price": 85000,
+      "prev_goal_price": 70000,
+      "price_at_write": 61500,
+      "goal_change_pct": 21.4,
+      "upside_pct": 38.2,
+      "read_count": 933,
+      "key_points": [
+        "투자의견 BUY, 목표주가 85,000원으로 커버리지 개시 (기존 70,000원 대비 +21.4%)",
+        "2027년 예상 EBITDA 3,095억원에 피어 배수 3.1배 적용, 결제 수수료를 낮추는 DTC 직접결제 확대",
+        "미국 자회사 DDI 지분 94% 확보 후 상장폐지 추진, 8,000억원 규모 현금성자산을 활용한 주주환원 확대 여력"
+      ],
+      "risk_point": "소셜카지노 시장 자체의 낮은 외형 성장률 및 신규 캐주얼 게임 성과 불확실성",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20261230_company_374198000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98977"
+    },
+    {
+      "report_id": "U3",
+      "stock_name": "현대오토에버",
+      "stock_code": "307950",
+      "broker": "삼성증권",
+      "write_date": "2026-12-29",
+      "title": "그룹 보안도 현대오토에버로 통한다",
+      "tag": "목표가 상향",
+      "opinion": "Buy",
+      "goal_price": 570000,
+      "prev_goal_price": 500000,
+      "price_at_write": 473500,
+      "goal_change_pct": 14.0,
+      "upside_pct": 20.4,
+      "read_count": 2591,
+      "key_points": [
+        "목표주가 500,000원에서 570,000원으로 14.0% 상향, 2027년 Top-pick 유지",
+        "현대차·기아 데이터센터 구축과 자율주행, 로봇 데이터 축적이 2027년부터 조기 가시화",
+        "그룹 내 보안 시스템 확충 및 클라우드/SI 사업 영역 확장에 따른 세 번째 사업 모델 혁신 반영"
+      ],
+      "risk_point": "그룹사 캡티브 투자 집행 일정 변동 및 글로벌 완성차 IT 예산 집행 지연",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/78/20261229_company_381805000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98951"
+    },
+    {
+      "report_id": "U4",
+      "stock_name": "컴투스",
+      "stock_code": "078340",
+      "broker": "대신증권",
+      "write_date": "2026-12-30",
+      "title": "야구로 기본은 하는 회사, RPG가 더하는 이익",
+      "tag": "신규 커버리지",
+      "opinion": "Buy",
+      "goal_price": 45000,
+      "prev_goal_price": 40000,
+      "price_at_write": 28650,
+      "goal_change_pct": 12.5,
+      "upside_pct": 57.1,
+      "read_count": 860,
+      "key_points": [
+        "투자의견 BUY, 목표주가 45,000원으로 커버리지 개시 (기존 40,000원 대비 +12.5%)",
+        "2026년 8월 출시작 '제우스: 오만의 신' 초기 흥행으로 3분기 흑자전환 성공 및 퍼블리싱 역량 입증",
+        "야구 및 서머너즈워 장수 IP의 안정성에 더해 2027년 영업이익 1,333억원(전년비 대폭 성장) 전망"
+      ],
+      "risk_point": "특정 신작 성과 의존도 및 2027년 예정 신작 '도원암귀'의 출시 일정 변동 위험",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20261230_company_551022000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98978"
+    },
+    {
+      "report_id": "U5",
+      "stock_name": "NHN",
+      "stock_code": "181710",
+      "broker": "삼성증권",
+      "write_date": "2026-12-29",
+      "title": "AI 인프라, 확보된 성장과 추가 수주 기대감",
+      "tag": "목표가 상향",
+      "opinion": "Buy",
+      "goal_price": 100000,
+      "prev_goal_price": 92000,
+      "price_at_write": 63600,
+      "goal_change_pct": 8.7,
+      "upside_pct": 57.2,
+      "read_count": 2459,
+      "key_points": [
+        "목표주가 92,000원에서 100,000원으로 8.7% 상향 조정",
+        "2026년 4월 정부 AI 컴퓨팅 지원 사업 참여로 클라우드 사업부 흑자 전환 성공",
+        "양평 팩토리X(B200 7,656장) 등 정부 보유 인프라 위탁 운영 구조로 감가상각 부담 없이 30% 수준 영업이익률 달성"
+      ],
+      "risk_point": "정부 AI 정책 및 공공 인프라 예산 변화에 따른 장기 계약 지속 여부",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/78/20261229_company_931888000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98958"
+    },
+    {
+      "report_id": "U6",
+      "stock_name": "삼성E&A",
+      "stock_code": "028050",
+      "broker": "신한투자증권",
+      "write_date": "2026-12-29",
+      "title": "선순환의 시작",
+      "tag": "목표가 상향",
+      "opinion": "매수",
+      "goal_price": 85000,
+      "prev_goal_price": 79000,
+      "price_at_write": 69300,
+      "goal_change_pct": 7.6,
+      "upside_pct": 22.7,
+      "read_count": 3741,
+      "key_points": [
+        "목표주가 79,000원에서 85,000원으로 7.6% 상향 조정 (상승여력 22.7%)",
+        "2026년 영업이익 1조 4,084억원 전망 및 기대 이상의 마진율로 실적 모멘텀 강화",
+        "글로벌 에너지 인프라 수주 모멘텀과 더불어 향후 3개년 주주환원 정책 확대 가능성"
+      ],
+      "risk_point": "관계사 수주 기대감이 주가에 상당 부분 기반영되어 있어 추가 수주 속도 둔화 시 탄력 약화",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/21/20261229_company_1668000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98942"
+    }
+  ],
+  "issue_stock_picks": [
+    {
+      "report_id": "S1",
+      "stock_name": "SK하이닉스",
+      "stock_code": "000660",
+      "broker": "신한투자증권",
+      "write_date": "2026-12-30",
+      "title": "다시 한 번 언급될 Sold-out",
+      "tag": "목표가 하향",
+      "opinion": "매수",
+      "goal_price": 1900000,
+      "prev_goal_price": 3000000,
+      "price_at_write": 1157000,
+      "goal_change_pct": -36.7,
+      "upside_pct": 64.2,
+      "read_count": 4070,
+      "key_points": [
+        "목표주가 3,000,000원에서 1,900,000원으로 -36.7% 하향 조정 (투자의견 매수 유지)",
+        "중국 클라우드(CSP) 데이터센터 증설 차질 및 B2C 수요 둔화로 비트그로스(출하량) 하향",
+        "대규모 계약 기반 ASP 상승 기조는 유효하며 4Q26 이후 북미 고객 재고 확보를 통한 이연 수요 흡수 기대"
+      ],
+      "risk_point": "중국 CSP 재고 조정 장기화 및 2027년 1분기 메모리 가격 상승률 둔화 우려",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/21/20261230_company_560880000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98964"
+    },
+    {
+      "report_id": "S2",
+      "stock_name": "시프트업",
+      "stock_code": "462870",
+      "broker": "대신증권",
+      "write_date": "2026-12-30",
+      "title": "서브컬처 승리의 여신 반복되는 강림의 가능성",
+      "tag": "신규 커버리지",
+      "opinion": "Buy",
+      "goal_price": 35000,
+      "prev_goal_price": 55000,
+      "price_at_write": 27650,
+      "goal_change_pct": -36.4,
+      "upside_pct": 26.6,
+      "read_count": 952,
+      "key_points": [
+        "목표주가 55,000원에서 35,000원으로 -36.4% 하향 및 신규 커버리지 개시",
+        "핵심 IP '승리의 여신: 니케'의 견조한 캐릭터 몰입감과 글로벌 팬덤 기반 수익성 유지",
+        "2027년 매출 2,010억원, 영업이익 870억원으로 전년비 이익 16% 감소 추정"
+      ],
+      "risk_point": "스텔라블레이드 판매 둔화 및 신작 기여 시점 지연(연말)에 따른 2027년 감익 구간 진입",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20261230_company_846258000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98976"
+    },
+    {
+      "report_id": "S3",
+      "stock_name": "넷마블",
+      "stock_code": "251270",
+      "broker": "대신증권",
+      "write_date": "2026-12-30",
+      "title": "조용히 글로벌 퍼블리셔가 되어 있었다",
+      "tag": "목표가 하향",
+      "opinion": "MarketPerform",
+      "goal_price": 35000,
+      "prev_goal_price": 66000,
+      "price_at_write": 31750,
+      "goal_change_pct": -47.0,
+      "upside_pct": 10.2,
+      "read_count": 786,
+      "key_points": [
+        "투자의견 Marketperform 제시, 목표주가 66,000원에서 35,000원으로 -47.0% 하향",
+        "해외 매출 비중이 80%에 달하며 구조조정 및 AI 활용을 통한 고정비 절감 효과 가시화",
+        "2027년 신작 매출 추정액 3,582억원 중 71%가 주요 세 개 작품에 집중"
+      ],
+      "risk_point": "주요 3종 신작 흥행 실패 시 실적 방어가 어려우며 신작 흥행 검증 전까지 밸류에이션 부담",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20261230_company_22679000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98973"
+    },
+    {
+      "report_id": "S4",
+      "stock_name": "금호타이어",
+      "stock_code": "073240",
+      "broker": "대신증권",
+      "write_date": "2026-12-30",
+      "title": "선반영된 악재, 재반영될 호재",
+      "tag": "턴어라운드/재평가",
+      "opinion": "Buy",
+      "goal_price": 8000,
+      "prev_goal_price": 8000,
+      "price_at_write": 5400,
+      "goal_change_pct": 0.0,
+      "upside_pct": 48.1,
+      "read_count": 828,
+      "key_points": [
+        "투자의견 BUY, 목표주가 8,000원 유지 (12MF P/E 4.3배, P/B 0.5배 수준)",
+        "원재료 및 운임 상승, 유럽 관세 등 악재가 기 반영되어 밸류에이션 바닥 확인",
+        "2027년 1월 7일 예정된 호남권 반도체 클러스터 입주 협약식으로 단기 모멘텀 재점화 기대"
+      ],
+      "risk_point": "원가 부담 지속 여부 및 반도체 클러스터 투자 협약 지연 가능성",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20261230_company_263208000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98974"
+    },
+    {
+      "report_id": "S5",
+      "stock_name": "탑엔지니어링",
+      "stock_code": "065130",
+      "broker": "한국IR협의회",
+      "write_date": "2026-12-30",
+      "title": "사업 포트폴리오 재편과 밸류업 추진에 주목",
+      "tag": "수주/주주환원",
+      "opinion": "없음",
+      "goal_price": null,
+      "prev_goal_price": null,
+      "price_at_write": null,
+      "goal_change_pct": null,
+      "upside_pct": null,
+      "read_count": 959,
+      "key_points": [
+        "2026년 연결 매출액 9,436억원(YoY +18.2%), 영업이익 188억원으로 흑자전환 전망",
+        "2028년 ROE 10.0%, 2030년 ROE 11.5% 및 P/B 0.75배 달성을 위한 기업가치 제고 공시",
+        "디스플레이 장비에서 소형 디스플레이·화장품 자동화 장비 및 자회사 파워로직스 배터리팩 사업 다각화"
+      ],
+      "risk_point": "2026F P/B 0.3배로 저평가 상태이나 실제 주주환원 집행 여부와 본사 장비 흑자 정착 검증 필요",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20261230_company_651850000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98961"
+    },
+    {
+      "report_id": "S6",
+      "stock_name": "유니켐",
+      "stock_code": "011330",
+      "broker": "DS투자증권",
+      "write_date": "2026-12-30",
+      "title": "휴머노이드 피부, 촉각센서 양산 준비",
+      "tag": "핵심 테마",
+      "opinion": "없음",
+      "goal_price": null,
+      "prev_goal_price": null,
+      "price_at_write": 6570,
+      "goal_change_pct": null,
+      "upside_pct": null,
+      "read_count": 1298,
+      "key_points": [
+        "미국 촉각센서 전문업체 '루미아' 지분 100% 인수(약 86억원)를 2027년 1월 중 최종 종결 예정",
+        "루미아는 메타·아마존 로보틱스가 참여하는 로봇 손 컨소시엄(HAND ERC) 멤버로 기술력 확보",
+        "북미 하이퍼스케일러 및 휴머노이드 로봇 기업들과 센서 샘플 테스트 및 협력 추진"
+      ],
+      "risk_point": "인수 완료 후 본격 양산 및 실제 공급 계약 체결까지 소요 기간 불확실성",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/66/20261230_company_618607000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98972"
+    }
+  ],
+  "watch_points": [
+    "2026년 마지막 거래일(폐장일)을 맞아 대주주 양도세 회피 후 재유입된 수급과 외국인 차익실현 매물 간 공방 여부",
+    "미국 국채 10년물 5% 돌파 및 트렌드포스의 1Q27 메모리 가격 둔화 전망에 따른 삼성전자·SK하이닉스 장중 방어력",
+    "알파벳 코드 유출로 촉발된 글로벌 보안주 강세 테마 지속 여부와 CES 2027 로봇·촉각센서 관련 모멘텀"
+  ]
+}
