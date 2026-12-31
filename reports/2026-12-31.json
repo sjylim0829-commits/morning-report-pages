@@ -1,0 +1,230 @@
+{
+  "briefing_date": "2026-12-31",
+  "effective_dates": [
+    "2026-12-31",
+    "2026-12-30"
+  ],
+  "generated_at": "2026-12-31 12:07 KST",
+  "total_scanned": 80,
+  "selected_count": 13,
+  "model_used": "gemini-3.8-flash",
+  "headline": "금리·AI 노이즈 속 반도체 목표가 하향 조정 지속",
+  "market_mood": "혼조",
+  "kakao_summary": "[12/31 증권 리포트]\n시황: 美 금리 반등 및 AI 규제·D램 둔화 우려에 코스피 약세 마감\n상향: 목표가 상향 리포트 부재\n이슈: 반도체(삼성전자·SK하이닉스) 목표가 줄하향, 더블유게임즈 배당 확대",
+  "market_overview": [
+    "美 7년물 국채 입찰 부진에 따른 10년물 금리 급등(5.1% 터치)과 AI 규제 청문회 우려 등 매크로 노이즈 지속",
+    "트렌드포스의 1Q27 D램 가격 상승률 둔화(3~8%) 및 낸드 하락(3~8%) 전망에 글로벌 및 국내 반도체주 약세",
+    "국내 증시는 코스피 5,177pt 마감 및 2차전지·바이오 중심 순환매 속 코스닥 779pt(+2.27%) 차별화 장세 기록",
+    "1월 증시는 저PER·저PBR 중심의 밸류에이션 매력 및 자사주 매입 여력이 높은 종목 중심의 접근 권고"
+  ],
+  "market_sources": [
+    {
+      "report_id": "M1",
+      "title": "12/30 KB 리서치 장마감코멘트",
+      "broker": "KB증권",
+      "category": "market",
+      "write_date": "2026-12-31",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/58/20261231_market_806644000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38660"
+    },
+    {
+      "report_id": "M2",
+      "title": "국내 주식 마감 시황 - 일장춘몽 2026, 호시우보 2027(12월 30일)",
+      "broker": "신한투자증권",
+      "category": "market",
+      "write_date": "2026-12-31",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/21/20261231_market_930340000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38661"
+    },
+    {
+      "report_id": "M3",
+      "title": "국내주식 마감 시황 (26.12.30) - 아듀, 다사다난 2026",
+      "broker": "유안타증권",
+      "category": "market",
+      "write_date": "2026-12-31",
+      "pdf_url": "https://stock.pstatic.net/stock-research/market/18/20261231_market_277347000.pdf",
+      "detail_url": "https://stock.naver.com/research/daily/38663"
+    },
+    {
+      "report_id": "M4",
+      "title": "[1월 주식시장 전망과 전략] 오를 주식에는 이유가 있다",
+      "broker": "하나증권",
+      "category": "invest",
+      "write_date": "2026-12-31",
+      "pdf_url": "https://stock.pstatic.net/stock-research/invest/57/20261231_invest_425490000.pdf",
+      "detail_url": "https://stock.naver.com/research/invest/41280"
+    },
+    {
+      "report_id": "M5",
+      "title": "키움 글로벌 2027년 1월 Monthly - Before Sunrise",
+      "broker": "키움증권",
+      "category": "invest",
+      "write_date": "2026-12-31",
+      "pdf_url": "https://stock.pstatic.net/stock-research/invest/39/20261231_invest_765676000.pdf",
+      "detail_url": "https://stock.naver.com/research/invest/41277"
+    }
+  ],
+  "sector_highlights": [
+    {
+      "report_id": "I1",
+      "sector": "인터넷/게임",
+      "title": "[IBKS Daily] 인터넷/게임",
+      "broker": "IBK투자증권",
+      "write_date": "2026-12-31",
+      "summary": "더블유게임즈는 2026~2028 사업연도 결산배당으로 연결 EBITDA의 15~20%를 지급하는 신규 배당정책을 결의했다. 올해 결산배당 규모는 400억 원을 웃돌며 자사주 매입·소각 대신 현금배당 중심의 주주환원이 확대될 예정이다.",
+      "impact": "현금배당 중심의 주주환원 확대로 더블유게임즈 등 게임주 전반의 밸류에이션 재평가 기대.",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/40/20261231_industry_891837000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47704"
+    },
+    {
+      "report_id": "I2",
+      "sector": "인터넷/게임",
+      "title": "[인터넷/게임] IBKS Daily",
+      "broker": "IBK투자증권",
+      "write_date": "2026-12-31",
+      "summary": "국내외 인터넷 및 게임 주요 기업의 밸류에이션 지표 비교 자료가 발간되었다. 코스피 대비 게임엔터테인먼트 섹터는 1D +0.9%, 1W +2.9%의 주가 흐름을 나타내며 상대적 견조함을 보였다.",
+      "impact": "섹터 내 종목별 실적 및 PSR, ROE 지표에 따른 주가 차별화 지속 전망.",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655209",
+      "detail_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655209"
+    },
+    {
+      "report_id": "I3",
+      "sector": "우주항공/통신",
+      "title": "스페이스X, 달 통신망 루나링크 추진",
+      "broker": "유진투자증권",
+      "write_date": "2026-12-31",
+      "summary": "스페이스X가 미국 FCC에 달 및 지구-달 공간 통신망 구축을 위한 루나링크 위성 605기 발사 허가를 신청했다. 스타십과 스타링크 기반의 인프라 확장 성격으로 주파수와 궤도 자원 선점 의도로 풀이된다.",
+      "impact": "민간 주도 우주 통신망 구축 가속화에 따른 우주항공 및 통신 테마 중장기 관심 환기.",
+      "pdf_url": "https://stock.pstatic.net/stock-research/industry/63/20261231_industry_688789000.pdf",
+      "detail_url": "https://stock.naver.com/research/industry/47703"
+    }
+  ],
+  "target_up_picks": [],
+  "issue_stock_picks": [
+    {
+      "report_id": "S1",
+      "stock_name": "SK하이닉스",
+      "stock_code": "000660",
+      "broker": "신한투자증권",
+      "write_date": "2026-12-30",
+      "title": "다시 한 번 언급될 Sold-out",
+      "tag": "목표가 하향",
+      "opinion": "매수",
+      "goal_price": 1900000,
+      "prev_goal_price": 3000000,
+      "price_at_write": 1157000,
+      "goal_change_pct": -36.7,
+      "upside_pct": 64.2,
+      "read_count": 12762,
+      "key_points": [
+        "목표주가 3,000,000원에서 1,900,000원으로 36.7% 하향 조정",
+        "중국 CSP 재고 조정 및 데이터센터 증설 차질, B2C 둔화로 출하 전망치(B/G) 하향",
+        "대규모 계약 기반 ASP 상승률 가정을 유지하며 4Q26 이후 북미 고객 재고 확보 수요로 물량 흡수 전망"
+      ],
+      "risk_point": "중국 CSP들의 데이터센터 증설 차질 및 비트그로스(B/G) 예상치 하회 위험",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/21/20261230_company_560880000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98964"
+    },
+    {
+      "report_id": "S2",
+      "stock_name": "이마트",
+      "stock_code": "139480",
+      "broker": "키움증권",
+      "write_date": "2026-12-30",
+      "title": "반등의 실마리가 보인다",
+      "tag": "목표가 하향",
+      "opinion": "Buy",
+      "goal_price": 96000,
+      "prev_goal_price": 103000,
+      "price_at_write": 74100,
+      "goal_change_pct": -6.8,
+      "upside_pct": 29.6,
+      "read_count": 4020,
+      "key_points": [
+        "목표주가 103,000원에서 96,000원으로 6.8% 하향 조정",
+        "4Q26 연결 영업이익 564억원으로 기존 추정치(405억원) 대비 상향 전망",
+        "금값 하락에 따른 충당금 환입(별도 영업이익 500억원) 및 홈플러스 구조조정 반사수혜 기대"
+      ],
+      "risk_point": "할인점의 10~11월 기존점 매출 역신장(-3~-4%) 등 오프라인 유통의 구조적 성장 둔화",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/39/20261230_company_752000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98962"
+    },
+    {
+      "report_id": "S3",
+      "stock_name": "LG생활건강",
+      "stock_code": "051900",
+      "broker": "대신증권",
+      "write_date": "2026-12-30",
+      "title": "닥터그루트로도 아직은 메우기 어려운 골",
+      "tag": "목표가 하향",
+      "opinion": "Buy",
+      "goal_price": 250000,
+      "prev_goal_price": 320000,
+      "price_at_write": 237500,
+      "goal_change_pct": -21.9,
+      "upside_pct": 5.3,
+      "read_count": 3348,
+      "key_points": [
+        "목표주가 320,000원에서 250,000원으로 21.9% 하향 조정 (Target PER 20.5배 적용)",
+        "화장품 부문은 미국 Avon 매각에 따른 분기 약 600억원 매출 공백 및 마케팅비·희망퇴직 비용 부담 발생",
+        "생활용품은 유통 채널 공백, 음료는 수요 위축으로 전 사업부 실적 개선 지연"
+      ],
+      "risk_point": "자회사 매각에 따른 매출 공백과 전반적인 내수 소비 위축 영향",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/15/20261230_company_114876000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98982"
+    },
+    {
+      "report_id": "S4",
+      "stock_name": "삼성전자",
+      "stock_code": "005930",
+      "broker": "신한투자증권",
+      "write_date": "2026-12-30",
+      "title": "약세 시나리오를 선반영한 주가",
+      "tag": "목표가 하향",
+      "opinion": "매수",
+      "goal_price": 320000,
+      "prev_goal_price": 450000,
+      "price_at_write": 181100,
+      "goal_change_pct": -28.9,
+      "upside_pct": 76.7,
+      "read_count": 15930,
+      "key_points": [
+        "목표주가 450,000원에서 320,000원으로 28.9% 하향 조정",
+        "중국 CSP 및 컨슈머 수요 둔화로 4Q26 DRAM과 NAND 비트그로스가 가이던스를 하회할 전망",
+        "대형 고객사 계약 체결 완료로 현물가격 하락 노출이 제한적이며 낮아진 눈높이에 부합하는 실적 전망"
+      ],
+      "risk_point": "메모리 현물가격 하락세 및 중국 고객사 재고 조정 장기화 우려",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/21/20261230_company_462889000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98965"
+    },
+    {
+      "report_id": "S5",
+      "stock_name": "풍산",
+      "stock_code": "103140",
+      "broker": "신한투자증권",
+      "write_date": "2026-12-30",
+      "title": "구리 가격과 환율이 동시에 부담인 4분기",
+      "tag": "목표가 하향",
+      "opinion": "매수",
+      "goal_price": 91000,
+      "prev_goal_price": 93000,
+      "price_at_write": 56200,
+      "goal_change_pct": -2.2,
+      "upside_pct": 61.9,
+      "read_count": 3170,
+      "key_points": [
+        "목표주가 93,000원에서 91,000원으로 2.2% 하향 조정",
+        "구리 가격과 환율 부담 속에서 추세적 반등 시점은 2027년 하반기로 전망(2H27 영업이익 1,602억원)",
+        "방산 공급망 정상화 및 이연 물량 반영, 부산사업장 이전 보상금 등 본업 외 가치 주목"
+      ],
+      "risk_point": "4분기 메탈 가격 변동성과 원/달러 환율 부담에 따른 단기 실적 변동성",
+      "pdf_url": "https://stock.pstatic.net/stock-research/company/21/20261230_company_476993000.pdf",
+      "detail_url": "https://stock.naver.com/research/company/98966"
+    }
+  ],
+  "watch_points": [
+    "반도체 대형주(삼성전자, SK하이닉스)의 실적 눈높이 하향 조정 속 외국인 수급 이탈 여부",
+    "미국 장기 국채 금리 변동성 및 FOMC 의사록 공개에 따른 매크로 긴축 경계감",
+    "중국 배터리 공급과잉 완화 및 배당 확대 등 개별 모멘텀을 보유한 2차전지·바이오·게임 순환매 흐름"
+  ]
+}
